@@ -167,11 +167,14 @@ Three layers, run in this order after content is ingested:
   `localStorage` under `reg-reader-notice-dismissed-v1`; bump the `-v1` to re-show it after changing the text)
   and a bilingual source line in the footer (`UI_STRINGS.notice`, `SOURCE_LINE` in `app.js`). The first article
   render on page load deliberately does not scroll the reader into view, so the banner is seen.
-- `app.js` search (section "Search"): client-side over the loaded feed — paragraph `text_ja`/`text_en`, table
-  cells (`tables.json`, by `node_id`) and article headings; NFKC + lower-case matching, all space-separated terms
-  in one paragraph and one language; index built lazily per feed (`searchState.index`, reset in `loadFeed`).
-  Opening a result pushes `{search: query}` on `state.backStack` ("back to results") and marks the terms
-  (`highlightTerms`). The TOC is a collapsible tree (`renderTOCNode`/`setTocExpanded`, open groups kept in
+- `app.js` search (section "Search"): client-side across EVERY feed in the index — paragraph `text_ja`/`text_en`,
+  table cells (`tables.json`, by `node_id`) and article headings; NFKC + lower-case matching, all space-separated
+  terms in one paragraph and one language. All feeds are loaded and indexed once, on the first search
+  (`ensureSearchIndex` → `searchState.feeds`, each with its own `byId`, so results never depend on the open feed).
+  Scope chips (`searchState.scope`: "all" or a feed id), results grouped per feed, ↑/↓ keyboard navigation,
+  recent searches in `localStorage` (`reg-reader-recent-searches-v1`). Opening a result in another feed calls
+  `loadFeed` first; it pushes `{search, scope, feedId}` on `state.backStack` ("back to results") and marks the
+  terms (`highlightTerms`); Esc/clearing returns to the feed+article open before the search (`searchState.returnTo`). The TOC is a collapsible tree (`renderTOCNode`/`setTocExpanded`, open groups kept in
   `state.tocExpanded`; `setActiveTOC` opens the active path and scrolls only the TOC pane). The reader column is
   centred and up to 1120px wide (1280px ≥2200px), with slightly larger base text from 1600px up.
 - Tables: 105 in `feeds/fsa-basel-cap-jp/tables.json`, which replace `{{T:<id>}}` tokens.

@@ -49,7 +49,12 @@ const UI_STRINGS = {
     en: "Unofficial, AI-assisted draft translation — not legal advice, and not endorsed by the Financial Services Agency. The Japanese text is authoritative; please verify against the official source.",
   },
   noticeClose: { ja: "閉じる", en: "Dismiss" },
-  searchPlaceholder: { ja: "この規則内を検索（ / ）", en: "Search this regulation ( / )" },
+  searchPlaceholder: { ja: "すべての規則を検索（ / ）", en: "Search all regulations ( / )" },
+  searchAll: { ja: "すべて", en: "All" },
+  searchLoading: { ja: "検索の準備中…", en: "Preparing search…" },
+  searchKeysHint: { ja: "↑↓ で移動、Enter で開く、Esc で戻る", en: "↑↓ to move, Enter to open, Esc to go back" },
+  recentTitle: { ja: "最近の検索", en: "Recent searches" },
+  recentClear: { ja: "履歴を消去", en: "Clear" },
   searchTitle: { ja: "検索結果", en: "Search results" },
   searchNone: { ja: "一致する箇所はありません。", en: "No matches." },
   searchHint: { ja: "複数の語をスペースで区切ると、すべてを含む項を探します。日本語・英語の両方を検索します。", en: "Separate words with spaces to find paragraphs containing all of them. Both the Japanese and the English text are searched." },
@@ -210,7 +215,6 @@ async function loadFeed(feedId) {
   state.feed = feed;
   state.byId.clear();
   indexTree(feed.root, null, []);
-  searchState.index = null;  // rebuilt lazily for the new feed
   state.tocExpanded.clear();
   els.feedPicker.value = feedId;
   updateDocumentTitle();
@@ -1096,7 +1100,8 @@ async function goBack() {
   if (prev.search != null) {
     if (prev.feedId !== state.feedId) await loadFeed(prev.feedId);
     els.searchInput.value = prev.search;
-    renderSearchResults(prev.search, { keepScroll: true, restoring: true });
+    if (prev.scope) searchState.scope = prev.scope;
+    await renderSearchResults(prev.search, { keepScroll: true, restoring: true });
     if (typeof prev.scrollY === "number") window.scrollTo(0, prev.scrollY);
     return;
   }
@@ -1213,12 +1218,20 @@ els.langButtons.forEach((btn) => {
 });
 
 // ---------- Search ----------
-// Client-side, over the loaded feed: every paragraph's Japanese and English text, the
-// tables' cells, and article headings. Matching is on NFKC-normalised, lower-cased text
-// (so full-width and half-width forms, and upper/lower case, match each other). Several
-// words separated by spaces must all occur in the same paragraph, in the same language.
+// Client-side, across EVERY feed in the index (not just the open one): each paragraph's
+// Japanese and English text, the tables' cells, and article headings. Matching is on
+// NFKC-normalised, lower-cased text (full-width/half-width forms and upper/lower case match
+// each other). Several words separated by spaces must all occur in the same paragraph, in
+// the same language. Feeds are loaded and indexed once, on the first search.
 
-const searchState = { index: null, query: "", terms: [], timer: null };
+const searchState = {
+  feeds: null,       // Map feedId -> {feedId, manifest, items, byId}
+  loading: null,     // Promise while the index is being built
+  query: "", terms: [], timer: null,
+  scope: "all",      // "all" | a feedId
+  returnTo: null,    // {feedId, articleId} open before the search began
+  run: 0,            // guards against out-of-order async renders
+};
 
 function searchClean(s) {
   return (s || "").replace(/\{\{T:[^}]+\}\}/g, " ").replace(/\{\{F:[^}]+\}\}/g, " ").replace(/[_^]\{([^}]*)\}/g, "$1");
@@ -1237,51 +1250,80 @@ function normWithMap(s) {
   return { n, map };
 }
 function splitTerms(q) {
-  return q.split(/[\s\u3000]+/).map(searchNorm).filter(Boolean);
+  return q.split(/[\s　]+/).map(searchNorm).filter(Boolean);
 }
 
-function buildSearchIndex() {
+function buildFeedIndex(feedId, manifest, feed, tables) {
   const tableText = {};
   const cellText = (rows) => (rows || []).flat().map((c) => (c == null ? "" : typeof c === "string" ? c : c.text || "")).join(" ");
-  for (const t of Object.values(state.tables?.tables || {})) {
+  for (const t of Object.values(tables?.tables || {})) {
     const e = (tableText[t.node_id] ||= { ja: "", en: "" });
     e.ja += " " + cellText(t.rows_ja);
     e.en += " " + cellText(t.rows_en);
   }
   const items = [];
-  const walk = (node, articleId) => {
+  const byId = new Map();  // node id -> {node, ancestors: [nodes]}
+  const walk = (node, ancestors, articleId) => {
+    byId.set(node.id, { node, ancestors });
     if (node.type === "article") {
       articleId = node.id;
       const ja = [node.number, node.heading].filter(Boolean).join(" ");
       const en = [formatNumberEn(node.number, "条"), node.heading_en].filter(Boolean).join(" ");
-      items.push({ kind: "heading", articleId, nodeId: node.id, ja, en, nja: searchNorm(ja), nen: searchNorm(en) });
-    }
-    if (articleId && node.type !== "article" && (node.text_ja || node.text_en)) {
+      items.push({ feedId, kind: "heading", articleId, nodeId: node.id, ja, en, nja: searchNorm(ja), nen: searchNorm(en) });
+    } else if (articleId && (node.text_ja || node.text_en)) {
       const t = tableText[node.id] || { ja: "", en: "" };
       const ja = searchClean(node.text_ja) + t.ja;
       const en = searchClean(node.text_en) + t.en;
-      items.push({ kind: "text", articleId, nodeId: node.id, ja, en, nja: searchNorm(ja), nen: searchNorm(en) });
+      items.push({ feedId, kind: "text", articleId, nodeId: node.id, ja, en, nja: searchNorm(ja), nen: searchNorm(en) });
     }
-    for (const c of node.children || []) walk(c, articleId);
+    for (const c of node.children || []) walk(c, [...ancestors, node], articleId);
   };
-  walk(state.feed.root, null);
-  return items;
+  walk(feed.root, [], null);
+  return { feedId, manifest, items, byId };
 }
 
-function findMatches(terms) {
-  if (!searchState.index) searchState.index = buildSearchIndex();
-  const langs = state.lang === "ja" ? ["ja", "en"] : ["en", "ja"];
-  const groups = new Map();  // articleId -> {articleId, heading: bool, hits: []}
-  for (const item of searchState.index) {
-    const lang = langs.find((l) => terms.every((t) => item["n" + l].includes(t)));
-    if (!lang) continue;
-    let g = groups.get(item.articleId);
-    if (!g) groups.set(item.articleId, (g = { articleId: item.articleId, heading: false, hits: [] }));
-    if (item.kind === "heading") g.heading = true;
-    g.hits.push({ item, lang });
+function ensureSearchIndex() {
+  if (searchState.feeds) return Promise.resolve(searchState.feeds);
+  if (!searchState.loading) {
+    searchState.loading = (async () => {
+      const m = new Map();
+      for (const opt of els.feedPicker.options) {
+        const [manifest, feed, , , tables] = await loadFeedData(opt.value);
+        m.set(opt.value, buildFeedIndex(opt.value, manifest, feed, tables));
+      }
+      searchState.feeds = m;
+      return m;
+    })().catch((e) => { searchState.loading = null; throw e; });
   }
-  // Articles whose heading matches first; otherwise document order.
-  return [...groups.values()].sort((a, b) => (b.heading ? 1 : 0) - (a.heading ? 1 : 0));
+  return searchState.loading;
+}
+
+function feedTitle(fi) {
+  const m = fi.manifest || {};
+  return (state.lang === "en" ? (m.title_en || m.title_ja) : (m.title_ja || m.title_en)) || fi.feedId;
+}
+
+// Groups of hits per article, per feed, in the feed list's order; within a feed, articles
+// whose heading matches come first, then document order.
+function findMatches(terms) {
+  const langs = state.lang === "ja" ? ["ja", "en"] : ["en", "ja"];
+  const perFeed = [];
+  for (const fi of searchState.feeds.values()) {
+    const groups = new Map();
+    for (const item of fi.items) {
+      const lang = langs.find((l) => terms.every((t) => item["n" + l].includes(t)));
+      if (!lang) continue;
+      let g = groups.get(item.articleId);
+      if (!g) groups.set(item.articleId, (g = { fi, articleId: item.articleId, heading: false, hits: [] }));
+      if (item.kind === "heading") g.heading = true;
+      g.hits.push({ item, lang });
+    }
+    const list = [...groups.values()].sort((a, b) => (b.heading ? 1 : 0) - (a.heading ? 1 : 0));
+    // A heading-only match still counts once.
+    const count = list.reduce((n, g) => n + Math.max(1, g.hits.filter((x) => x.item.kind === "text").length), 0);
+    if (list.length) perFeed.push({ fi, groups: list, count });
+  }
+  return perFeed;
 }
 
 // A short excerpt around the first match, with every term marked.
@@ -1315,71 +1357,118 @@ function snippetNode(text, terms, radius = 36) {
 const SEARCH_MAX_ARTICLES = 150;
 const SEARCH_HITS_PER_ARTICLE = 3;
 
-function renderSearchResults(query, opts = {}) {
+async function renderSearchResults(query, opts = {}) {
   const terms = splitTerms(query);
   if (!terms.length) return;
+  const run = ++searchState.run;
   // Where Esc / clearing the box goes back to: the article open before the search began
   // (not one opened from the results).
-  if (state.view !== "search" && !opts.restoring) searchState.returnTo = state.activeArticleId;
+  if (state.view !== "search" && !opts.restoring) searchState.returnTo = { feedId: state.feedId, articleId: state.activeArticleId };
   searchState.query = query;
   searchState.terms = terms;
   state.view = "search";
   setActiveTOC(null);
   updateBackButton();
 
-  const groups = findMatches(terms);
-  // A heading-only match still counts once.
-  const nHits = groups.reduce((n, g) => n + Math.max(1, g.hits.filter((x) => x.item.kind === "text").length), 0);
+  if (!searchState.feeds) {
+    els.reader.innerHTML = "";
+    els.reader.appendChild(el("h2", "node-heading", UI_STRINGS.searchTitle[state.lang]));
+    els.reader.appendChild(el("p", "search-hint", UI_STRINGS.searchLoading[state.lang]));
+    await ensureSearchIndex();
+    if (run !== searchState.run || state.view !== "search") return;  // superseded meanwhile
+  }
+
+  const perFeed = findMatches(terms);
+  if (searchState.scope !== "all" && !perFeed.some((f) => f.fi.feedId === searchState.scope)) searchState.scope = "all";
+  const shown = searchState.scope === "all" ? perFeed : perFeed.filter((f) => f.fi.feedId === searchState.scope);
+  const total = perFeed.reduce((n, f) => n + f.count, 0);
+  const totalArticles = perFeed.reduce((n, f) => n + f.groups.length, 0);
+
   els.reader.innerHTML = "";
-  const h = el("h2", "node-heading", UI_STRINGS.searchTitle[state.lang]);
-  els.reader.appendChild(h);
+  els.reader.appendChild(el("h2", "node-heading", UI_STRINGS.searchTitle[state.lang]));
   const summary = el("div", "search-summary");
   summary.appendChild(el("span", "search-query", query));
-  summary.append(" — " + (groups.length ? UI_STRINGS.searchCount[state.lang](nHits, groups.length) : UI_STRINGS.searchNone[state.lang]));
+  summary.append(" — " + (total ? UI_STRINGS.searchCount[state.lang](total, totalArticles) : UI_STRINGS.searchNone[state.lang]));
   els.reader.appendChild(summary);
-  if (!groups.length) els.reader.appendChild(el("p", "search-hint", UI_STRINGS.searchHint[state.lang]));
-
-  for (const g of groups.slice(0, SEARCH_MAX_ARTICLES)) {
-    const entry = state.byId.get(g.articleId);
-    if (!entry) continue;
-    const art = entry.node;
-    const card = el("div", "search-group");
-    const groupsAbove = (entry.ancestors || []).map((id) => state.byId.get(id)?.node).filter((n) => n && STRUCTURAL_TYPES.includes(n.type));
-    const path = el("div", "search-path");
-    appendRich(path, groupsAbove.map((n) => [displayNumber(n), displayHeading(n)].filter(Boolean).join(" ")).join(" / "));
-    const title = el("a", "search-title");
-    title.href = "#";
-    const titleText = [displayNumber(art), displayHeading(art)].filter(Boolean).join(" ");
-    const headHit = g.hits.find((x) => x.item.kind === "heading");
-    if (headHit) title.appendChild(snippetNode(titleText, terms, 200));
-    else appendRich(title, titleText);
-    title.addEventListener("click", (e) => { e.preventDefault(); openSearchResult(g.articleId, g.articleId); });
-    card.append(path, title);
-
-    const textHits = g.hits.filter((x) => x.item.kind === "text");
-    for (const hit of textHits.slice(0, SEARCH_HITS_PER_ARTICLE)) {
-      const row = el("a", "search-hit");
-      row.href = "#";
-      const p = state.byId.get(hit.item.nodeId)?.node;
-      if (p?.type === "paragraph" && p.number) row.appendChild(el("span", "search-para", state.lang === "ja" ? `第${p.number}項` : `para. ${displayNumber(p)}`));
-      row.appendChild(snippetNode(hit.item[hit.lang], terms));
-      if (hit.lang !== state.lang) row.appendChild(el("span", "search-lang", hit.lang === "ja" ? "日本語" : "English"));
-      row.addEventListener("click", (e) => { e.preventDefault(); openSearchResult(g.articleId, hit.item.nodeId); });
-      card.appendChild(row);
-    }
-    if (textHits.length > SEARCH_HITS_PER_ARTICLE) {
-      card.appendChild(el("div", "search-more", UI_STRINGS.searchMoreInArticle[state.lang](textHits.length - SEARCH_HITS_PER_ARTICLE)));
-    }
-    els.reader.appendChild(card);
+  if (!total) {
+    els.reader.appendChild(el("p", "search-hint", UI_STRINGS.searchHint[state.lang]));
+    return;
   }
-  if (groups.length > SEARCH_MAX_ARTICLES) els.reader.appendChild(el("p", "search-hint", UI_STRINGS.searchTruncated[state.lang](SEARCH_MAX_ARTICLES)));
-  if (!opts.keepScroll && els.reader.getBoundingClientRect().top < 0) els.reader.scrollIntoView({ behavior: "instant", block: "start" });
+
+  // Scope chips: all regulations, or one of those with hits.
+  const chips = el("div", "search-scopes");
+  chips.setAttribute("role", "tablist");
+  const chip = (scope, label, count) => {
+    const b = el("button", "search-scope" + (searchState.scope === scope ? " active" : ""));
+    b.type = "button";
+    b.setAttribute("role", "tab");
+    b.setAttribute("aria-selected", String(searchState.scope === scope));
+    b.title = label;
+    b.append(el("span", "search-scope-label", label), el("span", "search-scope-count", String(count)));
+    b.addEventListener("click", () => { searchState.scope = scope; renderSearchResults(searchState.query, { keepScroll: true, restoring: true }); });
+    return b;
+  };
+  chips.appendChild(chip("all", UI_STRINGS.searchAll[state.lang], total));
+  for (const f of perFeed) chips.appendChild(chip(f.fi.feedId, feedTitle(f.fi), f.count));
+  els.reader.appendChild(chips);
+  els.reader.appendChild(el("p", "search-keys", UI_STRINGS.searchKeysHint[state.lang]));
+
+  let shownArticles = 0;
+  for (const f of shown) {
+    const head = el("h3", "search-feed");
+    head.append(feedTitle(f.fi), el("span", "search-feed-count", UI_STRINGS.searchCount[state.lang](f.count, f.groups.length)));
+    els.reader.appendChild(head);
+    for (const g of f.groups) {
+      if (shownArticles++ >= SEARCH_MAX_ARTICLES) break;
+      els.reader.appendChild(renderSearchGroup(g, terms));
+    }
+  }
+  if (shownArticles > SEARCH_MAX_ARTICLES) els.reader.appendChild(el("p", "search-hint", UI_STRINGS.searchTruncated[state.lang](SEARCH_MAX_ARTICLES)));
+  // Bring the results into view when they start off-screen (above, or — on a phone, where the
+  // contents menu sits above the reader — far below).
+  const top = els.reader.getBoundingClientRect().top;
+  if (!opts.keepScroll && (top < 0 || top > window.innerHeight * 0.6)) els.reader.scrollIntoView({ behavior: "instant", block: "start" });
 }
 
-function openSearchResult(articleId, nodeId) {
-  state.backStack.push({ search: searchState.query, feedId: state.feedId, scrollY: getCurrentScrollY() });
+function renderSearchGroup(g, terms) {
+  const { fi } = g;
+  const entry = fi.byId.get(g.articleId);
+  const art = entry.node;
+  const card = el("div", "search-group");
+  const path = el("div", "search-path");
+  appendRich(path, entry.ancestors.filter((n) => STRUCTURAL_TYPES.includes(n.type)).map((n) => [displayNumber(n), displayHeading(n)].filter(Boolean).join(" ")).join(" / "));
+  const title = el("a", "search-title search-target");
+  title.href = "#";
+  const titleText = [displayNumber(art), displayHeading(art)].filter(Boolean).join(" ") || art.id;
+  if (g.heading) title.appendChild(snippetNode(titleText, terms, 200));
+  else appendRich(title, titleText);
+  title.addEventListener("click", (e) => { e.preventDefault(); openSearchResult(fi.feedId, g.articleId, g.articleId); });
+  card.append(path, title);
+
+  const textHits = g.hits.filter((x) => x.item.kind === "text");
+  for (const hit of textHits.slice(0, SEARCH_HITS_PER_ARTICLE)) {
+    const row = el("a", "search-hit search-target");
+    row.href = "#";
+    const p = fi.byId.get(hit.item.nodeId)?.node;
+    if (p?.type === "paragraph" && p.number) row.appendChild(el("span", "search-para", state.lang === "ja" ? `第${p.number}項` : `para. ${displayNumber(p)}`));
+    row.appendChild(snippetNode(hit.item[hit.lang], terms));
+    if (hit.lang !== state.lang) row.appendChild(el("span", "search-lang", hit.lang === "ja" ? "日本語" : "English"));
+    row.addEventListener("click", (e) => { e.preventDefault(); openSearchResult(fi.feedId, g.articleId, hit.item.nodeId); });
+    card.appendChild(row);
+  }
+  if (textHits.length > SEARCH_HITS_PER_ARTICLE) {
+    card.appendChild(el("div", "search-more", UI_STRINGS.searchMoreInArticle[state.lang](textHits.length - SEARCH_HITS_PER_ARTICLE)));
+  }
+  return card;
+}
+
+async function openSearchResult(feedId, articleId, nodeId) {
+  rememberSearch(searchState.query);
+  state.backStack.push({ search: searchState.query, scope: searchState.scope, feedId: state.feedId, scrollY: getCurrentScrollY() });
+  if (feedId !== state.feedId) await loadFeed(feedId);
   state.pendingHighlight = searchState.terms;
   renderArticleView(articleId, nodeId === articleId ? undefined : nodeId);
+  updateBackButton();
 }
 
 // Mark every occurrence of the terms in the rendered article (text inside one DOM text
@@ -1409,28 +1498,90 @@ function highlightTerms(root, terms) {
   }
 }
 
-function exitSearch() {
+async function exitSearch() {
   if (state.view !== "search") return;
-  const back = searchState.returnTo || state.activeArticleId;
-  if (back) renderArticleView(back);
+  searchState.run++;
+  const back = searchState.returnTo;
+  if (back?.feedId && back.feedId !== state.feedId) await loadFeed(back.feedId);
+  const articleId = back?.articleId || state.activeArticleId;
+  if (articleId && state.byId.has(articleId)) renderArticleView(articleId);
+}
+
+// ---- recent searches (per browser; storage can be unavailable, so every access is guarded)
+const RECENT_KEY = "reg-reader-recent-searches-v1";
+function recentSearches() { try { return JSON.parse(localStorage.getItem(RECENT_KEY) || "[]"); } catch (e) { return []; } }
+function rememberSearch(q) {
+  q = (q || "").trim();
+  if (!q) return;
+  const list = [q, ...recentSearches().filter((x) => x !== q)].slice(0, 8);
+  try { localStorage.setItem(RECENT_KEY, JSON.stringify(list)); } catch (e) { /* not kept */ }
+}
+const recentBox = document.getElementById("search-recent");
+function showRecent() {
+  const list = recentSearches();
+  if (els.searchInput.value.trim() || !list.length) { recentBox.hidden = true; return; }
+  recentBox.innerHTML = "";
+  const head = el("div", "search-recent-head");
+  head.appendChild(el("span", null, UI_STRINGS.recentTitle[state.lang]));
+  const clear = el("button", "search-recent-clear", UI_STRINGS.recentClear[state.lang]);
+  clear.type = "button";
+  clear.addEventListener("mousedown", (e) => {
+    e.preventDefault();
+    try { localStorage.removeItem(RECENT_KEY); } catch (err) { /* ignore */ }
+    recentBox.hidden = true;
+  });
+  head.appendChild(clear);
+  recentBox.appendChild(head);
+  for (const q of list) {
+    const b = el("button", "search-recent-item", q);
+    b.type = "button";
+    // mousedown, not click: it fires before the input's blur hides this box
+    b.addEventListener("mousedown", (e) => {
+      e.preventDefault();
+      els.searchInput.value = q;
+      recentBox.hidden = true;
+      onSearchInput(true);
+    });
+    recentBox.appendChild(b);
+  }
+  recentBox.hidden = false;
 }
 
 function onSearchInput(immediate) {
   clearTimeout(searchState.timer);
   const run = () => {
     const q = els.searchInput.value.trim();
-    if (!q) return exitSearch();
+    if (!q) { showRecent(); return exitSearch(); }
+    recentBox.hidden = true;
     // A single ASCII letter matches nearly everything; one kanji is a meaningful query.
     if (/^[\x00-\x7f]+$/.test(q) && q.replace(/\s/g, "").length < 2) return;
+    if (immediate) rememberSearch(q);
     renderSearchResults(q);
   };
   if (immediate) run();
   else searchState.timer = setTimeout(run, 250);
 }
+
+function searchTargets() { return [...els.reader.querySelectorAll(".search-target")]; }
 els.searchInput.addEventListener("input", () => onSearchInput(false));
+els.searchInput.addEventListener("focus", showRecent);
+els.searchInput.addEventListener("blur", () => setTimeout(() => { recentBox.hidden = true; }, 100));
 els.searchInput.addEventListener("keydown", (e) => {
   if (e.key === "Enter") { e.preventDefault(); onSearchInput(true); }
-  else if (e.key === "Escape") { els.searchInput.value = ""; exitSearch(); els.searchInput.blur(); }
+  else if (e.key === "Escape") { els.searchInput.value = ""; recentBox.hidden = true; exitSearch(); els.searchInput.blur(); }
+  else if (e.key === "ArrowDown" && state.view === "search") {
+    const first = searchTargets()[0];
+    if (first) { e.preventDefault(); recentBox.hidden = true; first.focus(); }
+  }
+});
+// Arrow keys move through the results; Esc goes back to the search box.
+els.reader.addEventListener("keydown", (e) => {
+  if (state.view !== "search" || !e.target.classList?.contains("search-target")) return;
+  const list = searchTargets();
+  const i = list.indexOf(e.target);
+  if (e.key === "ArrowDown" && i < list.length - 1) { e.preventDefault(); list[i + 1].focus(); list[i + 1].scrollIntoView({ block: "nearest" }); }
+  else if (e.key === "ArrowUp") { e.preventDefault(); if (i > 0) { list[i - 1].focus(); list[i - 1].scrollIntoView({ block: "nearest" }); } else els.searchInput.focus(); }
+  else if (e.key === "Escape") { e.preventDefault(); els.searchInput.focus(); }
 });
 document.addEventListener("keydown", (e) => {
   if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return;

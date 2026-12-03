@@ -12,8 +12,10 @@ just translate it.
 
 ## What it does
 
-- **Search** — the box at the top (or press `/`) searches the whole regulation in Japanese
-  and English at once, tables included; full-width/half-width and upper/lower case are
+- **Search across every regulation** — the box at the top (or press `/`) searches all the
+  regulations in the reader at once, in Japanese and English, tables included. Chips above
+  the results narrow them to one regulation, results are grouped by regulation, ↑/↓ move
+  through them, and recent searches appear under the empty box; full-width/half-width and upper/lower case are
   treated alike, and several words separated by spaces must all appear in the same
   paragraph. Results are grouped by article with highlighted excerpts; opening one
   highlights the words in the article, and a back button returns to the results.
