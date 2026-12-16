@@ -107,8 +107,8 @@ Japanese with a note):
   labour banks, Norinchukin, Shoko Chukin, agricultural and fishery co-ops; the leverage
   notices; the TLAC notice for ultimate designated parent companies)
 
-224 of the notification's 247 citations of other instruments jump into these texts, to the
-paragraph and item. The other 23 keep their written summary where one exists: the bank and
+225 of the notification's 247 citations of other instruments jump into these texts, to the
+paragraph and item. The other 22 open a note saying why they can't link: the bank and
 bank-holding-company TLAC notices (scanned PDFs), articles the shinkin notice prints as 【略】,
 gazette-only notices and unidentified notices cited in the 附則.
 

@@ -196,10 +196,12 @@ Three layers, run in this order after content is ingested:
     service worker (the site is ~80 MB).
 - Cross-references, all chapters: 3175. 2687 internal resolved, 160 internal unresolved (amending-附則 citations
   into notices not in the feed, and item citations that can't be tied to an item), 81 `internal_unavailable`.
-  External: **224 of 247 link into the full-text feeds** (paragraph + `target_items`), via
+  External: **225 of 247 link into the full-text feeds** (paragraph + `target_items`), via
   `link_external_refs.py <feed_id>`, which re-links every external ref of the whole feed on each run
   (`LAW_NAME_TO_FEED`; also repairs a missing/truncated `external_name` and item-only citations that carry
-  the previous one's 条/項). The 23 others are `external_unavailable`: bank/BHC TLAC notices (scanned PDFs),
+  the previous one's 条/項, and 同条第N号 after one). The 22 others are `external_unavailable`, every one with a popover
+  note (`explain_unavailable` writes the two known reasons: 2015-numbered self-citations in the 附則, relabelled
+  「この告示（改正当時の条番号）」, and shinkin articles 19–41, which the FSA PDF omits): bank/BHC TLAC notices (scanned PDFs),
   shinkin-notice articles printed 【略】, gazette-only notices, （未特定の告示） in the 附則. Earlier, 224 also got a summary written from the official text (e-Gov / the FSA's
   PDFs; `external_item_summary_*` with confidence `verified_from_source`, plus `external_provision_*`,
   `external_excerpt_ja`, `external_source_url`, shown in the ref popover), 20 still without content (not found, or

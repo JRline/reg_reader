@@ -120,6 +120,39 @@ def para_no(p):
 
 
 ITEM_ONLY_RE = re.compile(rf"^第{N}号")
+SAME_ART_RE = re.compile(r"^同条(?=第)")
+ART_ONLY_RE = re.compile(rf"^.*?(第{N}条(?:の{N})*)")
+
+# The full title of this notification: 附則 citations that follow it name provisions of this notice as numbered
+# when the amending notice was made, not today's articles.
+SELF_TITLE = "最終指定親会社及びその子法人等の保有する資産等に照らし当該最終指定親会社及びその子法人等の自己資本の充実の状況が適当であるかどうかを判断するための基準"
+SELF_NOTE = {
+    "external_name": "この告示（改正当時の条番号）",
+    "external_name_en": "This notification (article numbers as they were at the time of the amendment)",
+    "external_item_summary_ja": "改正告示の附則が、この告示自体の条項を当時の条番号で引用したものです。その後の改正で条番号や内容が変わっているため（例：現行の第四十七条はSA―CCR）、現行の条文にはリンクしていません。",
+    "external_item_summary_en": "The amending notice's supplementary provisions cite this notification itself, by the article numbers it had at that time. Later amendments renumbered and rewrote those provisions (today's Article 47 is SA-CCR, for example), so the citation is not linked to the current text.",
+}
+# Shinkin notice: its international-standard chapters (第四章・第五章, Articles 19 to 41) are printed as 【略】 in
+# the FSA's consolidated PDF, so they are not in the fsa-shinkin-capital feed.
+SHINKIN_NOTE = {
+    "external_item_summary_ja": "信用金庫告示の国際統一基準の章（第四章・第五章、第十九条〜第四十一条）は、金融庁が公表している参考版PDFでは【略】として省略されているため、本文を収録できません。正式な条文は官報で確認してください。",
+    "external_item_summary_en": "The Shinkin Bank notice's international-standard chapters (Chapters 4 and 5, Articles 19 to 41) are left out (【略】) of the consolidated reference PDF the FSA publishes, so their text could not be included. The official text is in the Official Gazette (官報).",
+}
+SHINKIN_INTL_RE = re.compile(rf"^(?:同告示)?第(?P<art>{N})条")
+
+
+def explain_unavailable(ref, node, text):
+    """A note for the popover of a citation that cannot link, where the reason is known."""
+    name = ref.get("external_name")
+    if name in ("（未特定の告示）", SELF_NOTE["external_name"]) and ".fusoku." in node["id"] and SELF_TITLE in text:
+        ref.update(SELF_NOTE)
+        ref["external_item_summary_confidence"] = None
+    elif name == "信用金庫告示":
+        m = SHINKIN_INTL_RE.match(ref["raw_text"])
+        if m and 19 <= ja_refs.k2i(m.group("art")) <= 41:
+            ref.update(SHINKIN_NOTE)
+            ref["external_source_url"] = None
+            ref["external_item_summary_confidence"] = None
 ART_PREFIX_RE = re.compile(rf"^.*?(第{N}条(?:の{N})*(?:第{N}項)?)")
 
 
@@ -194,6 +227,10 @@ def main():
                     name = full
             if ITEM_ONLY_RE.match(raw) and prev and prev[0] == name:
                 raw = prev[1] + raw  # 「…第十六条の二第一項第五号、第五号の二及び第九号」: the items carry over
+            elif SAME_ART_RE.match(raw) and prev and prev[0] == name:
+                am = ART_ONLY_RE.match(prev[1])
+                if am:
+                    raw = am.group(1) + raw[2:]  # 「連結財務諸表規則第二条第四号…同条第八号」
             if link(r, name, raw):
                 linked += 1
                 pm = ART_PREFIX_RE.match(raw)
@@ -203,6 +240,7 @@ def main():
                 r["target_feed"] = None
                 r["target_ids"] = []
                 r.pop("target_items", None)
+                explain_unavailable(r, node, text)
                 unavailable.append((node["id"], r["raw_text"], r.get("external_name")))
     feed_path.write_text(json.dumps(feed, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"external citations linked into full texts: {linked}; not available: {len(unavailable)}")
