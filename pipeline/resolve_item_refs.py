@@ -75,6 +75,47 @@ def item_structure(clauses):
     return items
 
 
+# 第一条第七号ロ, 第五条第二項第一号, 前条第三号, 同項第二号 …: reresolve_refs.py resolves the article
+# or paragraph part; this pins the item inside it (for 第一条, the definition itself).
+ABS_ITEM_RE = re.compile(
+    rf"^(?:第{N}条(?:の{N})*|前条|次条|同条)?(?:第{N}項|前項|次項|同項)?(?<=[条項])"
+    rf"第(?P<n>{N})号(?:の(?P<n2>{N}))?{SUB}$")
+
+
+def pin_items_in_target(r, by_id):
+    """For a resolved citation naming an item of another article/paragraph, point at that item."""
+    m = ABS_ITEM_RE.match(r["raw_text"])
+    if not m or r.get("resolution_status") != "resolved" or not r.get("target_ids"):
+        return False
+    target = by_id.get(r["target_ids"][-1])
+    if target is None:
+        return False
+    if target.get("type") == "article":  # 第N条第M号 = the item of its (first) paragraph
+        paras = [c for c in target.get("children", []) if c.get("type") == "paragraph"]
+        target = paras[0] if paras else None
+    if target is None or target.get("type") != "paragraph":
+        return False
+    clauses = target.get("clauses_ja") or []
+    if "".join(c["text"] for c in clauses) != (target.get("text_ja") or ""):
+        return False
+    items = item_structure(clauses)
+    v = (ja_refs.k2i(m.group("n")),) + ((ja_refs.k2i(m.group("n2")),) if m.group("n2") else ())
+    it = next((x for x in items if marker_value(x[2]) == v), None)
+    if not it:
+        return False
+    path = [it[0]]
+    if m.group("sub"):
+        sub = next((x for x in it[3] if x[2] == m.group("sub")), None)
+        if not sub:
+            return False
+        path.append(sub[0])
+    new = {"target_ids": [target["id"]], "target_items": [path]}
+    if any(r.get(k) != v2 for k, v2 in new.items()):
+        r.update(new)
+        return True
+    return False
+
+
 def walk(node):
     yield node
     for c in node.get("children", []):
@@ -167,6 +208,10 @@ def main():
     path = FEEDS_DIR / feed_id / "feed.json"
     feed = json.loads(path.read_text(encoding="utf-8"))
     changed = sum(resolve_paragraph(n, feed_id) for n in walk(feed["root"]) if n.get("type") == "paragraph")
+    by_id = {n["id"]: n for n in walk(feed["root"])}
+    pinned = sum(pin_items_in_target(r, by_id) for n in walk(feed["root"]) for r in n.get("refs", [])
+                 if r.get("scope") == "internal" and not r.get("target_items") or (r.get("target_items") and ABS_ITEM_RE.match(r["raw_text"])))
+    print(f"citations of another provision's item pinned to that item: {pinned}")
     path.write_text(json.dumps(feed, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"item-level citations newly resolved/updated: {changed}")
 

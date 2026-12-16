@@ -375,6 +375,7 @@ def main():
                 was_unresolved = r.get("resolution_status") != "resolved"
                 r["resolution_status"] = status
                 r["target_ids"] = target_ids
+                r.pop("target_items", None)  # item pins are re-derived by resolve_item_refs.py
                 r["target_feed"] = feed_id if status == "resolved" else None
                 if status == "resolved" and was_unresolved:
                     stats["newly_resolved"] += 1
