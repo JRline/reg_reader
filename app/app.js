@@ -450,10 +450,18 @@ function renderArticleView(articleId, scrollToId) {
 
   if (scrollToId && scrollToId !== articleId) {
     const block = els.reader.querySelector(`[data-node-id="${cssEscape(scrollToId)}"]`);
-    if (block) {
-      block.scrollIntoView({ behavior: "smooth", block: "center" });
-      block.classList.add("flash");
-      setTimeout(() => block.classList.remove("flash"), 1400);
+    // An item-level ref points at items inside the paragraph: go to those, not the whole block.
+    const items = (state.pendingItems || [])
+      .map((path) => block?.querySelector(`.enum-block[data-item-path="${path.join(".")}"]`))
+      .filter(Boolean);
+    state.pendingItems = null;
+    const targets = items.length ? items : block ? [block] : [];
+    if (targets.length) {
+      targets[0].scrollIntoView({ behavior: "smooth", block: "center" });
+      for (const t of targets) {
+        t.classList.add("flash");
+        setTimeout(() => t.classList.remove("flash"), 1400);
+      }
     }
   } else if (!renderArticleView.firstDone) {
     // The very first render on page load stays at the top of the page, so the notice banner
@@ -832,7 +840,7 @@ window.addEventListener("scroll", () => { if (!varTip.hidden) hideVarTip(true); 
 // marker. The real signal is SEQUENCE: a genuine イロハ marker is always the next unused
 // character in traditional iroha order within its list, so we only accept a candidate
 // that matches the expected next character, tracked per enumeration run in renderClauses.
-const LEVEL1_RE = /^([一二三四五六七八九十]+(?:の[一二三四五六七八九十]+)?)/;
+const LEVEL1_RE = /^([一二三四五六七八九十百]+(?:の[一二三四五六七八九十]+)?)/;
 const LEVEL2_RE = /^([イロハニホヘトチリヌルヲワカヨタレソツネナラムウヰノオクヤマケフコエテアサキユメミシヱヒモセス])/;
 const LEVEL3_RE = /^([\(（][0-9０-９]+[\)）])/;
 const IROHA_ORDER = "イロハニホヘトチリヌルヲワカヨタレソツネナラムウヰノオクヤマケフコエテアサキユメミシヱヒモセス";
@@ -845,7 +853,11 @@ const EN_ROMAN_RE = /^(\([ivxl]+(?:-\d+)?\))/;
 const EN_LETTER_RE = /^(\(([a-z])(?:-\d+)?\))/;
 const LETTER_ORDER = "abcdefghijklmnopqrstuvwxyz";
 
-function detectItemMarker(text, irohaIndex) {
+// lastLevel1: the numeric value of the previous level-1 marker in this list. A marker with 百
+// is accepted only when the list has already reached the 90s (第一条 has items 百–百十九),
+// so text such as 「百パーセント」 at the start of a continuation clause isn't taken for one.
+// pipeline/resolve_item_refs.py counts items with the same rules — keep them in step.
+function detectItemMarker(text, irohaIndex, lastLevel1 = 0) {
   const mLetter = text.match(EN_LETTER_RE);
   if (mLetter && mLetter[2] === LETTER_ORDER[irohaIndex + 1]) {
     return { level: 2, marker: mLetter[1], rest: text.slice(mLetter[1].length), irohaPos: irohaIndex + 1 };
@@ -854,7 +866,7 @@ function detectItemMarker(text, irohaIndex) {
   if (mRoman) return { level: 1, marker: mRoman[1], rest: text.slice(mRoman[1].length) };
 
   const m1 = text.match(LEVEL1_RE);
-  if (m1) return { level: 1, marker: m1[1], rest: text.slice(m1[1].length) };
+  if (m1 && !(m1[1].includes("百") && lastLevel1 < 90)) return { level: 1, marker: m1[1], rest: text.slice(m1[1].length) };
 
   const m2 = text.match(LEVEL2_RE);
   if (m2 && m2[1] === IROHA_ORDER[irohaIndex + 1]) {
@@ -881,10 +893,14 @@ function renderClauses(node) {
   let irohaIndex = -1; // resets per paragraph; also reset whenever a new level-1 item starts a fresh nested list
   let currentDepth = 1; // carried onto a marker-less continuation, so it indents with the item it continues
   let itemBlock = null; // the .enum-block that following clauses belong to, until the next marker
-  const openItemBlock = (depth) => {
+  // Ordinal path of each item block — "k" for the k-th 号 (0-based), "k.j" for its j-th
+  // イロハ sub-item — which item-level refs (`target_items`) point at.
+  let l1 = -1, l2 = -1, lastLevel1 = 0;
+  const openItemBlock = (depth, path) => {
     itemBlock = document.createElement("div");
     itemBlock.className = "enum-block";
     itemBlock.style.setProperty("--enum-depth", depth);
+    if (path) itemBlock.dataset.itemPath = path;
     frag.appendChild(itemBlock);
   };
   for (const clause of clauses) {
@@ -893,10 +909,17 @@ function renderClauses(node) {
     if (clause.in_parenthetical) span.classList.add("in-parenthetical");
     let bodyText = clause.text;
     if (clause.clause_type === "enumeration_item") {
-      const detected = detectItemMarker(clause.text, irohaIndex);
+      const detected = detectItemMarker(clause.text, irohaIndex, lastLevel1);
       if (detected) {
         currentDepth = detected.level;
-        openItemBlock(currentDepth);
+        let path = null;
+        if (detected.level === 1) {
+          l1++; l2 = -1; path = String(l1);
+          lastLevel1 = kanjiToInt(detected.marker.split("の")[0]) || lastLevel1 + 1;
+        } else if (detected.level === 2 && l1 >= 0) {
+          l2++; path = `${l1}.${l2}`;
+        }
+        openItemBlock(currentDepth, path);
         const markerEl = document.createElement("span");
         markerEl.className = "item-marker";
         markerEl.textContent = detected.marker;
@@ -1078,6 +1101,7 @@ async function onRefClick(e, ref) {
         if (article.id !== state.activeArticleId) {
           state.backStack.push({ feedId: state.feedId, articleId: state.activeArticleId, scrollY: getCurrentScrollY() });
         }
+        state.pendingItems = ref.target_items || null;
         renderArticleView(article.id, targetId);
         return;
       }
@@ -1114,36 +1138,52 @@ async function goBack() {
 
 function showPopover(e, ref) {
   const p = els.popover;
+  const ja = state.lang === "ja";
+  let sticky = false;  // rich content stays until a click elsewhere; short notes fade
   if (ref.scope === "external") {
-    const name = state.lang === "ja" ? (ref.external_name || ref.raw_text) : (ref.external_name_en || ref.external_name || ref.raw_text);
-    const summary = state.lang === "ja" ? ref.external_item_summary_ja : ref.external_item_summary_en;
-    let html = `<strong>${escapeHtml(name)}</strong>`;
+    const name = ja ? (ref.external_name || ref.raw_text) : (ref.external_name_en || ref.external_name || ref.raw_text);
+    const provision = ja ? ref.external_provision_ja : (ref.external_provision_en || ref.external_provision_ja);
+    const summary = ja ? ref.external_item_summary_ja : ref.external_item_summary_en;
+    let html = `<strong>${escapeHtml(name)}${provision ? " " + escapeHtml(provision) : ""}</strong>`;
     if (summary) {
-      html += `<br>${escapeHtml(summary)}`;
-      if (ref.external_item_summary_confidence === "general_knowledge") {
-        html += state.lang === "ja"
-          ? `<br><span class="confidence-flag">⚠ 一般知識に基づく未検証の要約です</span>`
-          : `<br><span class="confidence-flag">⚠ Unverified — based on general knowledge, not the source text</span>`;
+      sticky = true;
+      html += `<div class="pop-summary">${escapeHtml(summary)}</div>`;
+      if (ref.external_excerpt_ja) {
+        html += `<blockquote class="pop-excerpt" lang="ja">${escapeHtml(ref.external_excerpt_ja)}</blockquote>`;
+      }
+      if (ref.external_item_summary_confidence === "verified_from_source") {
+        html += `<div class="pop-meta">${ja ? "✓ 原文を確認して作成した要約（AI作成・非公式）" : "✓ Summarised from the official text (AI-generated, unofficial)"}</div>`;
+      } else if (ref.external_item_summary_confidence === "general_knowledge") {
+        html += ja
+          ? `<div class="confidence-flag">⚠ 一般知識に基づく未検証の要約です</div>`
+          : `<div class="confidence-flag">⚠ Unverified — based on general knowledge, not the source text</div>`;
+      }
+      if (ref.external_source_url && /^https:\/\//.test(ref.external_source_url)) {
+        html += `<a class="pop-source" href="${escapeHtml(ref.external_source_url)}" target="_blank" rel="noopener">${ja ? "出典（原文）を開く ↗" : "Open the official text ↗"}</a>`;
       }
     } else {
-      html += state.lang === "ja"
+      html += ja
         ? `<br><span style="opacity:.7">この条項の要約はまだありません: "${escapeHtml(ref.raw_text)}"</span>`
         : `<br><span style="opacity:.7">No summary yet for this specific citation: "${escapeHtml(ref.raw_text)}"</span>`;
     }
     p.innerHTML = html;
   } else if (ref.resolution_status === "internal_unavailable") {
-    p.textContent = state.lang === "ja"
+    p.textContent = ja
       ? `文書内の参照（未収録の範囲）: "${ref.raw_text}"`
       : `Internal reference to a part of this document not yet loaded: "${ref.raw_text}"`;
   } else {
-    p.textContent = state.lang === "ja"
+    p.textContent = ja
       ? `未解決の参照: "${ref.raw_text}"`
       : `Unresolved reference: "${ref.raw_text}"`;
   }
-  p.style.left = `${Math.min(e.clientX + 8, window.innerWidth - 300)}px`;
+  p.style.left = `${Math.max(8, Math.min(e.clientX + 8, window.innerWidth - Math.min(380, window.innerWidth - 16) - 8))}px`;
   p.style.top = `${e.clientY + 12}px`;
   p.hidden = false;
-  setTimeout(() => { p.hidden = true; }, 4500);
+  // keep it on screen: flip above the click when it would run off the bottom
+  const h = p.getBoundingClientRect().height;
+  if (e.clientY + 12 + h > window.innerHeight - 8) p.style.top = `${Math.max(8, e.clientY - h - 12)}px`;
+  clearTimeout(showPopover.timer);
+  if (!sticky) showPopover.timer = setTimeout(() => { p.hidden = true; }, 4500);
 }
 
 document.addEventListener("click", (e) => {

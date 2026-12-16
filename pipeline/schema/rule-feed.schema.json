@@ -137,13 +137,22 @@
               "external_item_summary_confidence": {
                 "type": ["string", "null"],
                 "enum": ["stated_in_text", "general_knowledge", "verified_from_source", null],
-                "description": "'stated_in_text' = the citing sentence itself explains what the cited provision means. 'general_knowledge' = an unverified best guess made without reading the external law's actual text — flag it as such in the UI. 'verified_from_source' = the external law's actual text has been fetched and digitized (see target_feed/target_ids), so this summary is grounded in a real, checkable source, not a guess."
+                "description": "'stated_in_text' = the citing sentence itself explains what the cited provision means. 'general_knowledge' = an unverified best guess made without reading the external law's actual text — flag it as such in the UI. 'verified_from_source' = the external law's actual text has been fetched and read (digitized in another feed — see target_feed/target_ids — or at external_source_url), so this summary is grounded in a real, checkable source, not a guess."
               },
               "target_ids": {
                 "type": "array",
                 "items": { "type": "string" },
                 "default": [],
                 "description": "Resolved node id(s). Usually one; e.g. '前二項' (the preceding two paragraphs) resolves to two. Empty until ingest.py resolves it."
+              },
+              "external_provision_ja": { "type": ["string", "null"], "description": "The cited provision of the external instrument, normalised (e.g. 第十四条の二第一項), as identified when its text was fetched." },
+              "external_provision_en": { "type": ["string", "null"], "description": "Same in English (e.g. Article 14-2, paragraph (1))." },
+              "external_excerpt_ja": { "type": ["string", "null"], "description": "A short verbatim excerpt of the official Japanese text of the cited provision." },
+              "external_source_url": { "type": ["string", "null"], "description": "Where the official text was read (e-Gov law page or the FSA's PDF)." },
+              "target_items": {
+                "type": "array",
+                "items": { "type": "array", "items": { "type": "integer", "minimum": 0 }, "minItems": 1, "maxItems": 2 },
+                "description": "Item-level citations (第三号, 前号, 第七号ロ…; resolve_item_refs.py): ordinal paths into the target paragraph's item list — [k] = its k-th 号 (0-based), [k, j] = that item's j-th イロハ sub-item. 号-items are not nodes (CLAUDE.md rule 6), so target_ids names the paragraph and this pins the item."
               },
               "target_feed": {
                 "type": ["string", "null"],

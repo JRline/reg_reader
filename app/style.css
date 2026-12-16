@@ -330,6 +330,7 @@ mark.search-mark { background: var(--mark-bg); color: var(--mark-text); border-r
   transition: background-color .2s ease, border-color .2s ease;
 }
 .node-block.flash { animation: flash 1.4s ease; }
+.enum-block.flash { animation: flash 1.4s ease; }
 @keyframes flash { 0% { background: var(--accent-bg); border-color: var(--accent); } 100% { background: var(--bg-card); border-color: var(--border); } }
 
 .node-heading { font-weight: 700; margin: 0 0 4px; font-size: 1.05em; }
@@ -495,9 +496,16 @@ body.cues-off .cue { border-bottom: none; padding-bottom: 0; }
 .ref.ref-internal { color: var(--accent); }
 .ref.ref-external { color: var(--text-muted); border-bottom-style: dashed; }
 
+.pop-summary { margin-top: 4px; }
+.pop-excerpt { margin: 6px 0 0; padding: 4px 8px; border-left: 3px solid var(--border); color: var(--text-muted); font-size: 0.92em; line-height: 1.6; }
+.pop-meta { margin-top: 6px; color: var(--text-muted); font-size: 0.85em; }
+.pop-source { display: inline-block; margin-top: 4px; color: var(--accent); font-size: 0.9em; }
 .ref-popover {
   position: fixed;
-  max-width: 280px;
+  max-width: min(380px, calc(100vw - 16px));
+  max-height: 70vh;
+  overflow-y: auto;
+  box-sizing: border-box;
   background: var(--bg-panel);
   border: 1px solid var(--border);
   border-radius: 8px;
