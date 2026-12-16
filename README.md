@@ -88,7 +88,10 @@ with the following:
 
 - the Japanese text, and an English draft translation for every article
 - 234 formulas, transcribed from the PDF's formula images, and 105 tables
-- 3,175 cross-references, of which 2,393 resolve to an actual target
+- 3,175 cross-references: 2,690 jump to their target — item-level ones (第三号, 前号,
+  第一条第七号ロ) straight to the cited item or definition — and 224 citations of other laws
+  and notices open a summary written from the official text, with a verbatim excerpt and a
+  link to the source (e-Gov or the FSA); 3,158 are links in the English view too
 
 **Supporting feeds** — real, sourced excerpts of the laws and notices it cites most:
 
@@ -101,10 +104,9 @@ with the following:
 **What's deliberately not resolved.** The remaining cross-references are flagged, not
 guessed:
 
-- other laws and notices that aren't in the reader yet — the list of what to fetch is
-  `pipeline/EXTERNAL_INFO_REQUESTS.md`
-- item-level citations (前号/次号/第N号) that the current data model can't address
-  precisely (see `CLAUDE.md` for why)
+- a few citations of other notices whose text couldn't be read (e.g. articles the FSA's
+  consolidated PDF prints as 【略】) — they say so instead of showing a guess
+- item-level citations that can't be tied to a specific item
 - 「」-quoted replacement phrases (読替え), which name provisions rather than cite them
 - citations inside the amending 附則 that point into amending notices that aren't part of
   this feed

@@ -182,9 +182,31 @@ Three layers, run in this order after content is ingested:
 - 7 feeds total: `fsa-basel-cap-jp`, `jp-banking-act`, `jp-fiea`,
   `jp-fiea-enforcement-order`, `jp-mof-consolidated-fs-regulation`,
   `jp-payment-services-act`, `jp-tlac-notification`.
-- Cross-references, all chapters: 3175, of which 2369 internal + 24 external are resolved. The rest:
-  - 478 are item-level (rule 6) or 附則 citations into notices that aren't in the feed
-  - 223 are `external_unavailable` (other institutions' capital/leverage notices and
+- Cross-references, all chapters: 3175. 2687 internal resolved, 160 internal unresolved (amending-附則 citations
+  into notices not in the feed, and item citations that can't be tied to an item), 81 `internal_unavailable`.
+  External: 3 linked to digitized feeds, 224 carry a summary written from the official text (e-Gov / the FSA's
+  PDFs; `external_item_summary_*` with confidence `verified_from_source`, plus `external_provision_*`,
+  `external_excerpt_ja`, `external_source_url`, shown in the ref popover), 20 still without content (not found, or
+  2015-numbered citations of this notice itself that were deliberately not applied). 3158 of 3175 refs have an
+  English anchor (`text_en`), so they link in the English view.
+  - **Item-level citations are resolved after all** (rule 6 still holds — items are not nodes):
+    `resolve_item_refs.py` points 第N号/前号/次号/同号/前N号/前各号 (+イロハ) at the paragraph and adds
+    `target_items` = ordinal paths into its item list; it also pins citations of another provision's item
+    (第一条第七号ロ — i.e. jumps to definitions — 第五条第二項第一号, 前条第三号) to that item. The app scrolls to
+    and flashes the item (`data-item-path` on `.enum-block`). Python and app.js count items with the same rules
+    (incl. a 百-marker only once a list is in the 90s) — keep `item_structure` and `detectItemMarker` in step.
+  - **Post-pass order** is now: reresolve_refs → resolve_item_refs → link_external_refs → apply_xref_fills →
+    refine_clauses → annotate_cues. reresolve drops `target_items` when it re-resolves a ref; resolve_item_refs
+    re-derives them. Run them in this order.
+  - `pipeline/xref/` holds the sub-agent work behind the fills (BRIEF.md, work lists, outputs):
+    `anchors_out_*.json` (English anchors, validated verbatim substrings; a bare numeral only if unique in the
+    paragraph) and `ext_out_*.json` (official-text summaries; only `status: verified` is applied).
+    `apply_xref_fills.py` re-applies them idempotently — rerun it after rebuilding a chapter.
+  - The renderer pairs refs that share an anchor ("that paragraph" ×3) with their occurrences in order, across a
+    paragraph's clauses (`usedRefs` in renderClauses).
+  - Older note — what was still unresolved before this pass:
+  - 478 were item-level (rule 6) or 附則 citations into notices that aren't in the feed
+  - 223 were `external_unavailable` (other institutions' capital/leverage notices and
     statutes). What to fetch is listed in `pipeline/EXTERNAL_INFO_REQUESTS.md`, which goes
     to an agent with web access.
   - 81 are `internal_unavailable`: 「」-quoted replacement phrases (読替え) that name provisions of the cited

@@ -213,7 +213,9 @@ nothing):
 
 ```bash
 python3 pipeline/reresolve_refs.py     fsa-basel-cap-jp fsa-basel-cap-jp.ch2   # internal citations
+python3 pipeline/resolve_item_refs.py  fsa-basel-cap-jp                         # item-level citations (第三号, 前号, 第一条第七号ロ)
 python3 pipeline/link_external_refs.py fsa-basel-cap-jp fsa-basel-cap-jp.ch2   # cross-feed citations
+python3 pipeline/apply_xref_fills.py                                            # English anchors + external summaries kept in pipeline/xref/
 python3 pipeline/refine_clauses.py     fsa-basel-cap-jp fsa-basel-cap-jp.ch2   # clause splitting
 python3 pipeline/annotate_cues.py      fsa-basel-cap-jp fsa-basel-cap-jp.ch2   # in-clause cues (after refine)
 ```
