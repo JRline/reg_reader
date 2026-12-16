@@ -893,6 +893,7 @@ function renderClauses(node) {
   let irohaIndex = -1; // resets per paragraph; also reset whenever a new level-1 item starts a fresh nested list
   let currentDepth = 1; // carried onto a marker-less continuation, so it indents with the item it continues
   let itemBlock = null; // the .enum-block that following clauses belong to, until the next marker
+  const usedRefs = new Set(); // refs already linked in an earlier clause of this paragraph
   // Ordinal path of each item block — "k" for the k-th 号 (0-based), "k.j" for its j-th
   // イロハ sub-item — which item-level refs (`target_items`) point at.
   let l1 = -1, l2 = -1, lastLevel1 = 0;
@@ -934,7 +935,7 @@ function renderClauses(node) {
     // Cue offsets index clause.text; the marker (and its trailing space) was cut off the
     // front of bodyText, so shift them by however much was removed.
     const cut = clause.text.length - bodyText.length;
-    span.appendChild(renderTextWithRefs(bodyText, node.refs || [], shiftCues(clause.cues, cut, bodyText.length)));
+    span.appendChild(renderTextWithRefs(bodyText, node.refs || [], shiftCues(clause.cues, cut, bodyText.length), usedRefs));
     (itemBlock || frag).appendChild(span);
   }
   return frag;
@@ -1035,17 +1036,25 @@ function buildCueTree(cues) {
   return roots;
 }
 
-function renderTextWithRefs(text, refs, cues = []) {
+// `used` (shared by all the clauses of one paragraph, which are rendered in order) makes refs
+// pair with their occurrences in sequence: when several refs share an anchor ("that paragraph"
+// three times, each pointing somewhere else) the first occurrence links the first ref, the next
+// occurrence — in this clause or a later one — the next ref, and so on.
+function renderTextWithRefs(text, refs, cues = [], used = new Set()) {
   const refKey = state.lang === "ja" ? "raw_text" : "text_en";
+  // longest anchors first (so a short one never claims part of a longer one); equal lengths
+  // keep document order (Array.sort is stable)
   const applicable = refs
-    .filter((r) => r[refKey] && text.includes(r[refKey]))
+    .filter((r) => r[refKey] && !used.has(r) && text.includes(r[refKey]))
     .sort((a, b) => b[refKey].length - a[refKey].length);
   const matches = [];
   for (const ref of applicable) {
     const needle = ref[refKey];
-    const idx = text.indexOf(needle);
-    if (idx !== -1 && !matches.some((m) => idx < m.end && idx + needle.length > m.start)) {
+    let idx = text.indexOf(needle);
+    while (idx !== -1 && matches.some((m) => idx < m.end && idx + needle.length > m.start)) idx = text.indexOf(needle, idx + 1);
+    if (idx !== -1) {
       matches.push({ start: idx, end: idx + needle.length, ref });
+      used.add(ref);
     }
   }
   matches.sort((a, b) => a.start - b.start);

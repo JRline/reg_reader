@@ -23,8 +23,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).parent.parent
-# The renderer links an anchor at its FIRST occurrence in the paragraph, so a bare numeral such
-# as "(2)" would land on whichever "(2)" comes first — those are left unlinked instead.
+# The renderer links anchors at their occurrences in order, so a bare numeral such as "(2)" could
+# land on an unrelated "(2)" — it is applied only when it occurs exactly once in the paragraph.
 BARE_NUMERAL_RE = __import__("re").compile(r"^\(?(?:[0-9]+|[ivxlcdm]+|[a-z])(?:-[0-9]+)?\)?$")
 XREF = Path(__file__).parent / "xref"
 
@@ -69,7 +69,7 @@ def main():
                     a = anchors[key]
                     if a is None:
                         stats["anchors_null"] += 1
-                    elif isinstance(a, str) and a.strip() and a in (n.get("text_en") or "") and not BARE_NUMERAL_RE.match(a.strip()):
+                    elif isinstance(a, str) and a.strip() and a in (n.get("text_en") or "") and (not BARE_NUMERAL_RE.match(a.strip()) or n["text_en"].count(a) == 1):
                         r["text_en"] = a
                         stats["anchors_applied"] += 1
                         changed = True

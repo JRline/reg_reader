@@ -1,0 +1,1361 @@
+[
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch1.art1.p1",
+  "text_ja": "この告示において、次の各号に掲げる用語の意義は、当該各号に定めるところによる。一子法人等金融商品取引法(以下「法」という。)第五十七条の二第九項に規定する子法人等をいう。二証券化取引原資産に係る信用リスクを優先劣後構造の関係にある二以上のエクスポージャーに階層化し、その一部又は全部を第三者に移転する性質を有する取引をいう。ただし、特定貸付債権、第三十二条の二第一項に規定する特定貸付債権向けエクスポージャー、第三十七条第一項に規定する事業用不動産関連エクスポージャー及び第三十七条の三に規定するADC向けエクスポージャーに該当するものを除く。二の二再証券化取引証券化取引のうち、原資産の一部又は全部が証券化エクスポージャーである取引をいう。ただし、次のいずれかに該当するものを除く。イ原資産の全部が証券化エクスポージャーである証券化取引であって、当該証券化取引に係るエクスポージャーのキャッシュ・フローが、いかなる状況においても、証券化エクスポージャーを含まない一の原資産プールによる一の証券化取引に係るエクスポージャーのキャッシュ・フローとして再現できるものロ日本国政府、我が国の地方公共団体又は第二十八条第一項に規定する我が国の政府関係機関((1)から(3)までにおいて「国等」という。)により、中小企業に対する金融の円滑化を主たる目的として行われる証券化取引であって、次に掲げる要件の全てに該当するもの(１)国等がオリジネーターとして当該証券化取引に係る最劣後部分を保有するものであること。(２)国等が法令に基づいて当該証券化取引の勘定を区分して経理することとされていること。(３)国等が当該証券化取引の原資産に係るデフォルト情報を定期的に公表していること。ハ第二百四十五条の三第二項に規定する適格短期STC証券化エクスポージャーに該当するもの三内部格付手法採用最終指定親会社先進的内部格付手法採用最終指定親会社と基礎的内部格付手法採用最終指定親会社を総称していう。四事業法人等向けエクスポージャー事業法人向けエクスポージャー、ソブリン向けエクスポージャー及び金融機関等向けエクスポージャーを総称していう。五リテール向けエクスポージャー居住用不動産向けエクスポージャー、適格リボルビング型リテール向けエクスポージャー及びその他リテール向けエクスポージャーを総称していう。六適格引当金内部格付手法を適用するエクスポージャー(証券化エクスポージャーに係るものを除く。)のうち第百二十六条第一項から第六項まで及び第八項の規定により期待損失額を算出するものに対して計上されている次に掲げるものをいう。イ個別貸倒引当金ロ部分直接償却ハ特定海外債権引当勘定又はこれに相当するものニ第百二十七条の規定により内部格付手法により算出される信用リスク・アセットの額に対応するものとして区分された一般貸倒引当金七金融機関次に掲げる者をいう。イ預金保険法(昭和四十六年法律第三十四号)第二条第一項に規定する金融機関ロ預金保険法第二条第五項に規定する銀行持株会社等ハ農林中央金庫ニ農業協同組合法(昭和二十二年法律第百三十二号)第十条第一項第三号の事業を行う農業協同組合及び農業協同組合連合会ホ水産業協同組合法(昭和二十三年法律第二百四十二号)第十一条第一項第四号の事業を行う漁業協同組合及び同法第八十七条第一項第四号の事業を行う漁業協同組合連合会並びに同法第九十三条第一項第二号の事業を行う水産加工業協同組合及び同法第九十七条第一項第二号の事業を行う水産加工業協同組合連合会ヘ第一種金融商品取引業者(金融商品取引業者(法第二条第九項に規定する金融商品取引業者をいう。以下同じ。)であって法第二十八条第一項に規定する第一種金融商品取引業を行う者をいう。以下同じ。)ト最終指定親会社(法第五十七条の十二第三項に規定する最終指定親会社をいう。以下同じ。)七の二中央清算機関法第二条第二十八項に規定する金融商品債務引受業を営む者及び商品先物取引法(昭和二十五年法律第二百三十九号)第二条第十七項に規定する商品取引債務引受業を営む者並びに外国の法令に準拠して設立された法人で外国において金融商品債務引受業又は商品取引債務引受業と同種類の業務を行う者をいう。七の三適格中央清算機関最終指定親会社が第二百四十八条の八第一項に定めるところにより信用リスク・アセットの額を算出するに当たって必要な情報を最終指定親会社に提供している者であって、次に掲げる者をいう。イ法第二条第二十九項に規定する金融商品取引清算機関ロ商品先物取引法第二条第十八項に規定する商品取引清算機関ハ外国の中央清算機関のうち当該中央清算機関が設立された国において適切な規制及び監督の枠組みが構築されており、かつ、当該規制及び監督を受けている者八標準的手法第三章に定めるところにより、信用リスク・アセットの額を算出する手法をいう。九株式等エクスポージャー次に掲げるものをいう。イ株式又は次に掲げる性質の全てを有するもの(１)償還されないこと。(２)発行体の債務を構成するものではないこと。(３)発行体に対する残余財産分配請求権又は剰余金配当請求権を付与するものであること。ロ金融機関のTier1資本の額(次条第二号の算式におけるTier1資本の額をいう。)に算入される資本調達手段(自己資本に算入される株式その他の金融商品を総称していう。以下同じ。)と同様の仕組みの金融商品ハ発行体の債務を構成する金融商品であって、次に掲げる性質のいずれかを有するもの(１)発行体が当該債務の支払を無期限に繰り延べることができること。(２)発行体による一定数のイ若しくはロに掲げる金融商品の発行により債務を支払うことが条件とされていること、又は発行体が一定数のイ及びロに掲げる金融商品の発行により債務の支払に充当することができること。(３)発行体による不特定数のイ若しくはロに掲げる金融商品の発行により債務を支払うことが条件とされており、かつ、他の条件が同じ場合は債務額の変動が一定数のイ及びロに掲げる金融商品の額に連動するものであること、又は発行体の裁量でその支払方法を選択できること。(４)当該金融商品の保有者がイ又はロに掲げる金融商品による弁済を要求する選択権を有すること。ただし、当該金融商品が債務と同様の性質を有するものとして取引されている場合又は債務として扱うことが適当であると認められる場合を除く。ニ返済額が株式からの収益に連動する債務、株式の保有と同様の経済的効果をもたらす意図の下に組成された債務、有価証券、派生商品取引その他の金融商品十標準的手法採用最終指定親会社信用リスク・アセットの額の計算において内部格付手法を使用しない最終指定親会社及び連結子法人等(最終指定親会社の子法人等であって、連結自己資本規制比率(次条に規定する連結自己資本規制比率をいう。第九十三号、第九十五号及び第九十八号において同じ。)の算出に当たり連結の範囲に含まれるものをいう。以下同じ。)をいう。十一レポ形式の取引担保付きで行う証券の貸借取引及び証券の買戻又は売戻条件付売買をいう。十二内部格付手法第四章に定めるところにより、信用リスク・アセットの額を算出する手法をいう。十二の二内部モデル方式第六章第二節に定めるところにより、金融機関独自のモデルを用いてマーケット・リスク相当額を算出する方式をいう。十二の三内部モデル方式採用最終指定親会社マーケット・リスク相当額の算出において第二百五十条の承認を受けて内部モデル方式を使用する最終指定親会社をいう。十二の四標準的方式第六章第三節に定めるところにより、マーケット・リスク相当額を算出する方式をいう。十二の五標準的方式採用最終指定親会社マーケット・リスク相当額の算出において内部モデル方式を使用せず、標準的方式を使用する最終指定親会社をいう。十二の六簡易的方式第六章第四節に定めるところにより、マーケット・リスク相当額を算出する方式をいう。十三簡易的方式採用最終指定親会社マーケット・リスク相当額の算出において簡易的方式のみを使用する最終指定親会社をいう。十四適格格付機関金融庁長官が別に定める者をいう。十五信用リスク区分適格格付機関の格付に対応するものとして金融庁長官が別に定める区分又は経済協力開発機構若しくは輸出信用機関のカントリー・リスク・スコア(経済協力開発機構の公的輸出信用ガイドライン取極めに基づいて付与されるカントリー・リスク・スコアをいい、輸出信用機関が当該取極めに基づいて付与するカントリー・リスクの評価の区分がこれと異なる場合には、当該輸出信用機関の区分をカントリー・リスク・スコアに紐付けたうえで用いるものとする。以下同じ。)に対応するものとして第四章において定める区分をいう。十六証券化エクスポージャー証券化取引に係るエクスポージャーをいう。十六の二再証券化エクスポージャー再証券化取引に係るエクスポージャーをいう。十七クレジット・デリバティブ次に掲げるものをいう。イ法第二条第二十一項第五号に掲げる取引のうち同号イに掲げる事由に係る取引ロ法第二条第二十二項第六号に掲げる取引のうち同号イに掲げる事由に係る取引ハ法第二条第二十三項に規定する外国市場デリバティブ取引のうちイに掲げる取引に類似する取引十八プロテクション提供者クレジット・デリバティブにより、信用リスク削減効果(第三章第六節に規定する信用リスク削減手法が、エクスポージャーの信用リスクを削減する効果をいう。以下同じ。)を提供する者をいう。十八の二適格プロテクション提供者プロテクション提供者のうち、次のイ又はロに掲げる最終指定親会社の区分に応じ、当該イ又はロに定めるものをいう。イ標準的手法採用最終指定親会社第九十八条各号に掲げるものロ内部格付手法採用最終指定親会社第四章第四節に規定する最低要件を満たす債務者格付を付与したもの十九ファースト・トゥ・デフォルト型クレジット・デリバティブクレジット・デリバティブのうち、あらかじめ複数の法人又は資産を指定し、あらかじめ定められた信用事由がそれらについて最初に発生したときに信用リスク削減効果を提供し、契約が終了するものをいう。二十セカンド・トゥ・デフォルト型クレジット・デリバティブクレジット・デリバティブのうち、あらかじめ複数の法人又は資産を指定し、あらかじめ定められた信用事由がそれらについて二番目に発生したときに信用リスク削減効果を提供し、契約が終了するものをいう。二十一適格金融資産担保簡便手法(第三章第六節第四款に定める計算手法をいう。以下同じ。)を用いる場合にあっては第六十五条各号に掲げるものを、包括的手法(同節第三款に定める計算手法をいう。以下同じ。)を用いる場合にあっては第六十六条に定めるものをいう。二十二原資産次に掲げるいずれかに該当する資産をいう。イ資産譲渡型証券化取引においてオリジネーターその他の者が証券化目的導管体に譲渡する資産ロ合成型証券化取引においてクレジット・デリバティブの原債権、被保証債権又は被担保債権等二十二の二原資産プール証券化取引において信用リスクの移転の対象となった全ての原資産の集合をいう。二十三上場株式取引所金融商品市場(法第二条第十七項に規定する取引所金融商品市場をいう。以下同じ。)、店頭売買有価証券市場(法第六十七条第二項に規定する店頭売買有価証券市場をいう。以下同じ。)又は外国金融商品市場(法第二条第八項第三号ロに規定する外国金融商品市場をいう。以下同じ。)において売買されている株式をいう。二十四ポートフォリオ一又は二以上の取引及び資産の集合をいう。二十五ヒストリカル・データ過去に実際に発生した価格変動を表す数値をいう。二十六ネット・ポジション対当する(あるポジションと他のポジションが、相互に他方のポジションから生じうる損失を減少させる状態にあることをいう。以下同じ。)ポジション同士を相殺した結果として残るポジションをいう。二十七ポジション取引又は資産の持ち高をいう。二十八バリュー・アット・リスク特定のポジションを一定期間保有すると仮定した場合において、将来の価格変動により一定の確率の範囲内で予想される最大の損失額をいう。二十九原債権クレジット・デリバティブによる信用リスク削減効果の対象となるエクスポージャーをいう。三十決済のための参照債務第九十六条第一号に規定する事由の発生に基づく支払額の算定に用いられる債務及び原債権の債務者の債務で決済を行う場合に決済のために引き渡すことが認められる債務を総称していう。三十一信用事由判断のための参照債務クレジット・デリバティブについて第九十六条第一号に規定する事由の発生の有無を判断するために用いることができる債務をいう。三十二特定順位参照型クレジット・デリバティブクレジット・デリバティブのうち、複数の法人又は資産を指定し、それらについてあらかじめ特定された順位で発生した信用事由のみに基づいて信用リスク削減効果を提供し、契約が終了するものをいう。三十三基礎的内部格付手法採用最終指定親会社事業法人等向けエクスポージャーについてLGD及びEADの推計値を用いないことを条件として、内部格付手法を使用することについて金融庁長官の承認を受けた最終指定親会社及び連結子法人等をいう。三十四先進的内部格付手法採用最終指定親会社事業法人等向けエクスポージャーについてLGD及びEADの推計値を用いて内部格付手法を使用することについて金融庁長官の承認を受けた最終指定親会社及び連結子法人等をいう。三十五事業法人向けエクスポージャー法人、信託、事業者たる個人その他これらに準ずるもの(以下「事業法人」という。)に対するエクスポージャー(ソブリン向けエクスポージャー又は金融機関等向けエクスポージャーに該当するものを除く。)をいう。三十六ソブリン向けエクスポージャー次に掲げるエクスポージャーをいう。イ中央政府及び中央銀行向けエクスポージャーロ地方公共団体向けエクスポージャー(特定の事業からの収入のみをもって返済されることとなっているものを除く。)ハ地方公共団体金融機構向けエクスポージャーニ第二十八条に規定する我が国の政府関係機関に対するエクスポージャーホ土地開発公社、地方住宅供給公社及び地方道路公社向けエクスポージャーヘ外国の中央政府以外の公共部門(中央政府以外の公共部門とは、各国が定めたそれぞれの公共部門の定義に従う。以下同じ。)向けエクスポージャーであって、当該公共部門が設立された国内の自己資本規制比率規制においてソブリン向けエクスポージャーとして扱われているものト国際復興開発銀行、国際金融公社、多数国間投資保証機関、国際開発協会、アジア開発銀行、アフリカ開発銀行、欧州復興開発銀行、米州開発銀行、欧州投資銀行、欧州投資基金、北欧投資銀行、カリブ開発銀行、イスラム開発銀行、予防接種のための国際金融ファシリティ、欧州評議会開発銀行及びアジアインフラ投資銀行向けエクスポージャーチ国際決済銀行、国際通貨基金、欧州中央銀行、欧州連合、欧州安定メカニズム及び欧州金融安定ファシリティ向けエクスポージャーリ信用保証協会等(信用保証協会、農業信用基金協会及び漁業信用基金協会をいう。以下同じ。)向けエクスポージャー三十七金融機関等向けエクスポージャー次に掲げるエクスポージャーをいう。イ金融機関(第七号ロに掲げる者を除く。次号イ(1)において同じ。)に対するエクスポージャーロ外国の中央政府以外の公共部門向けエクスポージャーであって、当該公共部門が設立された国内における取扱いにおいて金融機関に対するエクスポージャーとして扱われているものハ国際開発銀行(複数の国によって創設され、経済及び社会開発プロジェクトに対して資金供給又は専門的な見地からの助言を行う機関をいう。以下同じ。)に対するエクスポージャー(前号トに掲げるものを除く。)ニ外国証券業者(法第五十八条に規定する外国証券業者をいう。以下同じ。)及び外国の最終指定親会社に対するエクスポージャーホ外国銀行(銀行法(昭和五十六年法律第五十九号)第十条第二項第八号に規定する外国銀行をいう。以下同じ。)、銀行持株会社(同法第二条第十三項に規定する銀行持株会社をいう。以下同じ。)及び銀行持株会社に準ずる外国の会社に対するエクスポージャーヘ第三十一条において第三十条の規定によりリスク・ウェイトを適用することとされている金融商品取引業者、最終指定親会社及び最終指定親会社に準ずる外国の会社、経営管理会社(国内に本店その他の主たる営業所又は事務所を有する法人(最終指定親会社を除く。)であって、当該法人及び当該法人の子会社(財務諸表等の用語、様式及び作成方法に関する規則(昭和三十八年大蔵省令第五十九号)第八条第三項に規定する子会社をいう。)のうちに第一種金融商品取引業者を含み、かつ、当該法人が作成する連結財務諸表に基づき合算自己資本及び所要自己資本の計算を行っている者又はこれに準ずる外国の者をいう。以下同じ。)並びに外国証券業者に対するエクスポージャート第三十一条の二において第三十条の規定によりリスク・ウェイトを適用することとされている保険会社(保険業法(平成七年法律第百五号)第二条第二項に規定する保険会社をいう。以下同じ。)及び保険持株会社(同法第二条第十六項に規定する保険持株会社をいう。以下同じ。)に対するエクスポージャー三十七の二大規模規制金融機関等向けエクスポージャー事業法人等向けエクスポージャーのうち、次に掲げる者に対するエクスポージャーをいう。イ大規模規制金融機関(次に掲げる者をいう。ロ(2)において同じ。)(１)規制金融機関(金融機関、保険会社若しくは少額短期保険業者(保険業法第二条第十八項に規定する少額短期保険業者をいう。第三条第三項において同じ。)若しくはこれらに準ずる外国の者又は銀行持株会社、保険持株会社若しくはこれらに準ずる外国の者をいう。以下同じ。)であってその連結貸借対照表の資産の部に計上した額が千億合衆国ドルに相当する額以上である者(２)(1)に掲げる者の子会社等(金融商品取引法施行令(昭和四十年政令第三百二十一号。以下「令」という。)第十五条の十六の二第二項に規定する子会社等をいう。以下同じ。)ロ非規制金融機関(金融業、保険業その他これらに類する業種に属する事業を主たる事業として営む者(これに準ずる外国の者を含む。)であって、次に掲げる者以外のもの(金融機関その他の金融システムに影響を及ぼすと認められる者と高い相関関係を有しないと認められる者を除く。)をいう。)(１)規制金融機関三十七の三トレード・エクスポージャー派生商品取引、レポ形式の取引及び長期決済期間取引(第四十六条第二項に規定する長期決済期間取引をいう。第十四条第一号及び第四十五条第一項において同じ。)並びにこれらに関する担保の提供により生ずるエクスポージャーをいう。三十七の四直接清算参加者トレード・エクスポージャーに係る債務を、引受け、更改その他の方法により負担させる契約を中央清算機関との間で直接締結する者をいう。三十七の五間接清算参加者直接清算参加者を通じて中央清算機関に対するトレード・エクスポージャーを有する者をいう。三十七の六清算基金自ら及び他の直接清算参加者が中央清算機関に対し債務不履行又は支払不能により損失を与えた場合における当該損失を補填するために、直接清算参加者が中央清算機関に預託する金銭その他の財産をいう。三十八居住用不動産向けエクスポージャー次に掲げる貸付けのいずれかであって、同様のリスク特性を有するエクスポージャーで構成されるプールに属し、当該プール単位で管理されているものをいう。イ不動産を所有し、当該不動産に居住する個人向けの貸付けロ次に掲げる要件の全てを満たす貸付け(１)個人向けであること。(２)資金使途が住宅の建設、取得、増改築その他の住宅関連費用に限定されていること。(３)次に掲げる要件のいずれかに該当すること。(i)賃貸に供する目的でないこと。(ii)賃貸に供する目的である場合には、返済が専ら資金使途の目的である住宅からの賃料その他の収入に依存していないこと。(４)一の債務者に対するエクスポージャーの額(第三章第六節に規定する信用リスク削減手法を適用する前のものであり、かつ、資金使途が住宅の建設、取得、増改築その他の住宅関連費用に限定されているもの(賃貸に供する目的である場合には、返済が専ら当該住宅からの賃料その他の収入に依存しているものを除く。)とする。)が一億円以下であること。三十九適格リボルビング型リテール向けエクスポージャー同様のリスク特性を有するエクスポージャーで構成されるプールに属するエクスポージャーであって、当該プール単位で管理されており、かつ、次に掲げる性質の全てを有するものをいう。イ契約上定められた上限の範囲内で、債務の残高が債務者の任意の判断で変動し得るエクスポージャー(以下「リボルビング型エクスポージャー」という。)であって、無担保で、かつ、信用供与枠の維持について契約が締結されておらず、最終指定親会社等(最終指定親会社又はその連結子法人等をいう。以下同じ。)が無条件に取り消し得るものであること。ロ個人向けのエクスポージャーであること。ハ一個人に対する残高の上限が一千万円以下であること。ニ当該エクスポージャーの属するポートフォリオにおけるPDの低いエクスポージャーの損失率(経済的損失に基づいて計算したものをいう。以下同じ。)のボラティリティが低いこと。ホ当該エクスポージャーの損失率のデータが損失のボラティリティを検証することが可能な形式で保存されていること。三十九の二トランザクターに対する適格リボルビング型リテール向けエクスポージャー適格リボルビング型リテール向けエクスポージャーのうち、次のイ又はロに掲げる場合の区分に応じ、当該イ又はロに定める要件を満たすものをいう。イクレジット・カードの利用に係るエクスポージャー(当該クレジット・カードを提示して、特定の販売業者から商品若しくは権利を購入し、又は特定の役務の提供の事業を営む者から有償で役務の提供を受けることにより発生する債務に係るエクスポージャーに限る。)の場合過去十二月にわたり、遅滞なく、定められた時期に返済が履行されていること。ロイに掲げる場合以外の場合過去十二月にわたり債務の残高が零であること。四十その他リテール向けエクスポージャー次のイ又はロに掲げるエクスポージャーのうち居住用不動産向けエクスポージャー及び適格リボルビング型リテール向けエクスポージャーに該当しないものであって、同様のリスク特性を有するエクスポージャーで構成されるプールに属し、かつ、当該プール単位で管理されているものをいう。イ個人向けのエクスポージャー(事業性のものを除く。)ロイに該当しないエクスポージャーであって、一の債務者に対するエクスポージャーの合計額から信用保証協会等により保証されたエクスポージャーの額を控除した額が一億円未満のもの(当該控除した額が一時的に一億円以上となる場合を含む。)四十一LGDEADに対するデフォルトしたエクスポージャーに生じる損失額の割合をいう。四十二EADデフォルト時におけるエクスポージャーの額をいう。四十三プロジェクト・ファイナンス事業法人向けエクスポージャーのうち、発電プラント、化学プラント、鉱山事業、交通インフラ、環境インフラ、通信インフラその他の特定の事業に対する信用供与のうち、利払い及び返済の原資を主として当該事業からの収益に限定し、かつ、信用供与の条件を通じて信用供与を行った者が当該事業の有形資産及び当該有形資産からの収益について相当程度の支配権を有しているものをいう。四十四オブジェクト・ファイナンス事業法人向けエクスポージャーのうち、船舶、航空機、衛星、鉄道、車両その他の有形資産の取得のための信用供与のうち、利払い及び返済の原資を当該有形資産からの収益に限定し、当該有形資産を担保の目的とするものであって、かつ、信用供与の条件を通じて信用供与を行った者が当該有形資産及び当該有形資産からの収益について相当程度の支配権を有しているものをいう。四十五コモディティ・ファイナンス事業法人向けエクスポージャーのうち、原油、金属、穀物その他の商品取引所(商品先物取引法(昭和二十五年法律第二百三十九号)第二条第四項に規定する商品取引所及び外国におけるこれに相当するものをいう。以下同じ。)の上場商品の支払準備金、在庫又は売掛債権の資金調達のための短期の信用供与のうち、利払い及び返済の原資を当該上場商品の売却代金に限定し、かつ、信用供与の条件を通じて信用供与を行った者が当該上場商品及び当該上場商品からの収益について相当程度の支配権を有しているものをいう。四十六事業用不動産向け貸付け事業法人向けエクスポージャーのうち、賃貸用オフィスビル、商業ビル、居住用不動産、ホテル、工場、倉庫その他の不動産の取得のための信用供与のうち、利払い及び返済の原資を当該不動産からの収益に限定し、当該不動産を担保の目的とするものであって、かつ、信用供与の条件を通じて信用供与者が当該不動産及び当該不動産からの収益について相当程度の支配権を有しているものをいう。四十七特定貸付債権プロジェクト・ファイナンス、オブジェクト・ファイナンス、コモディティ・ファイナンス及び事業用不動産向け貸付けを総称していう。四十八PD一年間に債務者がデフォルトする確率をいう。四十九ボラティリティの高い事業用不動産向け貸付け事業用不動産向け貸付けのうち、次のいずれかに該当するものをいう。イ他の特定貸付債権に比べ損失のボラティリティが高い事業用不動産の取得に対する信用供与ロ土地の取得、開発及び建物の建築のための信用供与であって、信用供与の実行日において当該信用供与の返済原資が当該不動産の不確実な売却又は相当程度不確実なキャッシュ・フローに基づいているもの(当該不動産の所在地における当該不動産と同様の不動産の使用率に満たない場合を含む。)。ただし、債務者が信用供与者以外の第三者から相当程度の株式等エクスポージャーを通じた資金の提供を受けている場合を除く。ハ外国の銀行監督においてボラティリティの高い事業用不動産向け貸付けとして扱われている当該外国に所在する事業用不動産向けの信用供与五十購入債権購入リテール向けエクスポージャー及び購入事業法人等向けエクスポージャーを総称していう。五十一中堅中小企業向けエクスポージャー事業法人向けエクスポージャーのうち、当該事業法人の売上高(当該事業法人が連結財務諸表を作成している場合及び内部格付手法採用最終指定親会社が同一のグループに属するものとして管理している場合は連結の売上高をいう。以下この号、第百二十九条第二項及び第百五十二条において同じ。)が五十億円未満の事業法人に対するエクスポージャーをいう。ただし、当該事業法人が卸売業を営む場合その他の当該事業法人の事業規模を判断するに当たって当該事業法人の売上高を用いることが適切ではない場合は、事業法人向けエクスポージャーのうち、当該事業法人の総資産が五十億円未満の事業法人に対するエクスポージャーをこれに含めることができる。五十二希薄化リスク購入債権に係る契約の取消し又は解除、購入債権の債務者の譲渡人に対する債権を自働債権、当該購入債権の譲受人が保有する購入債権を受働債権とする相殺その他の事由により、購入債権が減少するリスクをいう。五十三適格債権担保次の要件の全てを満たす債権であって、内部格付手法採用最終指定親会社に担保として供されたものをいう。イ当初の満期が一年以内であり、被担保債権の債務者が第三者と行った商取引に基づき支払を受ける債権であること。ロ証券化、ローン・パーティシペーション又はクレジット・デリバティブに関連する債権ではないこと。ハ債務者の子法人等その他債務者とデフォルトの相関関係の高いものに対する債権ではないこと。五十四適格不動産担保事業用不動産又は居住用不動産に設定された担保であって、次に掲げる性質の全てを有するものをいう。イ被担保債権の債務者のリスクが、当該不動産又は当該不動産に係るプロジェクト以外を原資とする債務者の返済能力に依存するものであること。ロ担保の目的である不動産の価値が、債務者の業績に大きく依存するものではないこと。ハ被担保債権が事業用不動産向け貸付けに該当しないこと。五十五適格その他資産担保一定の要件を満たす適格船舶担保、適格航空機担保、適格ゴルフ会員権担保及び適格動産担保を総称していう。五十六ショート・ポジション売持ちのポジションをいう。五十七ロング・ポジション買持ちのポジションをいう。五十八購入事業法人等向けエクスポージャー内部格付手法採用最終指定親会社が第三者から譲り受けた事業法人等向けエクスポージャーをいう。五十九適格購入事業法人等向けエクスポージャー適格購入事業法人等向けエクスポージャープールに属する購入事業法人等向けエクスポージャーをいう。六十適格購入事業法人等向けエクスポージャープール次に掲げる性質の全てを有する購入事業法人等向けエクスポージャーによって構成された分散度の高いプールをいう。イ購入債権の譲渡人が独立した第三者であり、かつ、購入債権を譲り受けた内部格付手法採用最終指定親会社が直接又は間接に信用供与を行ったものでないこと。ロ購入債権の譲渡人と購入債権の債務者の間における購入債権に関する取引が、独立した当事者間における取引であること。ハ購入事業法人等向けエクスポージャーの譲受人が購入事業法人等向けエクスポージャーのプールからの元利払いの全額又は一部について権利を有すること。ただし、一部の場合は当該購入事業法人等向けエクスポージャーに係る他の権利者とエクスポージャーの額の割合に応じて比例配分する場合に限る。六十一EL_{dilution}購入債権のプールに含まれるエクスポージャーの総額に対する希薄化リスク部分に相当する一年間の期待損失率をいう。六十二トップ・ダウン・アプローチ第百四十七条第二項から第九項までの規定により、購入債権のPD又はLGDを推計する方法をいう。六十三購入リテール向けエクスポージャー内部格付手法採用最終指定親会社が第三者から譲り受けたリテール向けエクスポージャーをいう。六十四購入債権のディスカウント部分第三者から購入債権を購入した場合の当該債権の名目価額と取得価額との差額をいう。六十五裏付資産証券化エクスポージャーに係る元利金の支払の原資となる資産を総称していう。六十六信用補完機能を持つI／Oストリップス資産譲渡型証券化取引において証券化目的導管体に譲渡した原資産から将来において生じることが見込まれた金利収入等の全部又は一部を受ける権利であって、当該証券化取引に係る他の証券化エクスポージャーに対する信用補完として利用されるように仕組まれたものをいう。六十七資産譲渡型証券化取引証券化取引であって、原資産の全部又は一部が証券化目的導管体に譲渡されており、当該取引における投資者に対する支払の原資が当該原資産からのキャッシュ・フローであるものをいう。六十八オリジネーター次に掲げる事項のいずれかに該当するものをいう。イ直接又は間接に証券化取引の原資産の組成にかかわっている場合ロ第三者からエクスポージャーを取得するABCPの導管体又はこれに類するプログラムのスポンサーである場合六十九クリーンアップ・コール証券化エクスポージャーの投資者がその全額について支払を受ける前に、証券化目的導管体が残存する証券化エクスポージャーの買戻し又は償還を行うことができる権利をいう。七十証券化目的導管体証券化取引を行う目的で組織された法人、信託その他の導管体であり、次に掲げる性質を満たすものをいう。イ定款又は契約において、当該導管体の活動が当該目的の遂行のために必要なものに限定されること。ロオリジネーター及び原資産の譲渡人の信用リスクから隔離されていること。七十一契約外の信用補完等証券化取引において、最終指定親会社等が当該取引に係る契約上の義務でないにもかかわらず、当該取引に係る信用リスクを引き受けることにより証券化取引に関与する他の契約当事者に信用補完を行うことをいう。七十二合成型証券化取引証券化取引であって、原資産の信用リスクの全部又は一部が原資産を参照債務とするクレジット・デリバティブ、原資産に対する保証又は原資産を被担保債権とする質権の設定その他これらに類する方法により移転されており、投資家が原資産の信用リスクを負担しているものをいう。七十三IRBプール裏付資産のプールであって、当該プールを構成するエクスポージャーの全てが次に掲げる要件の全てを満たすものをいう。イ当該エクスポージャーと同種のエクスポージャーに内部格付手法を適用することについて金融庁長官の承認を得ていること。ロ当該エクスポージャーに内部格付手法を適用するために十分な情報を取得していること。七十四混合プール裏付資産のプールであって、当該プールを構成するエクスポージャーの一部についてのみ前号イ及びロに掲げる要件の全てを満たすものをいう。七十五SAプール裏付資産のプールであって、当該プールを構成するエクスポージャーの全てが第七十三号イ及びロに掲げる要件のいずれかを満たさないものをいう。七十六最優先証券化エクスポージャー証券化エクスポージャーの裏付資産の全額に対して、金利スワップ又は通貨スワップのカウンターパーティの請求権その他の重要でない請求権を除き、第一順位の請求権により裏付けられているものをいう。ただし、一の最優先証券化エクスポージャーが階層化されることにより優先順位の異なる複数の新たな証券化エクスポージャーを生じさせる取引を行った場合にあっては、複数の証券化エクスポージャーのうち最も優先する証券化エクスポージャーのみを最優先証券化エクスポージャーとして取り扱うものとする。七十六の二CVAリスククレジット・スプレッドその他の指標の市場変動によりCVA(派生商品取引並びにレポ形式の取引及び信用取引その他これに類する海外の取引について、取引相手方の信用リスクを勘案しない場合における公正価値評価額と取引相手方の信用リスクを勘案する場合における公正価値評価額との差額をいう。以下同じ。)が変動するリスクをいう。ただし、当該リスクを計測する最終指定親会社の信用リスクの変動に係るものを除く。七十六の三BA―CVA第五章の二第二節に定めるところにより、CVAリスク相当額を算出する手法をいう。七十六の四SA―CVA第五章の二第三節に定めるところにより、CVAリスク相当額を算出する手法をいう。七十六の五SA―CVA採用最終指定親会社CVAリスク相当額の算出において第二百四十八条の四第一項の承認を受けてSA―CVAを使用する最終指定親会社をいう。七十六の六CVAデスク第十一条の十三第一項に規定する内部CVAヘッジ取引若しくは外部CVAヘッジ取引の主体となる部署又はこれらに類する役割を有する明確化された機能をいう。七十七適格なサービサー・キャッシュ・アドバンス投資家に対する支払を滞りなく行うことを目的として、約定された額の範囲内でサービサー(委託又は再委託に基づき、原資産の管理、原資産の債務者に対する原資産の請求及び回収金の受領事務を受託した者をいう。ロ並びに第二百三十九条の三第二項第七号及び第八号において同じ。)が行う信用供与であって、次に掲げる性質を有するものをいう。イ実行した信用供与の全額について裏付資産から生じるキャッシュ・フローから最優先で返済を受ける権利を有するものであること。ロサービサーが任意に事前の通知なくして取り消すことができること。七十八個別リスク市場における共通の要素の価格変動に対するリスクでは捕捉できない特定の銘柄に関連するリスクをいう。七十九一般市場リスク市場における共通の要素の価格変動に対して商品の価格が変動するリスクをいう。八十及び八十一削除八十二関連会社等令第十五条の十六の二第三項に規定する関連会社等をいう。八十三マーケット・リスク市場価格の変動に伴って損失が生ずるリスクをいう。八十四コリレーション・トレーディング裏付資産又は参照資産等(第三十二号において指定している複数の法人又は資産をいう。以下同じ。)について売買双方の流動性のある市場を有する証券化取引(再証券化取引を除く。)又は特定順位参照型クレジット・デリバティブ(証券化エクスポージャーを参照するデリバティブを除く。)であって、全ての裏付資産又は参照資産等が単一の債務者に係る債権であるポジション(単一の債務者に係るクレジット・デリバティブを含む。)及び当該ポジションに対してヘッジ効果を発揮するポジションをいう。八十五取締役等取締役若しくは執行役又は執行役員(取締役又は執行役に準じて社内で責任を負うものをいう。)をいう。八十六TLAC規制対象最終指定親会社金融商品取引法第五十七条の十七第一項の規定に基づき最終指定親会社が最終指定親会社及びその子法人等の経営の健全性を判断するための基準として定める総損失吸収力及び資本再構築力に係る健全性の状況を表示する基準(平成三十一年金融庁告示第十号。以下「最終指定親会社TLAC告示」という。)第一条第八号に規定する国内処理対象最終指定親会社をいう。八十七TLAC規制対象会社銀行法第十四条の二の規定に基づき銀行がその経営の健全性を判断するための基準として定める総損失吸収力及び資本再構築力に係る健全性を判断するための基準(平成三十一年金融庁告示第八号。以下「銀行TLAC告示」という。)第一条第八号に規定する国内処理対象銀行、銀行法第五十二条の二十五の規定に基づき銀行持株会社が銀行持株会社及びその子会社等の経営の健全性を判断するための基準として定める総損失吸収力及び資本再構築力に係る健全性を判断するための基準であって銀行の経営の健全性の判断のために参考となるべきもの(平成三十一年金融庁告示第九号。以下「銀行持株会社TLAC告示」という。)第一条第八号に規定する国内処理対象銀行持株会社及びTLAC規制対象最終指定親会社をいう。八十八その他外部TLAC調達手段銀行TLAC告示第四条第三項、銀行持株会社TLAC告示第四条第三項及び最終指定親会社TLAC告示第四条第三項に規定するその他外部TLAC調達手段をいう。八十九その他外部TLAC関連調達手段その他外部TLAC調達手段、規制金融機関に適用される総損失吸収力及び資本再構築力に係る健全性を判断するための基準と類似の基準において、その他外部TLAC調達手段に相当すると認められているもの、これらと発行体が同一かつ法的又は経済的に同順位であるもの及び特例外部TLAC調達手段をいう。ただし、TLAC除外債務及びこれに相当する債務を除く。九十TLAC除外債務銀行TLAC告示第四条第四項、銀行持株会社TLAC告示第四条第四項及び最終指定親会社TLAC告示第四条第四項に規定する除外債務をいう。九十一特例外部TLAC調達手段TLAC除外債務に相当する債務と法的又は経済的に同順位であって、その全部又は一部が本邦以外の国又は地域の金融当局によってその他外部TLAC調達手段に相当すると認められているものをいう。九十二トレーディング・デスクリスクの取得及び管理を通じた収益の獲得又は市場での地位の確立を目的として、トレーディング戦略を実施するトレーダーのグループ又はトレーディング・アカウント(トレーディング業務における観測単位をいう。)のグループ(複数のブッキング・アカウントの集合をいう。)であって、明確に定められた事業戦略を実行するものをいう。九十三構造為替ポジション自己資本を自国通貨建てで保有している最終指定親会社が、その連結自己資本規制比率の低下を防ぐ目的で保有する外国通貨建てのポジションをいう。九十四損益要因分析テストリスク理論損益と仮想損益とを比較することにより、内部モデル方式に用いるモデルの頑健性を評価する手法をいう。九十五仮想損益当日の終業時の市場データを用いて、前日の終業時に保有していたポジションを再評価することによって生ずる日次の損益(コミッション、フィー、日中取引、新規及び変更取引、連結自己資本規制比率計算上の取扱いが別途規定されている評価調整並びに普通株式等Tier1資本又は自己資本の額から控除される評価調整を除く。)であって、次に掲げる要件の全てを満たして計算したものをいう。イ日次で更新される評価調整を可能な限り含むものであること。ロ時間価値の影響について、リスク理論損益におけるものと整合的に扱うものであること。九十六トレーディング・デスクのリスク管理モデル損益要因分析テストにおいて用いるリスク理論損益を計算した際に使用するモデルをいう。九十七リスク理論損益損益要因分析テストにおいて、トレーディング・デスクのリスク管理モデルにより計算した損益をいう。九十八実損益日次の損益計算プロセスで計算した実際の損益(日中取引、新規及び変更取引並びにバンキング勘定の外貨建ポジション及びコモディティポジションを含む。ただし、コミッション、フィー、連結自己資本規制比率計算上の取扱いが別途規定されている評価調整及び普通株式等Tier1資本又は自己資本の額から控除される評価調整を除く。)をいう。九十九期待ショート・フォール一定の確率の範囲内で予想されるバリュー・アット・リスクを上回る全ての潜在的な損失額の平均値をいう。百市場混乱時を想定した期待ショート・フォール市場混乱時(少なくとも平成十九年まで遡る観測期間のうち、最も市況が厳しい十二月をいう。)のデータを入手できるリスク・ファクター(以下「低減したリスク・ファクター」という。)を仮定した場合の期待ショート・フォールをいう。百一ストレス期待ショート・フォールモデル化不可能なリスク・ファクターに係る潜在的な損失額を算出するために水準調整された期待ショート・フォールをいう。百二リスク・バケット類似した特徴を有するリスク・ファクターのグループをいう。百三流動性ホライズンストレス時の市場環境において、市場価格に重大な影響を及ぼすことなくリスク・ポジションを解消し、又はヘッジするのに要する想定期間をいう。百四リスク・ファクターのモデル化可能性テスト第二百四十九条の四第一項の承認を受けたトレーディング・デスクにおいて、内部モデル方式におけるリスク・ファクターのモデル化(以下「モデル化」という。)の適格性を判定するテストをいう。百五リスク・ポジションリスク・ファクターの変動により現在価値に潜在的な損失を生ずるポジションをいう。百六実在価格リスク・ファクターのモデル化可能性テストにおいて判定に使用される価格をいう。百七モデル化可能なリスク・ファクターリスク・ファクターのモデル化可能性テストの結果、モデル化が適格と判定されたリスク・ファクターをいう。百八モデル化不可能なリスク・ファクターリスク・ファクターのモデル化可能性テストの結果、モデル化が不可能と判定されたリスク・ファクターをいう。百九デルタ・リスクリスク・ファクターの変動による商品の価値の変化額の線形推計値をいう。百十ベガ・リスク原資産のインプライド・ボラティリティ(市場において観測されるオプション価格をもとに算出されたボラティリティをいう。以下同じ。)の変動によるデリバティブの価値の変化額から生ずる潜在的な損失額をいう。百十一カーベチャー・リスクオプション性を有する金融商品のリスク・ファクターの変動によるデルタ・リスクを上回る追加の潜在的な損失額をいう。百十二感応度商品に関連するリスク・ファクターの微小な変動による商品の価値の変化額の推計値をいう。百十三JTDデフォルトが突然生ずる場合のリスクをいう。百十四オペレーショナル・リスク最終指定親会社の業務の過程、役職員の活動若しくはシステムが不適切であり、若しくは機能しないこと又は外生的な事象により損失が生ずるリスク(法的リスクを含み、戦略リスク及び風評リスクを除く。)をいう。百十五オペレーショナル・リスク損失オペレーショナル・リスクによって生ずる損失をいう。百十六内部損失データオペレーショナル・リスク損失に関する情報をいう。百十七内部損失データベース内部損失データの集合物であって、特定のオペレーショナル・リスク損失に関する情報を検索できるよう体系的に構成したものをいう。",
+  "text_en": "In this Public Notice, the meanings of the terms set out in the following items are as prescribed in those items. (i) \"Subsidiary, etc.\" means a subsidiary, etc. prescribed in Article 57-2, paragraph (9) of the Financial Instruments and Exchange Act (hereinafter referred to as the \"Act\"). (ii) \"Securitization transaction\" means a transaction having the nature of tiering the credit risk relating to underlying assets into two or more exposures in a senior-subordinated relationship and transferring part or all of that risk to a third party; provided, however, that this excludes transactions that fall under specialized lending receivables, exposures to specialized lending prescribed in Article 32-2, paragraph (1), commercial real estate exposures prescribed in Article 37, paragraph (1), and ADC exposures prescribed in Article 37-3. (ii-2) \"Re-securitization transaction\" means a securitization transaction in which part or all of the underlying assets are securitization exposures; provided, however, that this excludes any of the following: (a) A securitization transaction in which all of the underlying assets are securitization exposures, where the cash flows of the exposures relating to that securitization transaction can, under all circumstances, be replicated as the cash flows of the exposures relating to a single securitization transaction based on a single underlying asset pool that contains no securitization exposures. (b) A securitization transaction conducted by the Japanese government, a Japanese local government, or a Japanese government-affiliated agency prescribed in Article 28, paragraph (1) (referred to as \"national or local public bodies, etc.\" in (1) through (3)) with the principal purpose of facilitating financing for small and medium-sized enterprises, which satisfies all of the following requirements: (1) The national or local public body, etc. holds, as originator, the most subordinated portion of that securitization transaction. (2) The national or local public body, etc. is required by laws and regulations to keep the accounts of that securitization transaction separately. (3) The national or local public body, etc. periodically publishes default information on the underlying assets of that securitization transaction. (c) A transaction that falls under a qualifying short-term STC securitization exposure prescribed in Article 245-3, paragraph (2). (iii) \"Ultimate Designated Parent Company Adopting the Internal Ratings-Based Approach\" is a collective term for an Ultimate Designated Parent Company adopting the advanced internal ratings-based approach and an Ultimate Designated Parent Company adopting the foundation internal ratings-based approach. (iv) \"Exposures to Corporates, etc.\" is a collective term for corporate exposures, sovereign exposures, and exposures to financial institutions, etc. (v) \"Retail Exposures\" is a collective term for residential real estate exposures, qualifying revolving retail exposures, and other retail exposures. (vi) \"Eligible Provisions\" means the following, recorded against exposures to which the internal ratings-based approach is applied (excluding those relating to securitization exposures) and for which the expected loss amount is calculated under Article 126, paragraphs (1) through (6) and paragraph (8): (a) Specific loan loss provisions. (b) Partial direct write-offs. (c) Specific overseas receivables provision accounts or their equivalent. (d) General loan loss provisions segregated as corresponding to the amount of credit risk-weighted assets calculated under the internal ratings-based approach pursuant to Article 127. (vii) \"Financial Institution\" means any of the following: (a) A financial institution prescribed in Article 2, paragraph (1) of the Deposit Insurance Act (Act No. 34 of 1971). (b) A bank holding company, etc. prescribed in Article 2, paragraph (5) of the Deposit Insurance Act. (c) The Norinchukin Bank. (d) An agricultural cooperative and a federation of agricultural cooperatives that conduct the business set out in Article 10, paragraph (1), item (iii) of the Agricultural Cooperatives Act (Act No. 132 of 1947). (e) A fishery cooperative that conducts the business set out in Article 11, paragraph (1), item (iv) of the Fishery Cooperatives Act (Act No. 242 of 1948) and a federation of fishery cooperatives that conducts the business set out in Article 87, paragraph (1), item (iv) of that Act, and a fishery processing cooperative that conducts the business set out in Article 93, paragraph (1), item (ii) of that Act and a federation of fishery processing cooperatives that conducts the business set out in Article 97, paragraph (1), item (ii) of that Act. (f) A Type I Financial Instruments Business Operator (meaning a financial instruments business operator (meaning a financial instruments business operator prescribed in Article 2, paragraph (9) of the Act; the same applies hereinafter) that conducts Type I financial instruments business prescribed in Article 28, paragraph (1) of the Act; the same applies hereinafter). (g) An Ultimate Designated Parent Company (meaning an ultimate designated parent company prescribed in Article 57-12, paragraph (3) of the Act; the same applies hereinafter). (vii-2) \"Central Counterparty\" means a person that engages in the financial instruments obligation assumption business prescribed in Article 2, paragraph (28) of the Act and a person that engages in the commodity transaction obligation assumption business prescribed in Article 2, paragraph (17) of the Commodity Derivatives Act (Act No. 239 of 1950), as well as a juridical person established under the laws and regulations of a foreign state that conducts, in a foreign state, business of the same kind as the financial instruments obligation assumption business or the commodity transaction obligation assumption business. (vii-3) \"Qualifying Central Counterparty\" means a person that provides an Ultimate Designated Parent Company with the information necessary for the Ultimate Designated Parent Company to calculate the amount of credit risk-weighted assets as provided in Article 248-8, paragraph (1), and that is any of the following: (a) A financial instruments clearing organization prescribed in Article 2, paragraph (29) of the Act. (b) A commodity clearing organization prescribed in Article 2, paragraph (18) of the Commodity Derivatives Act. (c) A foreign central counterparty that is established in a country where an appropriate regulatory and supervisory framework has been put in place, and that is subject to that regulation and supervision. (viii) \"Standardized Approach\" means the approach of calculating the amount of credit risk-weighted assets as provided in Chapter 3. (ix) \"Equity Exposures\" means the following: (a) Shares, or instruments having all of the following characteristics: (1) They are not redeemable. (2) They do not constitute an obligation of the issuer. (3) They confer on the holder a claim on the residual assets or a claim to dividends of surplus of the issuer. (b) Financial instruments with a structure similar to capital raising instruments (meaning a collective term for shares and other financial instruments that are included in capital; the same applies hereinafter) that are included in the amount of Tier 1 Capital of a financial institution (meaning the amount of Tier 1 Capital in the formula in item (ii) of the following Article). (c) Financial instruments that constitute an obligation of the issuer and that have any of the following characteristics: (1) The issuer can defer payment of the obligation indefinitely. (2) It is a condition that the obligation be paid through the issuance by the issuer of a fixed number of the financial instruments listed in (a) or (b), or the issuer may apply a fixed number of the financial instruments listed in (a) and (b) issued by it toward payment of the obligation. (3) It is a condition that the obligation be paid through the issuance by the issuer of an indeterminate number of the financial instruments listed in (a) or (b) and, all other conditions being equal, changes in the amount of the obligation are linked to the amount of a fixed number of the financial instruments listed in (a) and (b), or the issuer may choose the method of payment at its discretion. (4) The holder of the financial instrument has the option to demand settlement through the financial instruments listed in (a) or (b); provided, however, that this excludes cases where the financial instrument is traded as having the same nature as an obligation, or cases where it is recognized as appropriate to treat it as an obligation. (d) Obligations whose repayment amount is linked to returns from shares, obligations structured with the intention of producing the same economic effect as holding shares, securities, derivative transactions and other financial instruments. (x) \"Ultimate Designated Parent Company Adopting the Standardized Approach\" means an Ultimate Designated Parent Company and its consolidated subsidiaries, etc. (meaning subsidiaries, etc. of the Ultimate Designated Parent Company that are included in the scope of consolidation in calculating the Consolidated Capital Adequacy Ratio (meaning the consolidated capital adequacy ratio prescribed in the following Article; the same applies in items (xciii), (xcv) and (xcviii)); the same applies hereinafter) that do not use the internal ratings-based approach in calculating the amount of credit risk-weighted assets. (xi) \"Repo-Style Transactions\" means securities lending and borrowing transactions conducted against collateral and sales and purchases of securities with repurchase or resale conditions. (xii) \"Internal Ratings-Based Approach\" means the approach of calculating the amount of credit risk-weighted assets as provided in Chapter 4. (xii-2) \"Internal Model Approach\" means the approach of calculating the market risk equivalent amount by using a financial institution's own models, as provided in Chapter 6, Section 2. (xii-3) \"Ultimate Designated Parent Company Adopting the Internal Model Approach\" means an Ultimate Designated Parent Company that, in calculating the market risk equivalent amount, uses the internal model approach with the approval under Article 250. (xii-4) \"Standardized Method\" means the method of calculating the market risk equivalent amount as provided in Chapter 6, Section 3. (xii-5) \"Ultimate Designated Parent Company Adopting the Standardized Method\" means an Ultimate Designated Parent Company that, in calculating the market risk equivalent amount, does not use the internal model approach and uses the standardized method. (xii-6) \"Simplified Method\" means the method of calculating the market risk equivalent amount as provided in Chapter 6, Section 4. (xiii) \"Ultimate Designated Parent Company Adopting the Simplified Method\" means an Ultimate Designated Parent Company that, in calculating the market risk equivalent amount, uses only the simplified method. (xiv) \"Eligible Credit Rating Agency\" means a person separately specified by the Commissioner of the Financial Services Agency. (xv) \"Credit Risk Category\" means a category separately specified by the Commissioner of the Financial Services Agency as corresponding to the ratings of eligible credit rating agencies, or a category specified in Chapter 4 as corresponding to the country risk scores of the Organisation for Economic Co-operation and Development or of export credit agencies (meaning the country risk scores assigned under the Arrangement on Officially Supported Export Credits of the Organisation for Economic Co-operation and Development; where the country risk assessment category assigned by an export credit agency under that Arrangement differs from these, that export credit agency's category shall be used after being mapped to the country risk score; the same applies hereinafter). (xvi) \"Securitization Exposure\" means an exposure relating to a securitization transaction. (xvi-2) \"Re-securitization Exposure\" means an exposure relating to a re-securitization transaction. (xvii) \"Credit Derivative\" means the following: (a) Of the transactions set out in Article 2, paragraph (21), item (v) of the Act, a transaction relating to the event set out in item (v)(a) of that paragraph. (b) Of the transactions set out in Article 2, paragraph (22), item (vi) of the Act, a transaction relating to the event set out in item (vi)(a) of that paragraph. (c) Of the foreign market derivative transactions prescribed in Article 2, paragraph (23) of the Act, a transaction similar to the transactions set out in (a). (xviii) \"Protection Provider\" means a person that provides a credit risk mitigation effect (meaning the effect of the credit risk mitigation techniques prescribed in Chapter 3, Section 6 of reducing the credit risk of an exposure; the same applies hereinafter) by means of a credit derivative. (xviii-2) \"Eligible Protection Provider\" means, of protection providers, the person prescribed in (a) or (b) below according to the category of Ultimate Designated Parent Company listed there: (a) Ultimate Designated Parent Company adopting the standardized approach: those listed in the items of Article 98. (b) Ultimate Designated Parent Company adopting the internal ratings-based approach: a person to which an obligor rating satisfying the minimum requirements prescribed in Chapter 4, Section 4 has been assigned. (xix) \"First-to-Default Credit Derivative\" means a credit derivative under which multiple juridical persons or assets are designated in advance, a credit risk mitigation effect is provided when a predetermined credit event first occurs with respect to any of them, and the contract then terminates. (xx) \"Second-to-Default Credit Derivative\" means a credit derivative under which multiple juridical persons or assets are designated in advance, a credit risk mitigation effect is provided when a predetermined credit event occurs for the second time with respect to any of them, and the contract then terminates. (xxi) \"Eligible Financial Collateral\" means, where the simple approach (meaning the calculation method set out in Chapter 3, Section 6, Subsection 4; the same applies hereinafter) is used, the items listed in the items of Article 65, and, where the comprehensive approach (meaning the calculation method set out in Subsection 3 of that Section; the same applies hereinafter) is used, the items set out in Article 66. (xxii) \"Underlying Assets\" means assets falling under any of the following: (a) In an asset-transfer securitization transaction, the assets that the originator or another person transfers to a securitization special purpose entity. (b) In a synthetic securitization transaction, the underlying receivables, guaranteed receivables, secured receivables, etc. of the credit derivative. (xxii-2) \"Underlying Asset Pool\" means the aggregate of all underlying assets that are the subject of the transfer of credit risk in a securitization transaction. (xxiii) \"Listed Shares\" means shares traded on an exchange financial instruments market (meaning an exchange financial instruments market prescribed in Article 2, paragraph (17) of the Act; the same applies hereinafter), an over-the-counter securities market (meaning an over-the-counter securities market prescribed in Article 67, paragraph (2) of the Act; the same applies hereinafter), or a foreign financial instruments market (meaning a foreign financial instruments market prescribed in Article 2, paragraph (8), item (iii)(b) of the Act; the same applies hereinafter). (xxiv) \"Portfolio\" means an aggregate of one or more transactions and assets. (xxv) \"Historical Data\" means figures representing price movements that have actually occurred in the past. (xxvi) \"Net Position\" means the position remaining as a result of offsetting positions that are offsetting (meaning that one position and another position are in a state in which each reduces the loss that may arise from the other; the same applies hereinafter). (xxvii) \"Position\" means the holdings of a transaction or an asset. (xxviii) \"Value at Risk\" means, on the assumption that a particular position is held for a certain period, the maximum amount of loss expected within a certain probability range due to future price movements. (xxix) \"Underlying Claim\" means an exposure that is the subject of the credit risk mitigation effect of a credit derivative. (xxx) \"Reference Obligation for Settlement\" is a collective term for the obligations used to calculate the payment amount upon the occurrence of an event prescribed in Article 96, item (i), and the obligations that are permitted to be delivered for settlement where settlement is made by an obligation of the obligor of the underlying claim. (xxxi) \"Reference Obligation for Determining a Credit Event\" means an obligation that can be used to determine whether an event prescribed in Article 96, item (i) has occurred with respect to a credit derivative. (xxxii) \"Nth-to-Default Credit Derivative\" means a credit derivative under which multiple juridical persons or assets are designated, a credit risk mitigation effect is provided based solely on credit events occurring in a specified order determined in advance with respect to them, and the contract then terminates. (xxxiii) \"Ultimate Designated Parent Company Adopting the Foundation Internal Ratings-Based Approach\" means an Ultimate Designated Parent Company and its consolidated subsidiaries, etc. that have received the approval of the Commissioner of the Financial Services Agency to use the internal ratings-based approach on the condition that estimates of LGD and EAD are not used for exposures to corporates, etc. (xxxiv) \"Ultimate Designated Parent Company Adopting the Advanced Internal Ratings-Based Approach\" means an Ultimate Designated Parent Company and its consolidated subsidiaries, etc. that have received the approval of the Commissioner of the Financial Services Agency to use the internal ratings-based approach using estimates of LGD and EAD for exposures to corporates, etc. (xxxv) \"Corporate Exposures\" means exposures to juridical persons, trusts, individuals who are business operators, and other persons equivalent to these (hereinafter referred to as \"corporates\") (excluding those that fall under sovereign exposures or exposures to financial institutions, etc.). (xxxvi) \"Sovereign Exposures\" means the following exposures: (a) Exposures to central governments and central banks. (b) Exposures to local governments (excluding those to be repaid solely from the revenue of a specific project). (c) Exposures to the Japan Finance Organization for Municipalities. (d) Exposures to the Japanese government-affiliated agencies prescribed in Article 28. (e) Exposures to land development public corporations, local housing supply corporations, and local road public corporations. (f) Exposures to public sector entities other than foreign central governments (public sector entities other than central governments are as defined by the respective countries for their public sectors; the same applies hereinafter) that are treated as sovereign exposures in the capital adequacy ratio regulation of the country in which that public sector entity is established. (g) Exposures to the International Bank for Reconstruction and Development, the International Finance Corporation, the Multilateral Investment Guarantee Agency, the International Development Association, the Asian Development Bank, the African Development Bank, the European Bank for Reconstruction and Development, the Inter-American Development Bank, the European Investment Bank, the European Investment Fund, the Nordic Investment Bank, the Caribbean Development Bank, the Islamic Development Bank, the International Finance Facility for Immunisation, the Council of Europe Development Bank, and the Asian Infrastructure Investment Bank. (h) Exposures to the Bank for International Settlements, the International Monetary Fund, the European Central Bank, the European Union, the European Stability Mechanism, and the European Financial Stability Facility. (i) Exposures to credit guarantee corporations, etc. (meaning credit guarantee corporations, agricultural credit fund associations, and fishery credit fund associations; the same applies hereinafter). (xxxvii) \"Exposures to Financial Institutions, etc.\" means the following exposures. (a) Exposures to financial institutions (excluding the persons set out in item (vii)(b); the same applies in sub-item (a) of the following item). (b) Exposures to public sector entities other than foreign central governments that are treated as exposures to financial institutions under the treatment in the country where the public sector entity was established. (c) Exposures to multilateral development banks (meaning institutions established by multiple countries that provide funds to, or give expert advice on, economic and social development projects; the same applies hereinafter) (excluding those set out in sub-item (g) of the preceding item). (d) Exposures to foreign securities firms (meaning foreign securities firms prescribed in Article 58 of the Act; the same applies hereinafter) and to foreign Ultimate Designated Parent Companies. (e) Exposures to foreign banks (meaning foreign banks prescribed in Article 10, paragraph (2), item (viii) of the Banking Act (Act No. 59 of 1981); the same applies hereinafter), bank holding companies (meaning bank holding companies prescribed in Article 2, paragraph (13) of that Act; the same applies hereinafter), and foreign companies equivalent to bank holding companies. (f) Exposures to Type I financial instruments business operators, Ultimate Designated Parent Companies and foreign companies equivalent to Ultimate Designated Parent Companies to which a risk weight is to be applied under Article 30 as provided for in Article 31, to management companies (meaning a juridical person that has its head office or other principal business office or place of business in Japan (excluding an Ultimate Designated Parent Company), where the juridical person and its subsidiaries (meaning subsidiaries prescribed in Article 8, paragraph (3) of the Ordinance on Terminology, Forms, and Preparation Methods of Financial Statements, etc. (Ministry of Finance Order No. 59 of 1963)) include a Type I financial instruments business operator and the juridical person calculates its aggregate capital and required capital on the basis of the consolidated financial statements it prepares, or a foreign person equivalent thereto; the same applies hereinafter), and to foreign securities firms. (g) Exposures to insurance companies (meaning insurance companies prescribed in Article 2, paragraph (2) of the Insurance Business Act (Act No. 105 of 1995); the same applies hereinafter) and insurance holding companies (meaning insurance holding companies prescribed in Article 2, paragraph (16) of that Act; the same applies hereinafter) to which a risk weight is to be applied under Article 30 as provided for in Article 31-2. (xxxvii-2) \"Exposures to Large Regulated Financial Institutions, etc.\" means, among exposures to corporates, etc., exposures to the following persons. (a) A \"Large Regulated Financial Institution\" (meaning the following persons; the same applies in sub-item (b)(2)). (1) A regulated financial institution (meaning a financial institution, an insurance company or a small-amount short-term insurer (meaning a small-amount short-term insurer prescribed in Article 2, paragraph (18) of the Insurance Business Act; the same applies in Article 3, paragraph (3)), or a foreign person equivalent thereto, or a bank holding company or an insurance holding company, or a foreign person equivalent thereto; the same applies hereinafter) whose assets recorded on its consolidated balance sheet are equivalent to 100 billion U.S. dollars or more. (2) A subsidiary, etc. of a person set out in (1) (meaning a subsidiary, etc. prescribed in Article 15-16-2, paragraph (2) of the Financial Instruments and Exchange Act Enforcement Order (Cabinet Order No. 321 of 1965; hereinafter referred to as the \"Order\"); the same applies hereinafter). (b) An \"Unregulated Financial Institution\" (meaning a person that mainly engages in the financial business, the insurance business or a business belonging to a similar category (including a foreign person equivalent thereto), other than the persons set out in the following (excluding persons that are not found to be highly correlated with financial institutions or other persons found to affect the financial system)). (1) A regulated financial institution. (xxxvii-3) \"Trade Exposures\" means exposures arising from derivative transactions, repo-style transactions and long settlement period transactions (meaning long settlement period transactions prescribed in Article 46, paragraph (2); the same applies in Article 14, item (i) and Article 45, paragraph (1)), and from the provision of collateral relating to these. (xxxvii-4) \"Direct Clearing Participant\" means a person that directly enters into a contract with a central counterparty under which the person is made to assume obligations relating to trade exposures by way of underwriting, novation or any other method. (xxxvii-5) \"Indirect Clearing Participant\" means a person that has trade exposures to a central counterparty through a direct clearing participant. (xxxvii-6) \"Default Fund\" means money or other property that a direct clearing participant deposits with a central counterparty to cover losses where the participant itself or another direct clearing participant causes a loss to the central counterparty through default or inability to pay. (xxxviii) \"Exposures to Residential Real Estate\" means any of the following loans that belongs to a pool consisting of exposures with similar risk characteristics and is managed on a pool basis. (a) A loan to an individual who owns real estate and resides in that real estate. (b) A loan that satisfies all of the following requirements. (1) It is made to an individual. (2) The use of the funds is limited to housing-related expenses such as the construction, acquisition, or extension or alteration of a home. (3) It falls under any of the following requirements. (i) It is not for the purpose of being let for rent. (ii) Where it is for the purpose of being let for rent, repayment does not depend solely on rent or other income from the housing for which the funds are used. (4) The amount of the exposure to a single obligor (being the amount before application of the credit risk mitigation techniques prescribed in Chapter 3, Section 6, and being limited to one for which the use of the funds is limited to housing-related expenses such as the construction, acquisition, or extension or alteration of a home (excluding, where it is for the purpose of being let for rent, one for which repayment depends solely on rent or other income from that housing)) is 100 million yen or less. (xxxix) \"Qualifying Revolving Retail Exposures\" means exposures that belong to a pool consisting of exposures with similar risk characteristics, are managed on a pool basis, and have all of the following characteristics. (a) It is an exposure whose outstanding balance may fluctuate at the obligor's discretion within a limit set by contract (hereinafter referred to as a \"Revolving Exposure\"), and is unsecured, with no contract concluded as to maintenance of the credit line, and is one that the Ultimate Designated Parent Company, etc. (meaning an Ultimate Designated Parent Company or its consolidated subsidiary juridical persons, etc.; the same applies hereinafter) may cancel unconditionally. (b) It is an exposure to an individual. (c) The upper limit of the balance for one individual is 10 million yen or less. (d) The volatility of the loss rate (meaning the loss rate calculated on the basis of economic loss; the same applies hereinafter) of low-PD exposures in the portfolio to which the exposure belongs is low. (e) Data on the loss rate of the exposure is stored in a form that makes it possible to verify the volatility of losses. (xxxix-2) \"Qualifying Revolving Retail Exposures to Transactors\" means, among qualifying revolving retail exposures, those that satisfy the requirements set out in (a) or (b) below according to the category of cases set out in (a) or (b). (a) In the case of an exposure relating to the use of a credit card (limited to an exposure relating to an obligation arising from purchasing goods or rights from a specific seller, or receiving services for consideration from a person engaged in the business of providing specific services, by presenting that credit card): repayment has been made on the prescribed date without delay over the past twelve months. (b) In a case other than that set out in (a): the outstanding balance has been zero over the past twelve months. (xl) \"Other Retail Exposures\" means those of the exposures set out in (a) or (b) below that do not fall under exposures to residential real estate or qualifying revolving retail exposures, that belong to a pool consisting of exposures with similar risk characteristics, and that are managed on a pool basis. (a) Exposures to individuals (excluding those for business purposes). (b) Exposures not falling under (a), for which the amount obtained by deducting the amount of exposures guaranteed by credit guarantee corporations, etc. from the total amount of exposures to a single obligor is less than 100 million yen (including cases where the deducted amount temporarily becomes 100 million yen or more). (xli) \"LGD\" means the ratio of the amount of loss incurred on a defaulted exposure to EAD. (xlii) \"EAD\" means the amount of an exposure at the time of default. (xliii) \"Project Finance\" means, among exposures to corporates, credit extended to a specific project such as a power plant, chemical plant, mining project, transportation infrastructure, environmental infrastructure or telecommunications infrastructure, where the source of interest payments and repayment is mainly limited to the revenue from that project and, through the terms of the credit, the creditor has a substantial degree of control over the tangible assets of the project and the revenue from those tangible assets. (xliv) \"Object Finance\" means, among exposures to corporates, credit extended for the acquisition of tangible assets such as ships, aircraft, satellites, railways or vehicles, where the source of interest payments and repayment is limited to the revenue from those tangible assets, those tangible assets are taken as collateral, and, through the terms of the credit, the creditor has a substantial degree of control over those tangible assets and the revenue from them. (xlv) \"Commodity Finance\" means, among exposures to corporates, short-term credit extended to finance reserves, inventories or receivables of commodities listed on a commodity exchange (meaning a commodity exchange prescribed in Article 2, paragraph (4) of the Commodity Derivatives Act (Act No. 239 of 1950) and its foreign equivalents; the same applies hereinafter), such as crude oil, metals and grains, where the source of interest payments and repayment is limited to the proceeds from the sale of those listed commodities and, through the terms of the credit, the creditor has a substantial degree of control over those listed commodities and the revenue from them. (xlvi) \"Commercial Real Estate Lending\" means, among exposures to corporates, credit extended for the acquisition of real estate such as rental office buildings, commercial buildings, residential real estate, hotels, factories and warehouses, where the source of interest payments and repayment is limited to the revenue from that real estate, that real estate is taken as collateral, and, through the terms of the credit, the creditor has a substantial degree of control over that real estate and the revenue from it. (xlvii) \"Specialized Lending\" is a collective term for project finance, object finance, commodity finance and commercial real estate lending. (xlviii) \"PD\" means the probability that an obligor defaults within one year. (xlix) \"High-Volatility Commercial Real Estate Lending\" means commercial real estate lending that falls under any of the following. (a) Credit extended for the acquisition of commercial real estate whose loss volatility is higher than that of other specialized lending. (b) Credit extended for the acquisition of land, or for development and construction of buildings, where, on the execution date of the credit, the source of repayment of the credit is based on uncertain sales of the real estate or substantially uncertain cash flows (including cases where the occupancy rate falls below that of similar real estate at the location of the real estate). However, this excludes cases where the obligor receives funds from a third party other than the creditor through substantial equity exposures. (c) Credit extended for commercial real estate located in a foreign country where such lending is treated as high-volatility commercial real estate lending under that country's banking supervision. (l) \"Purchased Receivables\" is a collective term for purchased retail exposures and purchased corporate, etc. exposures. (li) \"Exposures to SMEs\" means, among exposures to corporates, exposures to a corporate whose sales (meaning consolidated sales where the corporate prepares consolidated financial statements or where an Ultimate Designated Parent Company adopting the internal ratings-based approach manages it as belonging to the same group; the same applies hereinafter in this item, Article 129, paragraph (2) and Article 152) are less than 5 billion yen. However, where it is not appropriate to use the corporate's sales in judging its business scale, as where the corporate engages in wholesale business, exposures to a corporate whose total assets are less than 5 billion yen, among exposures to corporates, may be included in this. (lii) \"Dilution Risk\" means the risk that purchased receivables will decrease due to cancellation or rescission of the contract relating to the purchased receivables, set-off in which a claim of the obligor of the purchased receivables against the transferor is the active claim and the purchased receivables held by the transferee of the purchased receivables are the passive claim, or other grounds. (liii) \"Eligible Receivables Collateral\" means receivables that satisfy all of the following requirements and have been provided as collateral to an Ultimate Designated Parent Company adopting the internal ratings-based approach. (a) The original maturity is one year or less, and they are receivables payable on the basis of a commercial transaction that the obligor of the secured claim has entered into with a third party. (b) They are not receivables relating to securitization, loan participation or credit derivatives. (c) They are not receivables against a subsidiary, etc. of the obligor or any other party that is highly correlated with the obligor in terms of default. (liv) \"Eligible Real Estate Collateral\" means collateral established on commercial real estate or residential real estate that has all of the following characteristics. (a) The risk of the obligor of the secured claim depends on the obligor's repayment capacity, which is funded from sources other than that real estate or a project relating to that real estate. (b) The value of the real estate that is the subject of the collateral does not depend significantly on the obligor's performance. (c) The secured claim does not fall under commercial real estate lending. (lv) \"Eligible Other Asset Collateral\" is a collective term for eligible ship collateral, eligible aircraft collateral, eligible golf club membership collateral and eligible movables collateral that satisfy certain requirements. (lvi) \"Short Position\" means a sold (short) position. (lvii) \"Long Position\" means a bought (long) position. (lviii) \"Purchased Corporate, etc. Exposures\" means exposures to corporates, etc. that an Ultimate Designated Parent Company adopting the internal ratings-based approach has acquired from a third party. (lix) \"Eligible Purchased Corporate, etc. Exposures\" means purchased corporate, etc. exposures that belong to an eligible purchased corporate, etc. exposure pool. (lx) \"Eligible Purchased Corporate, etc. Exposure Pool\" means a highly diversified pool consisting of purchased corporate, etc. exposures that have all of the following characteristics. (a) The transferor of the purchased receivables is an independent third party, and the Ultimate Designated Parent Company adopting the internal ratings-based approach that acquired the purchased receivables has not directly or indirectly extended credit to it. (b) The transactions relating to the purchased receivables between the transferor and the obligor of the purchased receivables are transactions between independent parties. (c) The transferee of the purchased corporate, etc. exposures has a right to all or part of the principal and interest payments from the pool of purchased corporate, etc. exposures. However, where it has a right to only part, this is limited to cases where the payments are allocated pro rata with the other right holders in respect of those purchased corporate, etc. exposures according to the ratio of the amounts of their exposures. (lxi) \"EL_{dilution}\" means the expected loss rate over one year corresponding to the dilution risk portion of the total amount of exposures included in a pool of purchased receivables. (lxii) \"Top-Down Approach\" means the method of estimating the PD or LGD of purchased receivables pursuant to the provisions of Article 147, paragraphs (2) through (9). (lxiii) \"Purchased Retail Exposures\" means retail exposures that an Ultimate Designated Parent Company adopting the internal ratings-based approach has acquired from a third party. (lxiv) \"Discount Portion of Purchased Receivables\" means, where purchased receivables are purchased from a third party, the difference between the nominal value of the receivables and their acquisition cost. (lxv) \"Underlying Assets\" is a collective term for the assets that are the source of funds for the payment of principal and interest on a securitization exposure. (lxvi) \"Credit-Enhancing I/O Strip\" means a right to receive all or part of the interest income, etc. expected to arise in the future from the underlying assets transferred to a securitization special purpose entity in an asset-transfer securitization transaction, structured so as to be used as credit enhancement for other securitization exposures relating to that securitization transaction. (lxvii) \"Asset-Transfer Securitization Transaction\" means a securitization transaction in which all or part of the underlying assets are transferred to a securitization special purpose entity and the source of funds for payments to investors in the transaction is the cash flow from those underlying assets. (lxviii) \"Originator\" means a person that falls under any of the following: (a) Where it is directly or indirectly involved in the origination of the underlying assets of a securitization transaction. (b) Where it is the sponsor of an ABCP conduit or a similar program that acquires exposures from third parties. (lxix) \"Clean-Up Call\" means the right of a securitization special purpose entity to buy back or redeem the remaining securitization exposures before the investors in the securitization exposures have been paid in full. (lxx) \"Securitization Special Purpose Entity\" means a juridical person, trust, or other conduit organized for the purpose of conducting securitization transactions that satisfies the following characteristics: (a) The activities of the conduit are limited, by its articles of incorporation or by contract, to those necessary to carry out that purpose. (b) It is isolated from the credit risk of the originator and of the transferor of the underlying assets. (lxxi) \"Non-Contractual Credit Enhancement, etc.\" means, in a securitization transaction, the provision of credit enhancement by an Ultimate Designated Parent Company, etc. to other contractual parties participating in the securitization transaction by assuming the credit risk relating to that transaction, even though doing so is not a contractual obligation of the Ultimate Designated Parent Company, etc. under the contract relating to that transaction. (lxxii) \"Synthetic Securitization Transaction\" means a securitization transaction in which all or part of the credit risk of the underlying assets has been transferred by means of a credit derivative referencing the underlying assets as the reference obligation, a guarantee of the underlying assets, the creation of a pledge with the underlying assets as the secured claims, or other similar methods, and investors bear the credit risk of the underlying assets. (lxxiii) \"IRB Pool\" means a pool of underlying assets in which all of the exposures constituting the pool satisfy all of the following requirements: (a) Approval of the Commissioner of the Financial Services Agency has been obtained for applying the internal ratings-based approach to exposures of the same type as the exposure. (b) Sufficient information has been obtained to apply the internal ratings-based approach to the exposure. (lxxiv) \"Mixed Pool\" means a pool of underlying assets in which only some of the exposures constituting the pool satisfy all of the requirements set out in (a) and (b) of the preceding item. (lxxv) \"SA Pool\" means a pool of underlying assets in which all of the exposures constituting the pool fail to satisfy either of the requirements set out in (a) and (b) of item (lxxiii). (lxxvi) \"Most Senior Securitization Exposure\" means a securitization exposure that is backed by a first-priority claim on the entire amount of the underlying assets of the securitization exposure, excluding the claims of counterparties to interest rate swaps or currency swaps and other claims that are not material. However, where a transaction is carried out in which a single most senior securitization exposure is tranched so as to give rise to multiple new securitization exposures of differing priority, only the most senior of those securitization exposures is to be treated as a Most Senior Securitization Exposure. (lxxvi-2) \"CVA Risk\" means the risk that CVA (meaning the difference between the fair value of derivative transactions, repo-style transactions, margin transactions, and similar foreign transactions measured without taking into account the counterparty's credit risk and their fair value measured taking it into account; the same applies hereinafter) fluctuates due to market movements in credit spreads and other indicators. However, this excludes risk relating to changes in the credit risk of the Ultimate Designated Parent Company that measures the risk. (lxxvi-3) \"BA-CVA\" means the method of calculating the CVA risk equivalent amount as provided in Chapter 5-2, Section 2. (lxxvi-4) \"SA-CVA\" means the method of calculating the CVA risk equivalent amount as provided in Chapter 5-2, Section 3. (lxxvi-5) \"Ultimate Designated Parent Company Adopting SA-CVA\" means an Ultimate Designated Parent Company that, in calculating the CVA risk equivalent amount, uses SA-CVA with the approval under Article 248-4, paragraph (1). (lxxvi-6) \"CVA Desk\" means the department that is the party to the internal CVA hedge transactions or external CVA hedge transactions prescribed in Article 11-13, paragraph (1), or a clearly defined function that has a similar role. (lxxvii) \"Eligible Servicer Cash Advance\" means credit extended by a servicer (meaning a person entrusted, by delegation or sub-delegation, with the administration of the underlying assets, the claiming of the underlying assets from their obligors, and the receipt of collected amounts; the same applies in (b) and in Article 239-3, paragraph (2), items (vii) and (viii)) within the contractually agreed amount for the purpose of making payments to investors without delay, which has the following characteristics: (a) The servicer has the right to be repaid the entire amount of the credit extended, with first priority, out of the cash flow arising from the underlying assets. (b) The servicer may cancel it at its discretion without prior notice. (lxxviii) \"Specific Risk\" means the risk relating to a particular issue that cannot be captured by the risk from price movements of factors common to the market. (lxxix) \"General Market Risk\" means the risk that the price of a product fluctuates in response to price movements of factors common to the market. (lxxx) and (lxxxi) Deleted. (lxxxii) \"Affiliated Company, etc.\" means an affiliated company, etc. prescribed in Article 15-16-2, paragraph (3) of the Order. (lxxxiii) \"Market Risk\" means the risk of incurring losses due to fluctuations in market prices. (lxxxiv) \"Correlation Trading\" means securitization transactions (excluding resecuritization transactions) for which there is a two-way liquid market for the underlying assets or reference assets, etc. (meaning the multiple juridical persons or assets specified in item (xxxii); the same applies hereinafter), or nth-to-default credit derivatives (excluding derivatives referencing securitization exposures), in which all of the underlying assets or reference assets, etc. are claims against a single obligor (including credit derivatives relating to a single obligor), and positions that have a hedging effect on such positions. (lxxxv) \"Directors, etc.\" means directors, executive officers, or executive managers (meaning persons who bear responsibility within the company on a basis comparable to directors or executive officers). (lxxxvi) \"TLAC-Regulated Ultimate Designated Parent Company\" means a domestic resolution-target Ultimate Designated Parent Company prescribed in Article 1, item (viii) of the Public Notice Establishing Standards for Indicating the Soundness Status of Total Loss-Absorbing Capacity and Recapitalization Capacity, Established by an Ultimate Designated Parent Company as Standards for Judging the Soundness of the Management of the Ultimate Designated Parent Company and Its Subsidiaries, etc. Pursuant to the Provisions of Article 57-17, paragraph (1) of the Financial Instruments and Exchange Act (FSA Public Notice No. 10 of 2019; hereinafter referred to as the \"TLAC Public Notice for Ultimate Designated Parent Companies\"). (lxxxvii) \"TLAC-Regulated Company\" means a domestic resolution-target bank prescribed in Article 1, item (viii) of the Public Notice Establishing Standards for Judging the Soundness of Total Loss-Absorbing Capacity and Recapitalization Capacity, Established by a Bank as Standards for Judging the Soundness of the Management of the Bank Pursuant to the Provisions of Article 14-2 of the Banking Act (FSA Public Notice No. 8 of 2019; hereinafter referred to as the \"Bank TLAC Public Notice\"), a domestic resolution-target bank holding company prescribed in Article 1, item (viii) of the Public Notice Establishing Standards for Judging the Soundness of Total Loss-Absorbing Capacity and Recapitalization Capacity, Established by a Bank Holding Company as Standards for Judging the Soundness of the Management of the Bank Holding Company and Its Subsidiaries, etc. Pursuant to the Provisions of Article 52-25 of the Banking Act, Which Should Serve as a Reference for Judging the Soundness of the Management of Banks (FSA Public Notice No. 9 of 2019; hereinafter referred to as the \"Bank Holding Company TLAC Public Notice\"), and a TLAC-Regulated Ultimate Designated Parent Company. (lxxxviii) \"Other External TLAC Instruments\" means other external TLAC instruments prescribed in Article 4, paragraph (3) of the Bank TLAC Public Notice, Article 4, paragraph (3) of the Bank Holding Company TLAC Public Notice, and Article 4, paragraph (3) of the TLAC Public Notice for Ultimate Designated Parent Companies. (lxxxix) \"Other External TLAC-Related Instruments\" means Other External TLAC Instruments; instruments that, under standards similar to those on total loss-absorbing capacity and recapitalization capacity applicable to regulated financial institutions, are recognized as equivalent to Other External TLAC Instruments; instruments that have the same issuer as, and rank pari passu legally or economically with, these; and Special External TLAC Instruments. However, this excludes TLAC Excluded Liabilities and liabilities equivalent thereto. (xc) \"TLAC Excluded Liabilities\" means excluded liabilities prescribed in Article 4, paragraph (4) of the Bank TLAC Public Notice, Article 4, paragraph (4) of the Bank Holding Company TLAC Public Notice, and Article 4, paragraph (4) of the TLAC Public Notice for Ultimate Designated Parent Companies. (xci) \"Special External TLAC Instruments\" means liabilities that rank pari passu, legally or economically, with liabilities equivalent to TLAC Excluded Liabilities and that are recognized, in whole or in part, as equivalent to Other External TLAC Instruments by the financial authorities of a country or region other than Japan. (xcii) \"Trading Desk\" means a group of traders or a group of trading accounts (meaning units of observation in trading operations) (meaning a collection of multiple booking accounts) that implements a trading strategy for the purpose of earning profits or establishing a market position through the acquisition and management of risk, and that executes a clearly defined business strategy. (xciii) \"Structural FX Position\" means a position denominated in a foreign currency that an Ultimate Designated Parent Company holding its capital in its home currency holds for the purpose of preventing a decline in its Consolidated Capital Adequacy Ratio. (xciv) \"P&L Attribution Test\" means a method of evaluating the robustness of a model used for the internal model approach by comparing risk-theoretical P&L with hypothetical P&L. (xcv) \"Hypothetical P&L\" means the daily profit or loss arising from revaluing, using market data as of the close of business on the current day, the positions held as of the close of business on the previous day (excluding commissions, fees, intraday trading, new and modified transactions, valuation adjustments whose treatment in the calculation of the Consolidated Capital Adequacy Ratio is separately provided, and valuation adjustments deducted from the amount of Common Equity Tier 1 Capital or capital), calculated so as to satisfy all of the following requirements: (a) It includes, to the extent possible, valuation adjustments that are updated daily. (b) The effect of time value is treated consistently with that in the risk-theoretical P&L. (xcvi) \"Trading Desk Risk Management Model\" means the model used in calculating the risk-theoretical P&L used in the P&L attribution test. (xcvii) \"Risk-Theoretical P&L\" means, in the P&L attribution test, the profit or loss calculated using the Trading Desk Risk Management Model. (xcviii) \"Actual P&L\" means the actual profit or loss calculated in the daily profit and loss calculation process (including intraday trading, new and modified transactions, and foreign currency-denominated positions and commodity positions in the banking book; however, excluding commissions, fees, valuation adjustments whose treatment in the calculation of the Consolidated Capital Adequacy Ratio is separately provided, and valuation adjustments deducted from the amount of Common Equity Tier 1 Capital or capital). (xcix) \"Expected Shortfall\" means the average of all potential loss amounts exceeding the value at risk expected within a certain probability range. (c) \"Expected Shortfall Assuming Market Stress\" means the expected shortfall assuming risk factors for which data are available for a period of market stress (meaning the twelve months, within an observation period going back to at least 2007, in which market conditions were most severe) (hereinafter referred to as \"Reduced Risk Factors\"). (ci) \"Stressed Expected Shortfall\" means the expected shortfall that has been level-adjusted in order to calculate the potential loss amount relating to non-modellable risk factors. (cii) \"Risk Bucket\" means a group of risk factors having similar characteristics. (ciii) \"Liquidity Horizon\" means the assumed period required to liquidate or hedge a risk position under stressed market conditions without materially affecting market prices. (civ) \"Risk Factor Modellability Test\" means a test for determining the eligibility of the modelling of risk factors under the internal model approach (hereinafter referred to as \"modelling\") for a trading desk that has obtained the approval under Article 249-4, paragraph (1). (cv) \"Risk Position\" means a position that may incur a potential loss in present value due to a change in a risk factor. (cvi) \"Real Price\" means a price used for the determination in the risk factor modellability test. (cvii) \"Modellable Risk Factor\" means a risk factor determined, as a result of the risk factor modellability test, to be eligible for modelling. (cviii) \"Non-Modellable Risk Factor\" means a risk factor determined, as a result of the risk factor modellability test, to be incapable of modelling. (cix) \"Delta Risk\" means the linear estimate of the change in the value of a product due to a change in a risk factor. (cx) \"Vega Risk\" means the potential loss amount arising from the change in the value of a derivative due to a change in the implied volatility of the underlying asset (meaning volatility calculated on the basis of option prices observed in the market; the same applies hereinafter). (cxi) \"Curvature Risk\" means the additional potential loss amount, over and above delta risk, due to a change in the risk factors of a financial product with optionality. (cxii) \"Sensitivity\" means the estimate of the change in the value of a product due to a small change in a risk factor relating to the product. (cxiii) \"JTD\" means the risk arising where default occurs suddenly. (cxiv) \"Operational Risk\" means the risk of loss resulting from inadequate or failed internal processes of an Ultimate Designated Parent Company, from the activities of its officers and employees or its systems, or from external events (including legal risk, but excluding strategic risk and reputational risk). (cxv) \"Operational Risk Loss\" means a loss arising from operational risk. (cxvi) \"Internal Loss Data\" means information on operational risk losses. (cxvii) \"Internal Loss Database\" means a collection of internal loss data systematically organized so that information on specific operational risk losses can be searched.",
+  "missing": [
+   {
+    "i": 27,
+    "raw_text": "第九十三号",
+    "scope": "internal"
+   },
+   {
+    "i": 28,
+    "raw_text": "第九十五号",
+    "scope": "internal"
+   },
+   {
+    "i": 29,
+    "raw_text": "第九十八号",
+    "scope": "internal"
+   },
+   {
+    "i": 31,
+    "raw_text": "第六章第二節",
+    "scope": "internal"
+   },
+   {
+    "i": 33,
+    "raw_text": "第六章第三節",
+    "scope": "internal"
+   },
+   {
+    "i": 34,
+    "raw_text": "第六章第四節",
+    "scope": "internal"
+   },
+   {
+    "i": 37,
+    "raw_text": "同号イ",
+    "scope": "internal"
+   },
+   {
+    "i": 39,
+    "raw_text": "同号イ",
+    "scope": "internal"
+   },
+   {
+    "i": 41,
+    "raw_text": "第三章第六節",
+    "scope": "internal"
+   },
+   {
+    "i": 42,
+    "raw_text": "第九十八条各号",
+    "scope": "internal"
+   },
+   {
+    "i": 43,
+    "raw_text": "第四章第四節",
+    "scope": "internal"
+   },
+   {
+    "i": 44,
+    "raw_text": "第三章第六節第四款",
+    "scope": "internal"
+   },
+   {
+    "i": 45,
+    "raw_text": "第六十五条各号",
+    "scope": "internal"
+   },
+   {
+    "i": 55,
+    "raw_text": "次号イ(1)",
+    "scope": "internal"
+   },
+   {
+    "i": 62,
+    "raw_text": "第五十九号",
+    "scope": "internal"
+   },
+   {
+    "i": 70,
+    "raw_text": "第三百二十一号",
+    "scope": "internal"
+   },
+   {
+    "i": 75,
+    "raw_text": "第三章第六節",
+    "scope": "internal"
+   },
+   {
+    "i": 80,
+    "raw_text": "前号イ",
+    "scope": "internal"
+   },
+   {
+    "i": 81,
+    "raw_text": "第七十三号イ",
+    "scope": "internal"
+   },
+   {
+    "i": 82,
+    "raw_text": "第五章の二第二節",
+    "scope": "internal"
+   },
+   {
+    "i": 83,
+    "raw_text": "第五章の二第三節",
+    "scope": "internal"
+   },
+   {
+    "i": 86,
+    "raw_text": "第二百三十九条の三第二項第七号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch6.art265-2.p5",
+  "text_ja": "各リスク・クラスのカーベチャー・リスクに用いるバケット間の相関係数(γ_{bc})は、次の各号に掲げるリスク・クラスの区分に応じ、当該各号に定める相関係数(γ_{bc})の値を二乗した値とする。一一般金利リスク第二百六十三条の二第七項の規定を準用して算出した値とする。この場合において、同項中「デルタ・リスク」とあるのは、「カーベチャー・リスク」と読み替えるものとする。二非証券化商品に係る信用スプレッド・リスク第二百六十三条の三第七項及び第八項の規定を準用して算出した値とする。この場合において、同条第七項中「デルタ・リスク」とあるのは、「カーベチャー・リスク」と読み替えるものとする。三証券化商品(CTP)に係る信用スプレッド・リスク第二百六十三条の四第五項及び第六項の規定を準用して算出した値とする。この場合において、同条第五項中「デルタ・リスク」とあるのは、「カーベチャー・リスク」と読み替えるものとする。四証券化商品(非CTP)に係る信用スプレッド・リスク第二百六十三条の五第六項及び第七項の規定を準用して算出した値とする。この場合において、同条第六項中「デルタ・リスク」とあるのは「カーベチャー・リスク」と、「バケット(バケット番号25を除く。)間」とあるのは「バケット間」と読み替えるものとする。五株式リスク第二百六十四条第五項の規定を準用して算出した値とする。この場合において、同項中「デルタ・リスク」とあるのは、「カーベチャー・リスク」と読み替えるものとする。六コモディティ・リスク第二百六十四条の二第六項の規定を準用して算出した値とする。この場合において、同項中「デルタ・リスク」とあるのは、「カーベチャー・リスク」と読み替えるものとする。七外国為替リスク第二百六十四条の三第四項の規定を準用して算出した値とする。この場合において、同項中「デルタ・リスク」とあるのは、「カーベチャー・リスク」と読み替えるものとする。",
+  "text_en": "The correlation coefficient (γ_{bc}) between buckets used for curvature risk of each risk class shall be the value obtained by squaring the value of the correlation coefficient (γ_{bc}) determined in each of the following items according to the following categories of risk class. (i) General interest rate risk: the value calculated by applying Article 263-2, paragraph (7) mutatis mutandis. In this case, the term \"delta risk\" in that paragraph shall be read as \"curvature risk\". (ii) Credit spread risk on non-securitization products: the value calculated by applying Article 263-3, paragraphs (7) and (8) mutatis mutandis. In this case, the term \"delta risk\" in paragraph (7) of that Article shall be read as \"curvature risk\". (iii) Credit spread risk on securitization products (CTP): the value calculated by applying Article 263-4, paragraphs (5) and (6) mutatis mutandis. In this case, the term \"delta risk\" in paragraph (5) of that Article shall be read as \"curvature risk\". (iv) Credit spread risk on securitization products (non-CTP): the value calculated by applying Article 263-5, paragraphs (6) and (7) mutatis mutandis. In this case, the term \"delta risk\" in paragraph (6) of that Article shall be read as \"curvature risk\", and the phrase \"between buckets (excluding bucket number 25)\" shall be read as \"between buckets\". (v) Equity risk: the value calculated by applying Article 264, paragraph (5) mutatis mutandis. In this case, the term \"delta risk\" in that paragraph shall be read as \"curvature risk\". (vi) Commodity risk: the value calculated by applying Article 264-2, paragraph (6) mutatis mutandis. In this case, the term \"delta risk\" in that paragraph shall be read as \"curvature risk\". (vii) Foreign exchange risk: the value calculated by applying Article 264-3, paragraph (4) mutatis mutandis. In this case, the term \"delta risk\" in that paragraph shall be read as \"curvature risk\".",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "同項",
+    "scope": "internal"
+   },
+   {
+    "i": 2,
+    "raw_text": "第二百六十三条の三第七項",
+    "scope": "internal"
+   },
+   {
+    "i": 3,
+    "raw_text": "第八項",
+    "scope": "internal"
+   },
+   {
+    "i": 4,
+    "raw_text": "同条第七項",
+    "scope": "internal"
+   },
+   {
+    "i": 5,
+    "raw_text": "第二百六十三条の四第五項",
+    "scope": "internal"
+   },
+   {
+    "i": 7,
+    "raw_text": "同条第五項",
+    "scope": "internal"
+   },
+   {
+    "i": 8,
+    "raw_text": "第二百六十三条の五第六項",
+    "scope": "internal"
+   },
+   {
+    "i": 10,
+    "raw_text": "同条第六項",
+    "scope": "internal"
+   },
+   {
+    "i": 12,
+    "raw_text": "同項",
+    "scope": "internal"
+   },
+   {
+    "i": 14,
+    "raw_text": "同項",
+    "scope": "internal"
+   },
+   {
+    "i": 16,
+    "raw_text": "同項",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch5-2.art248-3-3.p2",
+  "text_ja": "前項のSCVA_{C}は、次の算式により算出するものとし、取引相手方cとの全てのネッティング・セットを含むものとする。{{F:p277i2}}αは、一・四。ただし、第四十九条第一項の承認を受けて期待エクスポージャー方式を用いて与信相当額を算出する場合であって、取引相手方の信用リスクに関する固有の特徴があるときは、当該特徴に応じたより保守的なαを用いるものとする。RW_{C}は、次項の表に定める値M_{NS}の算出に当たっては、第百三十五条第一項から第六項までの規定を準用する。この場合において、同条第一項ただし書中「一年に満たない場合は一年とし、五年を超える場合は五年とする」とあるのは、「一年に満たない場合は、一年とする」と読み替えるものとする。ただし、最終指定親会社が第四十九条第一項の承認を受けた場合には、M_{NS}は、第百三十五条第一項の規定により算出される実効マチュリティとする。EAD_{NS}は、ネッティング・セットの与信相当額であり、SA―CCRを用いる場合には第四十七条第一項の規定により算出される与信相当額とし、第四十九条第一項の承認を受けて期待エクスポージャー方式を用いる場合には同条第二項の規定により算出される与信相当額とする。ただし、これらの与信相当額に対しCVAの影響は、勘案しないものとする。DF_{NS}は、次の算式により算出する値。ただし、第四十九条第一項の承認を受けた最終指定親会社は一を用いる。{{F:p277i3}}",
+  "text_en": "SCVA_{C} in the preceding paragraph shall be calculated by the following formula, and shall include all netting sets with counterparty c. {{F:p277i2}} α is 1.4; provided, however, that where the Ultimate Designated Parent Company has received the approval under Article 49, paragraph (1) and calculates the credit equivalent amount using the expected exposure method, and the counterparty has a specific feature relating to credit risk, a more conservative α corresponding to that feature shall be used. RW_{C} is the value set out in the table in the following paragraph. In calculating M_{NS}, the provisions of Article 135, paragraphs (1) through (6) shall apply mutatis mutandis. In this case, the phrase \"where it is less than one year, one year, and where it exceeds five years, five years\" in the proviso to paragraph (1) of that Article shall be deemed to be replaced with \"where it is less than one year, one year\"; provided, however, that where the Ultimate Designated Parent Company has received the approval under Article 49, paragraph (1), M_{NS} shall be the effective maturity calculated under Article 135, paragraph (1). EAD_{NS} is the credit equivalent amount of the netting set, and shall be the credit equivalent amount calculated under Article 47, paragraph (1) where SA-CCR is used, and the credit equivalent amount calculated under paragraph (2) of Article 49 where the expected exposure method is used with the approval under Article 49, paragraph (1); provided, however, that the effect of CVA shall not be taken into account in those credit equivalent amounts. DF_{NS} is the value calculated by the following formula; provided, however, that an Ultimate Designated Parent Company that has received the approval under Article 49, paragraph (1) shall use one. {{F:p277i3}}",
+  "missing": [
+   {
+    "i": 4,
+    "raw_text": "同条第一項",
+    "scope": "internal"
+   },
+   {
+    "i": 9,
+    "raw_text": "同条第二項",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch6.art266.p2",
+  "text_ja": "デフォルト・リスクに対するマーケット・リスク相当額の算出においては、次に掲げる要件の全てを満たすものとする。一前項第一号イからハまでに掲げるポートフォリオの間では、分散効果を認識しないこと。二非証券化商品であるバスケット型の上場クレジット・デリバティブ及び株式デリバティブに係る構成銘柄の各発行体のJTDリスク・ポジションの算出は、ルックスルー・アプローチを用いること。三証券化商品(CTP)における非証券化商品によるヘッジは、デフォルト・リスクに対するマーケット・リスク相当額を算出の対象とすること。この場合において、当該非証券化商品によるヘッジについては、非証券化商品におけるデフォルト・リスクに対するマーケット・リスク相当額に含めないこと。四第二十二条から第二十四条まで及び第二十六条第三項の信用リスクのリスク・アセットの額の算出において、リスク・ウェイトを零パーセントとするエクスポージャーについては、リスク・ウェイトを零パーセントとすることができること。五第二百六十二条の二第二項第三号に掲げる方法によりマーケット・リスク相当額を算出しているファンドへの出資は、無格付の株式関連商品とすること。六ファンドの運用基準において投機的格付又は財務不振の銘柄への投資を許容する場合には、当該運用基準において想定される最大のリスクに係る仮想ポジションを用いて実効平均リスク・ウェイトを算出すること。この場合において、当該実効平均リスク・ウェイトの算出のための仮想ポジションにより生じたエクスポージャーと他のエクスポージャーとの間の相殺及び分散の勘案は行わないこと。",
+  "text_en": "In calculating the market risk equivalent amount for default risk, all of the following requirements shall be satisfied. (i) Diversification effects shall not be recognized among the portfolios listed in item (i)(a) through (c) of the preceding paragraph. (ii) For basket-type listed credit derivatives and equity derivatives that are non-securitization products, the look-through approach shall be used to calculate the JTD risk position of each issuer of the constituents. (iii) Hedges by non-securitization products in securitization products (CTP) shall be subject to the calculation of the market risk equivalent amount for default risk. In this case, such hedges by non-securitization products shall not be included in the market risk equivalent amount for default risk for non-securitization products. (iv) For exposures for which the risk weight is 0% in the calculation of credit risk-weighted assets under Article 22 through Article 24 and Article 26, paragraph (3), the risk weight may be 0%. (v) An investment in a fund for which the market risk equivalent amount is calculated by the method set out in Article 262-2, paragraph (2), item (iii) shall be treated as an unrated equity-related product. (vi) Where the investment mandate of a fund permits investment in names with speculative-grade ratings or in financial distress, the effective average risk weight shall be calculated using a hypothetical position relating to the maximum risk envisaged under that investment mandate. In this case, offsetting and the taking into account of diversification between the exposures arising from the hypothetical position used to calculate that effective average risk weight and other exposures shall not be done.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "前項第一号イ",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch5.art233.p2",
+  "text_ja": "内部格付手法採用最終指定親会社が前条第一項のK_{IRB}及び同条第八項に掲げる算式のK_{IRB}の算出のために裏付資産の所要自己資本の額の合計額を算出するに当たっては、当該裏付資産のエクスポージャーのうち原資産プールに該当する部分がリテール向けエクスポージャーによって構成されており、かつ、当該内部格付手法採用最終指定親会社が当該原資産プールのデフォルト・リスクの評価に内部データを一次的な情報源として利用することができない場合であって、次項において準用する規定に定める要件及びその他関連するリテール向けエクスポージャーに関する内部格付手法の最低要件の全てを満たすときは、第百四十五条及び第百四十八条の規定を準用して得られた当該原資産プールのPD、LGD及びEADを用いることができる。この場合において、これらの規定中「購入債権のプール」とあり、及び「購入リテール向けエクスポージャーのプール」とあるのは「原資産プール」と、同条第一項中「購入リテール向けエクスポージャー」とあるのは「原資産プールのリテール向けエクスポージャー」と、同条第二項中「購入リテール向けエクスポージャー」とあるのは「原資産プールに含まれる購入リテール向けエクスポージャー」と、「この節」とあるのは「この項」と、「EL_{dilution}」とあるのは「原資産を構成するエクスポージャーのEL_{dilution}」と、同条第三項中「当該プール」とあるのは「当該原資産プール」と読み替えるものとする。",
+  "text_en": "Where, in calculating the total required capital amount of the underlying assets for the purpose of calculating K_{IRB} in paragraph (1) of the preceding Article and K_{IRB} in the formula set out in paragraph (8) of that Article, an Ultimate Designated Parent Company adopting the internal ratings-based approach finds that the portion of the exposures of the underlying assets that constitutes an original asset pool is composed of retail exposures, and that Ultimate Designated Parent Company adopting the internal ratings-based approach cannot use internal data as the primary source of information in assessing the default risk of that original asset pool, and it satisfies all of the requirements prescribed in the provisions applied mutatis mutandis under the next paragraph and all other relevant minimum requirements of the internal ratings-based approach relating to retail exposures, it may use the PD, LGD and EAD of that original asset pool obtained by applying mutatis mutandis Article 145 and Article 148. In this case, in these provisions, the phrases \"pool of purchased receivables\" and \"pool of purchased retail exposures\" shall be deemed to be replaced with \"original asset pool\"; in paragraph (1) of that Article, the phrase \"purchased retail exposures\" with \"retail exposures of the original asset pool\"; in paragraph (2) of that Article, the phrase \"purchased retail exposures\" with \"purchased retail exposures included in the original asset pool\", the phrase \"this Section\" with \"this paragraph\" and the term \"EL_{dilution}\" with \"EL_{dilution} of the exposures constituting the original assets\"; and in paragraph (3) of that Article, the phrase \"that pool\" with \"that original asset pool\".",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "同条第八項",
+    "scope": "internal"
+   },
+   {
+    "i": 2,
+    "raw_text": "次項",
+    "scope": "internal"
+   },
+   {
+    "i": 5,
+    "raw_text": "同条第一項",
+    "scope": "internal"
+   },
+   {
+    "i": 6,
+    "raw_text": "同条第二項",
+    "scope": "internal"
+   },
+   {
+    "i": 7,
+    "raw_text": "同条第三項",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch5.art230.p1",
+  "text_ja": "内部格付手法準拠方式により算出される証券化エクスポージャーのリスク・ウェイトは、次の各号に掲げる場合の区分に応じて、当該各号に定める比率とする。ただし、証券化エクスポージャーの優先劣後構造により提供される信用補完の仕組みが当該証券化エクスポージャーの裏付資産に関するデフォルト・リスクに係る損失と希薄化リスクに係る損失を同等に扱うものでない場合は、この限りでない。一デタッチメント・ポイント(D)(第二百三十四条第二項の規定により算出されるデタッチメント・ポイント(D)をいう。以下同じ。)がK_{IRB}(第二百三十二条の規定により算出される内部格付手法による裏付資産の所要自己資本率(K_{IRB})をいう。以下同じ。)以下の場合千二百五十パーセント二アタッチメント・ポイント(A)(第二百三十四条第一項の規定により算出されるアタッチメント・ポイント(A)をいう。以下同じ。)がK_{IRB}以上の場合次条の規定により算出されるK_{IRB}超過部分の所要自己資本率({{F:p237i0}})に十二・五を乗じて得られる比率(当該比率が十五パーセントを下回る場合にあっては、十五パーセント)三アタッチメント・ポイント(A)がK_{IRB}未満であり、かつ、デタッチメント・ポイント(D)がK_{IRB}を超える場合次に掲げる算式により算出される比率(当該比率が十五パーセントを下回る場合にあっては、十五パーセント){{F:p237i1}}{{F:p237i2}}は、次条の規定により算出されるK_{IRB}超過部分の所要自己資本率",
+  "text_en": "The risk weight of a securitization exposure calculated using the IRB-based method shall be the ratio prescribed in the relevant item below according to the case listed in that item; provided, however, that this does not apply where the credit enhancement mechanism provided by the seniority structure of the securitization exposure does not treat losses relating to default risk and losses relating to dilution risk of the underlying assets of that securitization exposure equally. (i) Where the detachment point (D) (meaning the detachment point (D) calculated under Article 234, paragraph (2); the same applies hereinafter) is equal to or less than K_{IRB} (meaning the required capital ratio of the underlying assets under the internal ratings-based approach (K_{IRB}) calculated under Article 232; the same applies hereinafter): 1,250%. (ii) Where the attachment point (A) (meaning the attachment point (A) calculated under Article 234, paragraph (1); the same applies hereinafter) is equal to or greater than K_{IRB}: the ratio obtained by multiplying the required capital ratio for the portion in excess of K_{IRB} calculated under the provisions of the next Article ({{F:p237i0}}) by 12.5 (or 15% where that ratio is less than 15%). (iii) Where the attachment point (A) is less than K_{IRB} and the detachment point (D) exceeds K_{IRB}: the ratio calculated by the following formula (or 15% where that ratio is less than 15%): {{F:p237i1}} {{F:p237i2}} is the required capital ratio for the portion in excess of K_{IRB} calculated under the provisions of the next Article.",
+  "missing": [
+   {
+    "i": 3,
+    "raw_text": "次条",
+    "scope": "internal"
+   },
+   {
+    "i": 4,
+    "raw_text": "次条",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch6.art265-2.p1",
+  "text_ja": "各リスク・クラスのカーベチャー・リスクについて、リスク・ファクターは、次の各号に掲げるリスク・クラスの区分に応じ、当該各号に定めるところにより各バケットに分類するものとする。一一般金利リスク第二百六十三条の二第一項の規定を準用する。この場合において、同項中「デルタ・リスク」とあるのは、「カーベチャー・リスク」と読み替えるものとする。二非証券化商品に係る信用スプレッド・リスク第二百六十三条の三第一項の規定を準用する。この場合において、同項中「デルタ・リスク」とあるのは、「カーベチャー・リスク」と読み替えるものとする。三証券化商品(CTP)に係る信用スプレッド・リスク第二百六十三条の四第一項の規定を準用する。この場合において、同項中「デルタ・リスク」とあるのは、「カーベチャー・リスク」と読み替えるものとする。四証券化商品(非CTP)に係る信用スプレッド・リスク第二百六十三条の五第一項の規定を準用する。この場合において、同項中「デルタ・リスク」とあるのは、「カーベチャー・リスク」と読み替えるものとする。五株式リスク第二百六十四条第一項の規定を準用する。この場合において、同項中「デルタ・リスク」とあるのは、「カーベチャー・リスク」と読み替えるものとする。六コモディティ・リスク第二百六十四条の二第一項の規定を準用する。この場合において、同項中「デルタ・リスク」とあるのは、「カーベチャー・リスク」と読み替えるものとする。七外国為替リスク第二百六十四条の三第一項の規定を準用する。この場合において、同項中「デルタ・リスク」とあるのは、「カーベチャー・リスク」と読み替えるものとする。",
+  "text_en": "For curvature risk of each risk class, risk factors shall be classified into buckets as provided in each of the following items according to the following categories of risk class. (i) General interest rate risk: Article 263-2, paragraph (1) applies mutatis mutandis. In this case, the term \"delta risk\" in that paragraph shall be read as \"curvature risk\". (ii) Credit spread risk on non-securitization products: Article 263-3, paragraph (1) applies mutatis mutandis. In this case, the term \"delta risk\" in that paragraph shall be read as \"curvature risk\". (iii) Credit spread risk on securitization products (CTP): Article 263-4, paragraph (1) applies mutatis mutandis. In this case, the term \"delta risk\" in that paragraph shall be read as \"curvature risk\". (iv) Credit spread risk on securitization products (non-CTP): Article 263-5, paragraph (1) applies mutatis mutandis. In this case, the term \"delta risk\" in that paragraph shall be read as \"curvature risk\". (v) Equity risk: Article 264, paragraph (1) applies mutatis mutandis. In this case, the term \"delta risk\" in that paragraph shall be read as \"curvature risk\". (vi) Commodity risk: Article 264-2, paragraph (1) applies mutatis mutandis. In this case, the term \"delta risk\" in that paragraph shall be read as \"curvature risk\". (vii) Foreign exchange risk: Article 264-3, paragraph (1) applies mutatis mutandis. In this case, the term \"delta risk\" in that paragraph shall be read as \"curvature risk\".",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "同項",
+    "scope": "internal"
+   },
+   {
+    "i": 3,
+    "raw_text": "同項",
+    "scope": "internal"
+   },
+   {
+    "i": 5,
+    "raw_text": "同項",
+    "scope": "internal"
+   },
+   {
+    "i": 7,
+    "raw_text": "同項",
+    "scope": "internal"
+   },
+   {
+    "i": 9,
+    "raw_text": "同項",
+    "scope": "internal"
+   },
+   {
+    "i": 11,
+    "raw_text": "同項",
+    "scope": "internal"
+   },
+   {
+    "i": 13,
+    "raw_text": "同項",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch6.art258-2.p1",
+  "text_ja": "この節において、次の各号に掲げる用語の意義は、当該各号に定めるところによる。一リスク・クラス次に掲げる区分をいう。イ一般金利リスクロ信用スプレッド・リスク(非証券化商品に係るものに限る。)ハ信用スプレッド・リスク(証券化商品のうち非コリレーション・トレーディング・ポートフォリオ(以下この節において「証券化商品(非CTP)」という。)に係るものに限る。)ニ信用スプレッド・リスク(証券化商品のうちコリレーション・トレーディング・ポートフォリオ(以下この節において「証券化商品(CTP)」という。)に係るものに限る。)ホ株式リスクヘコモディティ・リスクト外国為替リスク二コリレーション・トレーディング・ポートフォリオ次に掲げるポジションをいう。イ次に掲げる要件の全てを満たす証券化商品のポジション(１)コリレーション・トレーディング(証券化商品のトランシェの受取額に対して比例した持分を提供しない証券化商品のエクスポージャーに係る派生商品取引を除く。)であること。(２)第三十四条から第三十七条の二までに規定するエクスポージャーに係る原資産を参照していないこと。(３)証券化目的導管体に対する債権を参照していないこと。ロ証券化商品に該当しないポジション(以下この節において「非証券化商品」という。)であってイに掲げるポジションをヘッジする目的であるもの",
+  "text_en": "In this Section, the meanings of the terms set out in the following items are as provided in those items. (i) Risk class: the following categories: (a) General interest rate risk; (b) Credit spread risk (limited to that relating to non-securitization products); (c) Credit spread risk (limited to that relating to securitization products that are in the non-correlation trading portfolio (hereinafter in this Section referred to as \"securitization products (non-CTP)\")); (d) Credit spread risk (limited to that relating to securitization products that are in the correlation trading portfolio (hereinafter in this Section referred to as \"securitization products (CTP)\")); (e) Equity risk; (f) Commodity risk; (g) Foreign exchange risk; (ii) Correlation trading portfolio: the following positions: (a) Securitization product positions that satisfy all of the following requirements: (1) They are correlation trading (excluding derivative transactions relating to securitization product exposures that do not provide a proportional share of the amounts received on a tranche of a securitization product); (2) They do not refer to underlying assets relating to the exposures provided for in Articles 34 through 37-2; (3) They do not refer to claims on securitization special-purpose conduits; (b) Positions that do not fall under securitization products (hereinafter in this Section referred to as \"non-securitization products\") and that are intended to hedge the positions set out in (a).",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "第三十四条から第三十七条の二まで",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch4.art129.p1",
+  "text_ja": "事業法人等向けエクスポージャーの信用リスク・アセットの額は、第百三十二条に定めるPD、第百三十三条に定めるLGD、第百三十四条に定めるEAD及び第百三十五条に定めるマチュリティ(M)(PDが百パーセントの場合は一とする。以下同じ。)を用いて、第一号に掲げる算式により、同号に掲げる算式の算出に要する所要自己資本率(K)は第二号に掲げる算式により、同号に掲げる算式の算出に要する相関係数(R)及びマチュリティ調整(b)は、それぞれ第三号及び第四号に掲げる算式により算出される額とする。一信用リスク・アセットの額＝K×12.5×EAD二{{F:p160i0}}ただし、零を下回る場合は零とする。N｛x｝は、標準正規分布の累積分布関数。ただし、PDが百パーセントの場合は一とする(以下同じ。)。G(x)は、N｛x｝の逆関数(以下同じ。)ELは、PDにLGDを乗じた率。ただし、PDが百パーセントの場合は、第百九十四条第六項に定めるEL_{default}とする(以下同じ。)。三{{F:p161i0}}EXP(x)は、自然対数の底をx乗した値(以下同じ。)四マチュリティ調整(b)＝｛0.11852－0.05478×log(PD)｝^{2}log(x)は、自然対数を指す(以下同じ。)",
+  "text_en": "The amount of credit risk-weighted assets for corporate, etc. exposures shall be the amount calculated, using the PD provided in Article 132, the LGD provided in Article 133, the EAD provided in Article 134 and the maturity (M) provided in Article 135 (1 where PD is 100%; the same applies hereinafter), by the formula in item (i); the required capital ratio (K) necessary for calculating the formula in item (i) shall be calculated by the formula in item (ii); and the correlation coefficient (R) and the maturity adjustment (b) necessary for calculating the formula in item (ii) shall be calculated by the formulas in item (iii) and item (iv), respectively. (i) Credit risk-weighted assets = K × 12.5 × EAD. (ii) {{F:p160i0}} Where this is below zero, it shall be zero. N{x} is the cumulative distribution function of the standard normal distribution. However, where PD is 100%, it shall be 1 (the same applies hereinafter). G(x) is the inverse function of N{x} (the same applies hereinafter). EL is the rate obtained by multiplying PD by LGD; provided, however, that where PD is 100%, it shall be EL_{default} provided in Article 194, paragraph (6) (the same applies hereinafter). (iii) {{F:p161i0}} EXP(x) is the value of the base of the natural logarithm raised to the power x (the same applies hereinafter). (iv) Maturity adjustment (b) = {0.11852 − 0.05478 × log(PD)}^{2}. log(x) denotes the natural logarithm (the same applies hereinafter).",
+  "missing": [
+   {
+    "i": 5,
+    "raw_text": "同号",
+    "scope": "internal"
+   },
+   {
+    "i": 7,
+    "raw_text": "同号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch3.art43-4.p5",
+  "text_ja": "前項の場合において、同項の第三者が判定したリスク・ウェイトを用いて保有エクスポージャーの裏付けとなる資産等の信用リスク・アセットの総額を算出するに当たっては、当該第三者を当該裏付けとなる資産等を直接保有する標準的手法採用最終指定親会社とみなして、第十四条の規定を準用する。この場合において、同条中「額の合計額をいう」とあるのは「額(第三号に掲げる額を除く。)の合計額とし、当該合計額の算出に当たっては、個々の資産及び取引に適用するリスク・ウェイトに一・二を乗じる調整を行うものとする」と、「同節」とあるのは「当該リスク・ウェイトに一・二を乗じて得た値をリスク・ウェイトとして用いた上で、同節」と、同条第一号中「与信相当額」とあるのは「与信相当額(当該派生商品取引に第二百四十八条の二第二項各号に掲げる者以外の者を取引相手方とする派生商品取引が含まれている場合にあっては、オフ・バランス取引の与信相当額、当該派生商品取引の与信相当額に一・五を乗じて得た額及び当該派生商品取引以外の派生商品取引の与信相当額並びに長期決済期間取引の与信相当額)」と読み替えるものとする。",
+  "text_en": "In the case of the preceding paragraph, in calculating the total credit risk-weighted assets of the underlying assets, etc. of a held exposure using the risk weights determined by the third party under that paragraph, the provisions of Article 14 shall apply mutatis mutandis, deeming that third party to be an Ultimate Designated Parent Company adopting the standardized approach directly holding the underlying assets, etc. In this case, the term \"means the sum of the following amounts\" in that Article shall be read as \"means the sum of the following amounts (excluding the amount listed in item (iii)), and in calculating that sum, the risk weights applied to the individual assets and transactions shall be adjusted by multiplying them by 1.2\", the term \"that Section\" shall be read as \"that Section, using as the risk weight the value obtained by multiplying that risk weight by 1.2\", and the term \"credit equivalent amounts\" in item (i) of that Article shall be read as \"credit equivalent amounts (where those derivative transactions include derivative transactions whose counterparties are persons other than those listed in the items of Article 248-2, paragraph (2), the credit equivalent amounts of off-balance sheet transactions, the amount obtained by multiplying the credit equivalent amount of those derivative transactions by 1.5, and the credit equivalent amounts of other derivative transactions and of long settlement period transactions)\".",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "同項",
+    "scope": "internal"
+   },
+   {
+    "i": 3,
+    "raw_text": "同条",
+    "scope": "internal"
+   },
+   {
+    "i": 5,
+    "raw_text": "同条第一号",
+    "scope": "internal"
+   },
+   {
+    "i": 6,
+    "raw_text": "第二百四十八条の二第二項各号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch5-2.art248-3-2.p1",
+  "text_ja": "最終指定親会社は、完全なBA―CVAによりCVAリスク相当額を算出するに当たっては、CVAリスクに係るヘッジ取引のうち次に掲げる要件の全てを満たすもの(次条第一項において「適格BA―CVAヘッジ取引」という。)に限り、CVAリスクに対するヘッジ効果を反映させることができる。一内部CVAヘッジ取引が第六章第三節に定めるところによりカーベチャー・リスク、デフォルト・リスク及び残余リスク・アドオンに対するマーケット・リスク相当額の計測対象となる場合には、CVAデスクの取引相手方となるトレーディング・デスクがCVAデスクに対するポジションを完全に相殺する取引を第三者との間で実行していること。二CVAリスクにおける取引相手方のクレジット・スプレッドの変動を低減させる目的で使用され、及び管理される取引であって、ヘッジ対象及びヘッジ手段に係る文書が作成されていること。三次に掲げる取引であること。イ単一の債務者を参照するクレジット・デフォルト・スワップ又は単一の債務者を参照するコンティンジェント・クレジット・デフォルト・スワップであって、次のいずれかを参照するもの(１)取引相手方(２)取引相手方と法的に関連する企業(３)取引相手方と同一のセクター及び地域に属する企業ロインデックス・クレジット・デフォルト・スワップ",
+  "text_en": "In calculating the CVA risk equivalent amount under the full BA-CVA, an Ultimate Designated Parent Company may reflect the hedging effect on CVA risk only for those hedge transactions relating to CVA risk that satisfy all of the following requirements (referred to as \"eligible BA-CVA hedge transactions\" in paragraph (1) of the following Article). (i) Where an internal CVA hedge transaction is subject to the measurement of the market risk equivalent amount for curvature risk, default risk and the residual risk add-on under Chapter 6, Section 3, that the trading desk that is the counterparty of the CVA desk has executed with a third party a transaction that completely offsets the position against the CVA desk. (ii) That the transaction is used and managed for the purpose of reducing changes in the counterparty's credit spread in CVA risk, and that documents relating to the hedged item and the hedging instrument have been prepared. (iii) That the transaction is any of the following. (a) A credit default swap referencing a single obligor, or a contingent credit default swap referencing a single obligor, that references any of the following: (1) the counterparty; (2) an entity legally related to the counterparty; (3) an entity belonging to the same sector and region as the counterparty. (b) An index credit default swap.",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "第六章第三節",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch3.art47.p3",
+  "text_ja": "前項のボラティリティ調整率(H)は、次の各号に掲げる場合の区分に応じ、当該各号に定める算式を用いて算出する。一マージン・アグリーメントを締結していない場合{{F:p98i0}}{{F:p98i1}}H_{10}は、第六節第三款第二目に規定する標準的ボラティリティ調整率(次号において同じ。)N_{R}は、ネッティング・セットに含まれる取引の残存期間(当該取引の原資産が派生商品取引であり、かつ、当該原資産を受け渡すこととなっている場合には、原資産である派生商品取引の満期日と算出基準日の間の営業日数をいう。)のうち最も長い営業日数。ただし、十営業日未満であるときは、十営業日とする。T_{M}は、第七十六条第二項第一号に定める最低保有期間二マージン・アグリーメントを締結している場合{{F:p98i2}}MPORは、次項に規定するリスクのマージン期間(マージン・アグリーメントに基づき取引相手方から担保の提供を受けた時点から当該取引相手方のデフォルトに伴い発生した当該取引相手方との取引に係るマーケット・リスクに対するヘッジが完了する時点までの期間をいう。以下同じ。)",
+  "text_en": "The haircut (H) in the preceding paragraph shall be calculated using the formula specified in each of the following items according to the case listed in that item. (i) Where no margin agreement has been concluded: {{F:p98i0}}{{F:p98i1}} H_{10} is the standard supervisory haircut provided in Section 6, Subsection 3, Division 2 (the same applies in the following item). N_{R} is the longest number of business days among the residual maturities of the transactions included in the netting set (where the underlying of a transaction is a derivative transaction and that underlying is to be delivered, meaning the number of business days between the maturity date of the underlying derivative transaction and the calculation reference date); provided, however, that where it is less than ten business days, it shall be ten business days. T_{M} is the minimum holding period specified in Article 76, paragraph (2), item (i). (ii) Where a margin agreement has been concluded: {{F:p98i2}} MPOR is the margin period of risk provided in the following paragraph (meaning the period from the time collateral was last received from the counterparty under the margin agreement until the time the hedge of the market risk on transactions with that counterparty arising from its default is completed; the same applies hereinafter).",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "第六節第三款第二目",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch4.art133.p6",
+  "text_ja": "第二項及び第三項の規定にかかわらず、担保資産の区分に応じて前項各号に規定する運用要件を満たす複数の担保が事業法人等向けエクスポージャーに設定されている場合は、次の算式により信用リスク削減手法の効果を勘案することができる。{{F:p169i0}}LGD^{＊＊}は、複数の担保の信用リスク削減手法の効果を勘案したLGDをいう。iは、設定された担保の担保資産の区分をいい、適格金融資産担保、適格債権担保、適格不動産担保又は適格その他資産担保をいう。{{F:p170i0}}は、設定された担保の担保資産の区分に応じ、第四項の規定により設定されるLGD_{S}をいう。{{F:p170i1}}は、設定された担保の担保資産の区分に応じ、C・(1－H_{C}－H_{fx})により計算される値をいう。ただし、{{F:p170i2}}がE・(1＋H_{E})を上回る場合にあっては、{{F:p170i3}}がE・(1＋H_{E})と等しくなるよう、当該担保の担保資産の区分に応じて算出されるC・(1－H_{C}－H_{fx})を上限として値を調整するものとする。",
+  "text_en": "Notwithstanding paragraphs (2) and (3), where multiple items of collateral satisfying the operational requirements provided in the items of the preceding paragraph according to the category of collateral asset have been established on a corporate, etc. exposure, the effect of credit risk mitigation techniques may be taken into account by the following formula. {{F:p169i0}} LGD** is the LGD taking into account the effect of credit risk mitigation techniques of the multiple items of collateral. i denotes the category of collateral asset of the established collateral, and means eligible financial collateral, eligible receivables collateral, eligible real estate collateral or eligible other asset collateral. {{F:p170i0}} is the LGD_{S} set under paragraph (4) according to the category of collateral asset of the established collateral. {{F:p170i1}} is the value calculated as C·(1 − H_{C} − H_{fx}) according to the category of collateral asset of the established collateral; provided, however, that where {{F:p170i2}} exceeds E·(1 + H_{E}), the value shall be adjusted, with the C·(1 − H_{C} − H_{fx}) calculated according to the category of collateral asset of that collateral as the upper limit, so that {{F:p170i3}} equals E·(1 + H_{E}).",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "第二項",
+    "scope": "internal"
+   },
+   {
+    "i": 1,
+    "raw_text": "第三項",
+    "scope": "internal"
+   },
+   {
+    "i": 2,
+    "raw_text": "前項各号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch4.art123.p2",
+  "text_ja": "前項の規定にかかわらず、先進的内部格付手法採用最終指定親会社は、事業法人等向けエクスポージャー(ソブリン向けエクスポージャー及び特定貸付債権に該当するものを除く。)のうち、次に掲げるエクスポージャーについてLGD及びEADの推計値を用いないものとする。一事業法人の連結売上高(当該事業法人が連結財務諸表を作成している場合及び内部格付手法採用最終指定親会社が同一のグループに属するものとして管理している場合にあっては、連結の売上高であって直近三年間の平均値又は三年ごとに更新される直近の値)が五百億円を超える事業法人向けエクスポージャー二次のイ又はロに掲げるものに対するエクスポージャー(前号に該当するものを除く。)イ規制金融機関ロ金融業、保険業その他これらに類する業種に属する事業を主たる事業として営む者(これに準ずる外国の者を含む。)であって、イに該当しないもの(第百三十三条第二項第二号及び第三号において「非規制金融機関等」という。)",
+  "text_en": "Notwithstanding the preceding paragraph, an Ultimate Designated Parent Company adopting the advanced internal ratings-based approach shall not use estimates of LGD and EAD for the following exposures among corporate, etc. exposures (excluding those that fall under sovereign exposures and specialized lending). (i) Exposures to corporates whose consolidated sales (where the corporate prepares consolidated financial statements, or where the Ultimate Designated Parent Company adopting the internal ratings-based approach manages it as belonging to the same group, consolidated sales, being the average of the most recent three years or the most recent value updated every three years) exceed 50 billion yen. (ii) Exposures to those listed in (a) or (b) below (excluding those falling under the preceding item). (a) Regulated financial institutions. (b) Persons whose principal business is the financial business, insurance business or similar types of business (including foreign persons equivalent thereto) and that do not fall under (a) (referred to as \"unregulated financial institutions, etc.\" in Article 133, paragraph (2), items (ii) and (iii)).",
+  "missing": [
+   {
+    "i": 2,
+    "raw_text": "第百三十三条第二項第二号",
+    "scope": "internal"
+   },
+   {
+    "i": 3,
+    "raw_text": "第三号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch4.art129.p7",
+  "text_ja": "第百十二条の規定は、前各項の規定により信用リスク・アセットの額を算出する場合について準用する。この場合において、同条中「標準的手法採用最終指定親会社」とあるのは「内部格付手法採用最終指定親会社」と、「リスク・ウェイトを千二百五十パーセントを上限として合計し、当該クレジット・デリバティブの与信相当額に当該リスク・ウェイトを乗ずることにより、信用リスク・アセットの額を算出するものとする」とあるのは「所要自己資本率を百パーセントを上限として合計し、これに当該クレジット・デリバティブのEAD及び千二百五十パーセントを乗ずることにより、信用リスク・アセットの額を算出するものとする。ただし、信用リスク・アセットの額及び期待損失額を八パーセントで除して得た額の合計額が、当該クレジット・デリバティブのEADに千二百五十パーセントを乗じて得た額を超える場合は、当該超える額を信用リスク・アセットの額から控除することができる」と読み替えるものとする。",
+  "text_en": "The provisions of Article 112 shall apply mutatis mutandis where the amount of credit risk-weighted assets is calculated under the preceding paragraphs. In this case, the term \"Ultimate Designated Parent Company adopting the standardized approach\" in that Article shall be read as \"Ultimate Designated Parent Company adopting the internal ratings-based approach\", and the phrase \"summing the risk weights up to a maximum of 1,250%, and multiplying the credit equivalent amount of that credit derivative by that risk weight, to calculate the amount of credit risk-weighted assets\" shall be read as \"summing the required capital ratios up to a maximum of 100%, and multiplying the result by the EAD of that credit derivative and by 1,250%, to calculate the amount of credit risk-weighted assets; provided, however, that where the sum of the amount of credit risk-weighted assets and the amount obtained by dividing the expected loss amount by 8% exceeds the amount obtained by multiplying the EAD of that credit derivative by 1,250%, the excess amount may be deducted from the amount of credit risk-weighted assets\".",
+  "missing": [
+   {
+    "i": 2,
+    "raw_text": "同条",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch4.art126.p5",
+  "text_ja": "第百十四条の規定は、第一項から第四項までの規定により期待損失額を算出する場合について準用する。この場合において、同条中「第百十二条」とあるのは「第百二十六条第四項において読み替えて準用する第百十二条」と、「標準的手法採用最終指定親会社」とあるのは「内部格付手法採用最終指定親会社」と、「信用リスク・アセットの額を算出するものとする」とあるのは「算出するものとする」と、「当該クレジット・デリバティブの想定元本額を限度としてプロテクション提供者のリスク・ウェイトを適用したときに信用リスク・アセットの額の削減効果が最も小さい一のエクスポージャーについて削減される信用リスク・アセットの額を控除することができる」とあるのは「当該クレジット・デリバティブのEADを限度としてプロテクション提供者の所要自己資本率を適用したときに信用リスク・アセットの額の削減効果が最も小さい一のエクスポージャーについて削減される期待損失額を控除することができる」と読み替えるものとする。",
+  "text_en": "The provisions of Article 114 shall apply mutatis mutandis where the expected loss amount is calculated under paragraphs (1) through (4). In this case, the term \"Article 112\" in that Article shall be read as \"Article 112 as applied mutatis mutandis with replacement of terms under Article 126, paragraph (4)\", \"Ultimate Designated Parent Company adopting the standardized approach\" as \"Ultimate Designated Parent Company adopting the internal ratings-based approach\", \"shall calculate the amount of credit risk-weighted assets\" as \"shall calculate\", and \"the amount of credit risk-weighted assets reduced for the single exposure whose credit risk-weighted assets are reduced least when the risk weight of the protection provider is applied up to the notional principal amount of that credit derivative may be deducted\" as \"the expected loss amount reduced for the single exposure whose credit risk-weighted assets are reduced least when the required capital ratio of the protection provider is applied up to the EAD of that credit derivative may be deducted\".",
+  "missing": [
+   {
+    "i": 2,
+    "raw_text": "同条",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.fusoku.s05.u1.p1",
+  "text_ja": "この告示は、平成二十六年三月三十一日から適用する。ただし、第一条中最終指定親会社及びその子法人等の保有する資産等に照らし当該最終指定親会社及びその子法人等の自己資本の充実の状況が適当であるかどうかを判断するための基準を定める件第十四条第一項第二号の改正規定、第四十二条の見出し及び同条第一項の改正規定並びに第百二十八条第三号、第二百四十八条の三第一項及び第二百四十八条の四第一項の改正規定並びに第二条中最終指定親会社及びその子法人等の保有する資産等に照らし当該最終指定親会社及びその子法人等の自己資本の充実の状況が適当であるかどうかを判断するための基準を定める件の一部を改正する件附則に一条を加える改正規定は、平成二十五年三月三十一日から適用する。",
+  "text_en": "This Public Notice applies from March 31, 2014; provided, however, that the provisions amending Article 14, paragraph (1), item (ii), the provisions amending the heading of Article 42 and paragraph (1) of that Article, and the provisions amending Article 128, item (iii), Article 248-3, paragraph (1) and Article 248-4, paragraph (1) of the Public Notice Establishing Standards for Determining Whether the Capital Adequacy Status of an Ultimate Designated Parent Company and Its Subsidiary Legal Entities, etc. Is Appropriate in Light of the Assets, etc. Held by Such Ultimate Designated Parent Company and Its Subsidiary Legal Entities, etc. in Article 1, and the provisions adding one article to the Supplementary Provisions of the Public Notice Partially Amending the Public Notice Establishing Standards for Determining Whether the Capital Adequacy Status of an Ultimate Designated Parent Company and Its Subsidiary Legal Entities, etc. Is Appropriate in Light of the Assets, etc. Held by Such Ultimate Designated Parent Company and Its Subsidiary Legal Entities, etc. in Article 2, apply from March 31, 2013.",
+  "missing": [
+   {
+    "i": 3,
+    "raw_text": "同条第一項",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch3.art30-2.p4",
+  "text_ja": "第一項の「開示要件」とは、標準的手法採用最終指定親会社が次に掲げる事項の全てを金融庁長官の求めに応じて提出することができるように整備していることをいう。一カバード・ボンドに係る次に掲げる情報イカバー・プールの名目額及び当該カバード・ボンドの残高ロカバー・プールに含まれる資産の種類及び地理的分布並びにカバー・プールに含まれる貸出債権等の数ハ当該カバード・ボンドの発行により、カバード・ボンド発行体に発生し得る金利及び為替リスクニカバー・プールの構成資産及びカバード・ボンドのマチュリティホカバー・プールのうち、九十日超又は三月以上延滞している貸出金の割合二標準的手法採用最終指定親会社が発行体から前号イからホまでに掲げる情報を半年に一回以上の頻度で受領していること。",
+  "text_en": "The \"disclosure requirements\" in paragraph (1) means that the Ultimate Designated Parent Company adopting the standardized approach has arrangements in place so that it can submit all of the following matters at the request of the Commissioner of the Financial Services Agency. (i) The following information relating to the covered bonds: (a) The nominal amount of the cover pool and the outstanding balance of the covered bonds. (b) The types and geographical distribution of the assets included in the cover pool, and the number of loans, etc. included in the cover pool. (c) The interest rate and foreign exchange risks that may arise for the covered bond issuer from issuing the covered bonds. (d) The maturity of the assets making up the cover pool and of the covered bonds. (e) The proportion of loans in the cover pool that are more than 90 days or three months or more past due. (ii) That the Ultimate Designated Parent Company adopting the standardized approach receives the information listed in (a) through (e) of the preceding item from the issuer at least once every six months.",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "前号イ",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch4.art155.p3",
+  "text_ja": "内部格付手法採用最終指定親会社は、前項第一号の場合において、同号の規定にかかわらず、非同時決済取引に係るエクスポージャーについて次の各号に定める取扱いを行うことができる。一当該非同時決済取引の相手方に内部格付が付与されていない場合において、適格格付機関が付与する格付に対応するPDを用いること。二当該非同時決済取引の約定額に第二十二条から第三十四条までに規定するリスク・ウェイトを乗じて得た額を信用リスク・アセットの額とすること。三非同時決済取引に係るエクスポージャーの合計額が重要でないと認められる場合において、当該非同時決済取引の全てについて、約定額に百パーセントのリスク・ウェイトを乗じて得た額を信用リスク・アセットの額とすること。",
+  "text_en": "In the case of item (i) of the preceding paragraph, an Ultimate Designated Parent Company adopting the internal ratings-based approach may, notwithstanding that item, apply the following treatments to exposures relating to non-delivery-versus-payment transactions: (i) Where no internal rating has been assigned to the counterparty of the non-delivery-versus-payment transaction, use the PD corresponding to the rating assigned by an eligible credit rating agency; (ii) Treat the amount obtained by multiplying the contractual amount of the non-delivery-versus-payment transaction by the risk weights prescribed in Articles 22 through 34 as the amount of credit risk-weighted assets; (iii) Where the total amount of exposures relating to non-delivery-versus-payment transactions is recognized as not material, treat, for all of those non-delivery-versus-payment transactions, the amount obtained by multiplying the contractual amount by a risk weight of 100% as the amount of credit risk-weighted assets.",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "同号",
+    "scope": "internal"
+   },
+   {
+    "i": 2,
+    "raw_text": "第二十二条から第三十四条まで",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch5-3.art248-6.p4",
+  "text_ja": "第一項の規定により第三章の規定を準用する場合において、期待エクスポージャー方式を用いるときは、第四十九条第十一項第一号中「イからニまで」とあるのは「イ、ロ又はニ」と、同号イ中「ロ又はハ」とあるのは「ロ」と、同号ニ中「イからハまで」とあるのは「イ又はロ」と読み替えるものとする。ただし、当該適格中央清算機関が支払不能となった場合において、当該適格中央清算機関から変動証拠金として受け入れることが予定されている担保に対する損失の発生を防ぐための方策が講じられていないときは、リスクのマージン期間は、ネッティング・セットに含まれる取引の残存期間のうちの最も長い営業日数(十営業日を下回る場合には、十営業日とする。)と一年間の営業日数のうちいずれか短い営業日数とする。",
+  "text_en": "Where the provisions of Chapter 3 apply mutatis mutandis under paragraph (1) and the expected exposure method is used, in Article 49, paragraph (11), item (i), the phrase \"(a) through (d)\" shall be deemed to be replaced with \"(a), (b) or (d)\", in item (i)(a) of that paragraph, the phrase \"(b) or (c)\" shall be deemed to be replaced with \"(b)\", and in item (i)(d) of that paragraph, the phrase \"(a) through (c)\" shall be deemed to be replaced with \"(a) or (b)\". However, if that qualifying central counterparty becomes insolvent and no measures have been taken to prevent losses on the collateral that is scheduled to be received from that qualifying central counterparty as variation margin, the margin period of risk shall be the shorter of the longest number of business days among the residual maturities of the transactions included in the netting set (or 10 business days where that is fewer than 10 business days) and the number of business days in one year.",
+  "missing": [
+   {
+    "i": 3,
+    "raw_text": "同号イ",
+    "scope": "internal"
+   },
+   {
+    "i": 4,
+    "raw_text": "同号ニ",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch5.art245-4.p2",
+  "text_ja": "不良債権証券化エクスポージャーが次に掲げる要件の全てに該当する場合には、そのリスク・ウェイトは、第二目、第五目及び第六目の規定にかかわらず、百パーセントとすることができる。一資産譲渡型証券化取引に係るエクスポージャーに該当し、かつ、最優先証券化エクスポージャーに該当すること。二オリジネーターその他の者が当該不良債権証券化エクスポージャーに係る証券化目的導管体に原資産を譲渡するときに行ったディスカウントの額(返金を要しないものに限る。次項において同じ。)が証券化取引の原資産を構成する全ての資産の残高の合計額に占める割合が、五十パーセント以上であること。三当該不良債権証券化エクスポージャーのリスク・ウェイトを算出する方式が内部格付手法準拠方式又は標準的手法準拠方式であること。",
+  "text_en": "Where a non-performing loan securitization exposure falls under all of the following requirements, its risk weight may, notwithstanding Divisions 2, 5 and 6, be 100%: (i) it is an exposure relating to an asset-transfer securitization transaction and is a senior securitization exposure; (ii) the ratio of the amount of the discount (limited to those not requiring refund; the same applies in the following paragraph) given when the originator or another person transferred the original assets to the securitization special purpose entity relating to that non-performing loan securitization exposure, to the total balance of all the assets constituting the original assets of the securitization transaction, is 50% or more; (iii) the method for calculating the risk weight of that non-performing loan securitization exposure is the internal ratings-based approach-compliant method or the standardized approach-compliant method.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "第二目",
+    "scope": "internal"
+   },
+   {
+    "i": 1,
+    "raw_text": "第五目",
+    "scope": "internal"
+   },
+   {
+    "i": 2,
+    "raw_text": "第六目",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch3.art36.p3",
+  "text_ja": "前二項の「適格性の要件」とは、次に掲げる要件をいう。一抵当権が設定された物件の建設が完了していること。二抵当権が第一順位であること。ただし、抵当権が第二順位以下である場合において、LTV比率が百以下であるときは、この限りでない。三債務者の返済能力が、適切な審査基準に基づいて適当であると評価されていること。四信用供与の担保に付されている物件の価値の評価が、前条第三項第四号イからヘまでに掲げる要件の全てを満たしていること。五信用供与の期間にわたり継続的に信用リスクの監視を行うために必要な情報(第三号に規定する債務者の返済能力及び前号に規定する物件の価値の評価に関する情報を含む。)に関する文書が適切に作成されていること。",
+  "text_en": "The \"eligibility requirements\" in the preceding two paragraphs means the following requirements. (i) That construction of the property on which the mortgage is created has been completed. (ii) That the mortgage is first-ranking; provided, however, that this shall not apply where the mortgage is second-ranking or lower and the LTV ratio is 100 or less. (iii) That the obligor's repayment capacity has been assessed as adequate based on appropriate underwriting standards. (iv) That the valuation of the property pledged as collateral for the credit satisfies all of the requirements listed in paragraph (3), item (iv)(a) through (f) of the preceding Article. (v) That documents on the information necessary for continuously monitoring credit risk over the term of the credit (including information on the obligor's repayment capacity provided in item (iii) and on the property valuation provided in the preceding item) have been properly prepared.",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "前条第三項第四号イ",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch3.art47.p5",
+  "text_ja": "前項の規定にかかわらず、算出基準日を含む最終指定親会社四半期の前の直近の連続する二の最終指定親会社四半期の間に、ネッティング・セットについて、担保額調整(エクスポージャーと担保の価格変動に伴う信用供与額の変化を担保額によって調整する仕組みをいう。以下同じ。)に係る係争により、前項各号に定めるリスクのマージン期間を超える清算期間を要する場合が三回以上生じた場合には、次の連続する二の最終指定親会社四半期の間は、当該ネッティング・セットについては、前項各号に定めるリスクのマージン期間の少なくとも二倍以上の期間をリスクのマージン期間とする。",
+  "text_en": "Notwithstanding the provisions of the preceding paragraph, where, during the two most recent consecutive Ultimate Designated Parent Company quarters before the Ultimate Designated Parent Company quarter that includes the calculation reference date, there have been three or more instances in which, for a netting set, a close-out period exceeding the margin period of risk specified in the items of the preceding paragraph was required because of disputes over margin calls (meaning arrangements for adjusting, through the amount of collateral, changes in the amount of credit extended due to changes in the prices of the exposure and the collateral; the same applies hereinafter), the margin period of risk for that netting set during the next two consecutive Ultimate Designated Parent Company quarters shall be a period at least twice the margin period of risk specified in the items of the preceding paragraph.",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "前項各号",
+    "scope": "internal"
+   },
+   {
+    "i": 2,
+    "raw_text": "前項各号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch6.art268.p1",
+  "text_ja": "証券化商品(非CTP)のグロスのJTDリスク・ポジションについては、次に掲げるエクスポージャー間において相殺しないものとする。一異なる原資産を参照する証券化エクスポージャー等(原資産に係る信用リスクを第三者に移転する性質を有する取引をいう。以下同じ。)の間(アタッチメント・ポイント(証券化エクスポージャーに最初に損失が生ずるポイントをいう。第二百六十九条第三項において同じ。)及びデタッチメント・ポイント(証券化エクスポージャーに割り当てる信用損失が元本全体に及ぶポイントをいう。同項において同じ。)が同一の証券化エクスポージャー間を含む。)二同一の原資産を参照する証券化商品に係る異なるトランシェから生ずる証券化エクスポージャー等の間",
+  "text_en": "Gross JTD risk positions of securitization products (non-CTP) shall not be offset between the following exposures: (i) Between securitization exposures, etc. (meaning transactions that transfer the credit risk of the underlying assets to a third party; the same applies hereinafter) referencing different underlying assets (including between securitization exposures having the same attachment point (meaning the point at which a securitization exposure first incurs losses; the same applies in paragraph (3) of Article 269) and the same detachment point (meaning the point at which credit losses allocated to a securitization exposure extend to the entire principal; the same applies in that paragraph)); (ii) Between securitization exposures, etc. arising from different tranches of securitization products referencing the same underlying assets.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "第二百六十九条第三項",
+    "scope": "internal"
+   },
+   {
+    "i": 1,
+    "raw_text": "同項",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch4.art134.p8",
+  "text_ja": "第五項の規定は、先進的内部格付手法採用最終指定親会社が先進的内部格付手法を適用できる事業法人等向けエクスポージャーに該当しない事業法人等向けエクスポージャーの信用リスク・アセットの額の算式及び期待損失の算出に用いるオフ・バランス資産項目のEADを推計する場合について準用する。この場合において、同項中「基礎的内部格付手法採用最終指定親会社」とあるのは「先進的内部格付手法採用最終指定親会社」と、「事業法人等向けエクスポージャー」とあるのは「事業法人等向けエクスポージャー(先進的内部格付手法を適用できる事業法人等向けエクスポージャーを除く。)」と読み替えるものとする。",
+  "text_en": "The provisions of paragraph (5) shall apply mutatis mutandis where an Ultimate Designated Parent Company adopting the advanced internal ratings-based approach estimates the EAD for off-balance sheet asset items used in the formula for the amount of credit risk-weighted assets and in calculating expected loss for corporate, etc. exposures that do not fall under corporate, etc. exposures to which the advanced internal ratings-based approach can be applied. In this case, the term \"Ultimate Designated Parent Company adopting the foundation internal ratings-based approach\" in that paragraph shall be read as \"Ultimate Designated Parent Company adopting the advanced internal ratings-based approach\", and \"corporate, etc. exposures\" as \"corporate, etc. exposures (excluding corporate, etc. exposures to which the advanced internal ratings-based approach can be applied)\".",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "同項",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch6.art249-3.p2",
+  "text_ja": "各トレーディング・デスクは、次の各号に掲げる算出方式の区分に応じ、当該各号に定める要件を満たすものとする。一内部モデル方式次項各号に掲げる要件の全て(バンキング勘定の商品に係る外国為替リスク及びコモディティ・リスクを扱うトレーディング・デスク又は内部取引担当デスクである場合にあっては、同項第十号に掲げる要件)二標準的方式次項各号(第十号ロを除く。)に掲げる要件の全て(バンキング勘定の商品に係る外国為替リスク及びコモディティ・リスクを扱うトレーディング・デスク又は内部取引担当デスクである場合にあっては、同項第十号(ロを除く。)に掲げる要件)",
+  "text_en": "Each trading desk shall satisfy the requirements prescribed in the following items according to the category of calculation method listed in those items. (i) Internal model approach: all of the requirements listed in the items of the following paragraph (or, in the case of a trading desk that handles foreign exchange risk and commodity risk relating to instruments in the banking book or an internal transactions desk, the requirement listed in item (x) of that paragraph). (ii) Standardized method: all of the requirements listed in the items of the following paragraph (excluding item (x)(b)) (or, in the case of a trading desk that handles foreign exchange risk and commodity risk relating to instruments in the banking book or an internal transactions desk, the requirements listed in item (x) of that paragraph (excluding (b))).",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "次項各号",
+    "scope": "internal"
+   },
+   {
+    "i": 1,
+    "raw_text": "同項第十号",
+    "scope": "internal"
+   },
+   {
+    "i": 2,
+    "raw_text": "次項各号",
+    "scope": "internal"
+   },
+   {
+    "i": 4,
+    "raw_text": "同項第十号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch4.art134.p5",
+  "text_ja": "基礎的内部格付手法採用最終指定親会社が事業法人等向けエクスポージャーの信用リスク・アセットの額の算式及び期待損失の算出に用いるオフ・バランス資産項目のEADは、信用供与枠の未引出額又は債務者の報告するキャッシュ・フローに応じた信用供与可能額の上限の存在その他の利用制限を勘案した額のいずれか低い方に第四十五条第一項又は第二項の表の上欄に掲げる掛目を乗じて得た額をいう。ただし、信用供与枠を提供する約束がある場合には、内部格付手法採用最終指定親会社は、適用可能な掛目のうち低い方を適用するものとする。",
+  "text_en": "The EAD for off-balance sheet asset items used by an Ultimate Designated Parent Company adopting the foundation internal ratings-based approach in the formula for the amount of credit risk-weighted assets and in calculating expected loss for corporate, etc. exposures means the amount obtained by multiplying the lower of the undrawn amount of the credit facility or the amount taking into account the upper limit of available credit according to the cash flow reported by the obligor and other restrictions on use, by the credit conversion factor listed in the upper column of the table in Article 45, paragraph (1) or (2); provided, however, that where there is a commitment to provide a credit facility, the Ultimate Designated Parent Company adopting the internal ratings-based approach shall apply the lower of the applicable credit conversion factors.",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "第二項",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch6.art262-2.p1",
+  "text_ja": "構成銘柄についてルックスルーができるファンド(次に掲げるものを除く。)への出資については、ルックスルー・アプローチを用いてマーケット・リスク相当額を算出するものとする。一前条第四項各号に掲げる要件の全てを満たすファンド二インデックス・ベンチマークをトラッキングしているファンド(次に掲げる要件の全てを満たすものに限る。)イフィー及びコミッションを除いたファンドのトラッキングの差異(ファンドとそのトラッキング対象のインデックス・ベンチマークとの間の直近十二月における年率リターンの差異をいう。)の絶対値が、一パーセント・ポイント未満であること。ロイのファンドのトラッキングの差異について、一年に一回以上の頻度で検証が行われていること。",
+  "text_en": "Investments in funds for which look-through to the constituents is possible (excluding the following) shall have their market risk equivalent amount calculated using the look-through approach. (i) Funds satisfying all of the requirements in the items of paragraph (4) of the preceding Article. (ii) Funds tracking an index benchmark (limited to those satisfying all of the following requirements). (a) The absolute value of the tracking difference of the fund, excluding fees and commissions (meaning the difference between the annualized returns over the most recent twelve months of the fund and of the index benchmark it tracks), is less than 1 percentage point. (b) The tracking difference of the fund referred to in (a) is verified at least once a year.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "前条第四項各号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch6.art270.p6",
+  "text_ja": "次に掲げる商品のいずれかに該当する場合には、残余リスク・アドオンの算出は要しない。一第二百六十二条に定める方法によりデルタ・リスク及びカーベチャー・リスクに対するマーケット・リスク相当額の算出がされているインデックス参照型商品(オプション性を有する商品を除く。)二第二百六十二条に定める方法によりデルタ・リスク及びカーベチャー・リスクに対するマーケット・リスク相当額が算出されており、かつ、第二百六十二条の三に定める方法によりベガ・リスクに対するマーケット・リスク相当額の算出がされている複数の原資産を有するオプション三第二百六十二条の二第二項各号に掲げる方法によりマーケット・リスク相当額の算出がされているファンドへの出資",
+  "text_en": "The calculation of the residual risk add-on is not required where any of the following products applies: (i) Index-referencing products (excluding products with optionality) for which the market risk equivalent amounts for delta risk and curvature risk are calculated by the method prescribed in Article 262; (ii) Options with multiple underlying assets for which the market risk equivalent amounts for delta risk and curvature risk are calculated by the method prescribed in Article 262 and the market risk equivalent amount for vega risk is calculated by the method prescribed in Article 262-3; (iii) Investments in funds for which the market risk equivalent amount is calculated by a method set forth in the items of Article 262-2, paragraph (2).",
+  "missing": [
+   {
+    "i": 3,
+    "raw_text": "第二百六十二条の二第二項各号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch4.art126.p4",
+  "text_ja": "第百十二条の規定は、前三項の規定により期待損失額を算出する場合について準用する。この場合において、同条中「標準的手法採用最終指定親会社」とあるのは「内部格付手法採用最終指定親会社」と、「リスク・ウェイトを千二百五十パーセントを上限として合計し、当該クレジット・デリバティブの与信相当額に当該リスク・ウェイトを乗ずることにより、信用リスク・アセットの額を算出するものとする」とあるのは「PD及びLGDを乗じて得た額を百パーセントを上限として合計し、これに当該クレジット・デリバティブのEADを乗ずることにより、期待損失額を算出するものとする」と読み替えるものとする。",
+  "text_en": "The provisions of Article 112 shall apply mutatis mutandis where the expected loss amount is calculated under the preceding three paragraphs. In this case, the term \"Ultimate Designated Parent Company adopting the standardized approach\" in that Article shall be read as \"Ultimate Designated Parent Company adopting the internal ratings-based approach\", and the phrase \"summing the risk weights up to a maximum of 1,250%, and multiplying the credit equivalent amount of that credit derivative by that risk weight, to calculate the amount of credit risk-weighted assets\" shall be read as \"summing the amounts obtained by multiplying PD and LGD up to a maximum of 100%, and multiplying the result by the EAD of that credit derivative, to calculate the expected loss amount\".",
+  "missing": [
+   {
+    "i": 2,
+    "raw_text": "同条",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch6.art263-3.p2",
+  "text_ja": "非証券化商品に係る信用スプレッド・リスクのデルタ・リスクに用いるリスク・ウェイトは、次の表の上欄に掲げるバケット番号(前項の規定により分類したバケット番号をいう。以下この条において同じ。)の区分に応じ、同表の下欄に定めるものとする。この場合において、各バケット内の全てのテナー(〇・五年、一年、三年、五年又は十年とする。)のリスク・ウェイトは、同一とする。{{T:p368t0}}(注)バケット番号8に分類された発行体が第三十条の二第六項各号に掲げる要件の全てを満たしており、かつ、信用リスク区分が3の2―1である場合は、リスク・ウェイトを一・五パーセントとすることができる。",
+  "text_en": "The risk weights used for delta risk of credit spread risk on non-securitization products shall be as prescribed in the lower column of the following table according to the category of bucket number listed in the upper column of the same table (meaning the bucket number classified under the preceding paragraph; the same applies below in this Article). In this case, the risk weights for all tenors within each bucket (0.5 years, 1 year, 3 years, 5 years or 10 years) shall be the same. {{T:p368t0}} (Note) Where an issuer classified into bucket number 8 satisfies all of the requirements listed in the items of Article 30-2, paragraph (6), and the credit risk category is 3-2-1, the risk weight may be 1.5%.",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "第三十条の二第六項各号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch5.art239-3.p1",
+  "text_ja": "金融庁長官は、内部評価方式の使用について第二百三十九条の承認をしようとするときは、内部格付手法採用最終指定親会社が内部評価方式の使用を計画するABCPプログラムの運営が次項に規定する「ABCPプログラムの運営に関する基準」に適合するかどうか及び当該内部格付手法採用最終指定親会社による内部評価制度の運用が第三項に規定する「内部評価制度の設計及び運用に関する基準」に適合するかどうか(次条において「承認の基準」という。)を審査するものとする。",
+  "text_en": "In intending to grant the approval under Article 239 for the use of the internal assessment approach, the Commissioner of the Financial Services Agency shall examine whether the operation of the ABCP program for which the Ultimate Designated Parent Company adopting the internal ratings-based approach plans to use the internal assessment approach conforms to the \"standards on the operation of ABCP programs\" provided in the next paragraph, and whether the operation of the internal assessment system by that Ultimate Designated Parent Company adopting the internal ratings-based approach conforms to the \"standards on the design and operation of the internal assessment system\" provided in paragraph (3) (referred to as the \"standards for approval\" in the next Article).",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "次項",
+    "scope": "internal"
+   },
+   {
+    "i": 3,
+    "raw_text": "次条",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.fusoku.s00.art6.p4",
+  "text_ja": "内部格付手法採用最終指定親会社は、第一項各号のいずれかに該当し、かつ、同項の規定又は標準的手法により百パーセントのリスク・ウェイトが適用されていた株式等エクスポージャーについて、当該内部格付手法採用最終指定親会社とその子法人等との間又はその子法人等の間で保有主体が変更された場合には、連結自己資本規制比率の操作を目的とするものではないときに限り、当該株式等エクスポージャーの額に百パーセントのリスク・ウェイトを乗じて得た額を信用リスク・アセットの額とすることができる。",
+  "text_en": "Where the holding entity changes, between an Ultimate Designated Parent Company adopting the internal ratings-based approach and its Subsidiary Legal Entities, etc., or among its Subsidiary Legal Entities, etc., with respect to equity exposures that fall under any of the items of paragraph (1) and to which a risk weight of 100% was applied under that paragraph or under the standardized approach, that Ultimate Designated Parent Company adopting the internal ratings-based approach may, only where the change is not intended to manipulate the Consolidated Capital Adequacy Ratio, treat the amount obtained by multiplying the amount of those equity exposures by a risk weight of 100% as the amount of credit risk-weighted assets.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "第一項各号",
+    "scope": "internal"
+   },
+   {
+    "i": 1,
+    "raw_text": "同項",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.fusoku.s03.art3.p3",
+  "text_ja": "前二項の規定にかかわらず、適格旧Tier1資本調達手段又は適格旧Tier2資本調達手段にステップ・アップ金利等を上乗せする特約が付されている場合において、当該特約によりステップ・アップ金利等が上乗せされたときは、その上乗せされた日以後、当該適格旧Tier1資本調達手段の額及び当該適格旧Tier2資本調達手段の額は、告示第二条第二号の算式におけるその他Tier1資本に係る基礎項目の額又は同条第三号の算式におけるTier2資本に係る基礎項目の額に算入してはならない。",
+  "text_en": "Notwithstanding the preceding two paragraphs, where a special clause providing for an additional step-up rate, etc. is attached to Qualifying Former Tier 1 Capital Instruments or Qualifying Former Tier 2 Capital Instruments and the step-up rate, etc. is added under that clause, from the day on which it is added, the amount of those Qualifying Former Tier 1 Capital Instruments and the amount of those Qualifying Former Tier 2 Capital Instruments shall not be included in the amount of basic items relating to Additional Tier 1 Capital in the formula of Article 2, item (ii) of the Public Notice or the amount of basic items relating to Tier 2 Capital in the formula of item (iii) of that Article.",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "同条第三号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.fusoku.s19.art7.p1",
+  "text_ja": "適用日から起算して二年を経過する日までの間における新告示第三十七条の五の規定の適用については、同条中「百五十パーセント」とあるのは、次の各号に掲げる期間の区分に応じ当該各号に定めるものとすることができる。ただし、連結自己資本規制比率の算出を行う日において新告示第二十二条から第三十三条までの規定を適用した場合において百五十パーセントのリスク・ウェイトが適用されるときは、この限りでない。一適用日以後一年間百パーセント二適用日から一年を経過した日以後一年間百二十五パーセント",
+  "text_en": "With respect to the application of Article 37-5 of the New Public Notice for the period until the day on which two years have elapsed from the Application Date, the words \"150%\" in that Article may be the percentage prescribed in each of the following items according to the period category set out in that item; provided, however, that this does not apply where a risk weight of 150% applies on the date on which the consolidated capital adequacy ratio is calculated when Articles 22 through 33 of the New Public Notice are applied: (i) For one year from the Application Date: 100%; (ii) For one year from the day on which one year has elapsed from the Application Date: 125%.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "同条",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch3.art49.p6",
+  "text_ja": "標準的手法採用最終指定親会社は、ネッティング・セットに係る取引相手方に対するマージン・アグリーメントに基づき、期待エクスポージャー計測モデルにおいて当該担保による効果を反映している場合には、第二項第三号に規定する実効EE_{tk}の算出において、当該担保の効果を勘案したEE_{tk}を用いることにより同項第二号に規定する実効EPEを計測することができる。ただし、取引相手方の信用状態が悪化したときに当該取引相手方に担保の提供を求めることができるものとされているマージン・アグリーメントに基づく担保による効果は反映しないものとする。",
+  "text_en": "Where an Ultimate Designated Parent Company adopting the standardized approach reflects in the expected exposure model the effect of collateral under a margin agreement with the counterparty relating to a netting set, it may measure the effective EPE provided in paragraph (2), item (ii) by using, in calculating the effective EE_{tk} provided in item (iii) of that paragraph, EE_{tk} that takes into account the effect of that collateral; provided, however, that the effect of collateral under a margin agreement providing that collateral may be requested from the counterparty when its credit standing deteriorates shall not be reflected.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "第二項第三号",
+    "scope": "internal"
+   },
+   {
+    "i": 1,
+    "raw_text": "同項第二号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch6.art249-9.p1",
+  "text_ja": "前条の届出書を提出した標準的方式採用最終指定親会社は、次の各号のいずれかに該当することとなった場合には、遅滞なく、その旨及びその内容を記載した変更届出書を金融庁長官に提出するものとする。一届出書の記載事項に変更があった場合二届出書の添付書類の記載事項に重要な変更があった場合三そのトレーディング・デスクが第二百四十九条の三第三項各号(第十号ロを除く。)に掲げる要件を満たさない事由が生じた場合",
+  "text_en": "An Ultimate Designated Parent Company adopting the standardized method that has submitted the notification under the preceding Article shall, where any of the following items applies, submit to the Commissioner of the Financial Services Agency without delay a notification of change stating that fact and its details. (i) Where there has been a change in the matters stated in the notification. (ii) Where there has been a material change in the matters stated in the documents attached to the notification. (iii) Where grounds have arisen by reason of which the trading desk does not satisfy the requirements listed in the items of Article 249-3, paragraph (3) (excluding item (x)(b)).",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "第二百四十九条の三第三項各号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch3.art41.p2",
+  "text_ja": "前項の規定にかかわらず、中小企業信用保険法(昭和二十五年法律第二百六十四号)第二条第五項に規定する特定中小企業者に対する同法第十二条に規定する経営安定関連保証(信用保証協会(第一条第三十六号リに規定する信用保証協会をいう。)により債務の全額が保証されたものに限る。)であって国により当該保証に係る必要な財政上の措置が講じられているものその他これに類する保証に係るエクスポージャーのリスク・ウェイトは、零パーセントとする。",
+  "text_en": "Notwithstanding the provisions of the preceding paragraph, the risk weight of exposures relating to business stability-related guarantees provided in Article 12 of the Small and Medium-sized Enterprise Credit Insurance Act (Act No. 264 of 1950) for specified small and medium-sized enterprises provided in Article 2, paragraph (5) of that Act (limited to those for which the full amount of the obligation is guaranteed by a credit guarantee corporation (meaning a credit guarantee corporation provided in Article 1, item (xxxvi)(i))), for which the State has taken the necessary fiscal measures relating to the guarantee, and other similar guarantees, shall be 0%.",
+  "missing": [
+   {
+    "i": 2,
+    "raw_text": "同法第十二条",
+    "scope": "external"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch3.art43-4.p6",
+  "text_ja": "標準的手法採用最終指定親会社は、第二項各号に掲げる要件を満たすことができないときであって、裏付けとなる資産等の運用に関する基準(以下この条及び第百四十四条において「資産運用基準」という。)が明示されているときには、当該資産運用基準に基づき最大となるように算出した保有エクスポージャーの裏付けとなる資産等の信用リスク・アセットの総額を当該裏付けとなる資産等を実際に保有する事業体の総資産の額で除して得た割合を、保有エクスポージャーのリスク・ウェイトとして用いることができる。",
+  "text_en": "Where an Ultimate Designated Parent Company adopting the standardized approach cannot satisfy the requirements listed in the items of paragraph (2), and the standards for managing the underlying assets, etc. (referred to as the \"investment mandate\" in this Article and Article 144) are clearly stated, it may use as the risk weight of the held exposure the ratio obtained by dividing the total credit risk-weighted assets of the underlying assets, etc. of the held exposure, calculated to be the maximum under the investment mandate, by the total assets of the entity that actually holds the underlying assets, etc.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "第二項各号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch6.art249-6.p1",
+  "text_ja": "第二百四十九条の四第一項の承認を受けた最終指定親会社は、次の各号のいずれかに該当することとなった場合には、遅滞なく、その旨及びその内容を記載した変更届出書を金融庁長官に提出するものとする。一承認申請書の記載事項に変更があった場合二承認申請書の添付書類の記載事項に重要な変更があった場合三そのトレーディング・デスクが第二百四十九条の三第三項各号に掲げる要件を満たさない事由が生じた場合",
+  "text_en": "An Ultimate Designated Parent Company that has obtained the approval under Article 249-4, paragraph (1) shall, where any of the following items applies, submit to the Commissioner of the Financial Services Agency without delay a notification of change stating that fact and its details. (i) Where there has been a change in the matters stated in the application for approval. (ii) Where there has been a material change in the matters stated in the documents attached to the application for approval. (iii) Where grounds have arisen by reason of which the trading desk does not satisfy the requirements listed in the items of Article 249-3, paragraph (3).",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "第二百四十九条の三第三項各号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch4.art144.p10",
+  "text_ja": "内部格付手法採用最終指定親会社は、第二項各号に掲げる要件を満たすことができず、かつ、第七項の適用を受けることができないときであって、保有エクスポージャーのリスク・ウェイトについて、次の各号に掲げる比率である蓋然性が高いことを疎明したときには、当該各号に定めるリスク・ウェイトを当該保有エクスポージャーに用いて信用リスク・アセットの額を算出することができる。一二百五十パーセント以下二百五十パーセント二二百五十パーセントを超え四百パーセント以下四百パーセント",
+  "text_en": "Where an Ultimate Designated Parent Company adopting the internal ratings-based approach is unable to satisfy the requirements listed in the items of paragraph (2) and is unable to apply paragraph (7), and has made a prima facie showing that it is highly probable that the risk weight of the held exposure is at the ratio listed in one of the following items, it may calculate the amount of credit risk-weighted assets by using for that held exposure the risk weight specified in that item: (i) 250% or less: a risk weight of 250%; (ii) More than 250% and up to 400%: a risk weight of 400%.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "第二項各号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch3.art39.p2",
+  "text_ja": "前条第三項から第五項までの規定は、自己居住用不動産等向けエクスポージャーに係る延滞エクスポージャーの判定について準用する。この場合において、同条第三項及び第四項中「第一項各号」とあるのは「第三十八条第一項各号」と、同条第五項中「第一項」とあるのは「第三十九条第一項」と、「同項第三号及び第六号」とあるのは「第三十八条第一項第三号及び第六号」と読み替えるものとする。",
+  "text_en": "The provisions of paragraphs (3) through (5) of the preceding Article shall apply mutatis mutandis to the determination of defaulted exposures relating to exposures to owner-occupied residential real estate, etc. In this case, the term \"the items of paragraph (1)\" in paragraphs (3) and (4) of that Article shall be read as \"the items of Article 38, paragraph (1)\", the term \"paragraph (1)\" in paragraph (5) of that Article shall be read as \"Article 39, paragraph (1)\", and the term \"items (iii) and (vi) of that paragraph\" shall be read as \"Article 38, paragraph (1), items (iii) and (vi)\".",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "同条第三項",
+    "scope": "internal"
+   },
+   {
+    "i": 2,
+    "raw_text": "第四項",
+    "scope": "internal"
+   },
+   {
+    "i": 3,
+    "raw_text": "第一項各号",
+    "scope": "internal"
+   },
+   {
+    "i": 4,
+    "raw_text": "第三十八条第一項各号",
+    "scope": "internal"
+   },
+   {
+    "i": 5,
+    "raw_text": "同条第五項",
+    "scope": "internal"
+   },
+   {
+    "i": 8,
+    "raw_text": "同項第三号",
+    "scope": "internal"
+   },
+   {
+    "i": 9,
+    "raw_text": "第六号",
+    "scope": "internal"
+   },
+   {
+    "i": 10,
+    "raw_text": "第三十八条第一項第三号",
+    "scope": "internal"
+   },
+   {
+    "i": 11,
+    "raw_text": "第六号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch5.art231.p1",
+  "text_ja": "前条第二号及び第三号に規定するK_{IRB}超過部分の所要自己資本率({{F:p237i4}})は、次に掲げる算式により算出される値をいう。{{F:p237i5}}a＝－(1／(p＊K_{IRB}))u＝D－K_{IRB}l＝max(A－K_{IRB}，0)e、A、D及びpは、それぞれ次に掲げるものとする。eは、自然対数の底(2.71828を用いるものとする。)Aは、アタッチメント・ポイント(A)Dは、デタッチメント・ポイント(D)pは、第二百三十五条の規定により算出されるパラメーター(p)",
+  "text_en": "The required capital ratio for the portion in excess of K_{IRB} ({{F:p237i4}}) provided in items (ii) and (iii) of the preceding Article means the value calculated by the following formula. {{F:p237i5}} a = −(1/(p*K_{IRB})) u = D − K_{IRB} l = max(A − K_{IRB}, 0) e, A, D and p are each as follows. e is the base of the natural logarithm (2.71828 shall be used). A is the attachment point (A). D is the detachment point (D). p is the parameter (p) calculated under the provisions of Article 235.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "前条第二号",
+    "scope": "internal"
+   },
+   {
+    "i": 1,
+    "raw_text": "第三号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch5.art228.p3",
+  "text_ja": "内部格付手法採用最終指定親会社は、前項第二号の場合において、ABCPプログラム(ABCPの満期が一年以内のものに限る。)に対する流動性補完、信用補完その他の証券化エクスポージャーに適用するリスク・ウェイトを算出するに当たっては、金融庁長官の承認を受けたときに限り、標準的手法準拠方式に代えて、第四目に規定する内部評価方式を用いることができる。",
+  "text_en": "In the case of item (ii) of the preceding paragraph, in calculating the risk weight to be applied to liquidity facilities, credit enhancement and other securitization exposures to an ABCP program (limited to ABCP whose maturity is one year or less), an Ultimate Designated Parent Company adopting the internal ratings-based approach may, only where it has obtained the approval of the Commissioner of the Financial Services Agency, use the internal assessment approach prescribed in Subsection 4 in place of the standardized-approach-based method.",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "第四目",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch3.art37-2.p2",
+  "text_ja": "第三十六条第三項(第二号を除く。)の規定は、標準的手法採用最終指定親会社が前項の規定によりその他不動産関連エクスポージャーのリスク・ウェイトを判定する場合について準用する。この場合において、同条第三項中「前二項」とあるのは「第三十七条の二第一項」と、同項第一号中「抵当権」とあるのは「抵当権その他の担保権」と読み替えるものとする。",
+  "text_en": "The provisions of Article 36, paragraph (3) (excluding item (ii)) shall apply mutatis mutandis where an Ultimate Designated Parent Company adopting the standardized approach determines the risk weight of other real estate exposures under the provisions of the preceding paragraph. In this case, the term \"the preceding two paragraphs\" in paragraph (3) of that Article shall be read as \"Article 37-2, paragraph (1)\", and the term \"mortgage\" in item (i) of that paragraph shall be read as \"mortgage or other security interest\".",
+  "missing": [
+   {
+    "i": 3,
+    "raw_text": "同条第三項",
+    "scope": "internal"
+   },
+   {
+    "i": 6,
+    "raw_text": "同項第一号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch4.art118.p3",
+  "text_ja": "最終指定親会社は、承認申請書の提出に先立って、第一項の中間予備計算報告書及び予備計算報告書に前条第一項各号に掲げる事項を記載した書面及び同条第二項各号に掲げる書類に準ずる書類を添付して、それぞれ当該報告書の対象である期間の経過後三月以内に金融庁長官に提出するものとする。",
+  "text_en": "Prior to submitting the application for approval, an Ultimate Designated Parent Company shall submit to the Commissioner of the Financial Services Agency, within three months after the end of the period covered by each report, the interim preliminary calculation report and the preliminary calculation report under paragraph (1), attaching to them a document stating the matters listed in the items of paragraph (1) of the preceding Article and documents equivalent to the documents listed in the items of paragraph (2) of that Article.",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "前条第一項各号",
+    "scope": "internal"
+   },
+   {
+    "i": 2,
+    "raw_text": "同条第二項各号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch3.art30.p5",
+  "text_ja": "金融機関向けエクスポージャーが無格付の場合には、そのリスク・ウェイトは第七項、第九項及び第十項の規定により判定される自己資本比率規制金融機関のグレード区分(自己資本比率規制金融機関が無格付の場合の金融機関向けエクスポージャーにおける信用リスク評価の区分をいう。以下この条において同じ。)に応じ、次の表の左欄に定めるものとする。{{T:p61t2}}",
+  "text_en": "Where exposures to financial institutions are unrated, their risk weight shall be as set out in the left column of the following table, according to the grade of the capital-regulated financial institution (meaning the category of credit risk assessment for exposures to financial institutions where the capital-regulated financial institution is unrated; the same applies hereinafter in this Article) determined under the provisions of paragraphs (7), (9) and (10). {{T:p61t2}}",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "第七項",
+    "scope": "internal"
+   },
+   {
+    "i": 1,
+    "raw_text": "第九項",
+    "scope": "internal"
+   },
+   {
+    "i": 2,
+    "raw_text": "第十項",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch3.art43-4.p9",
+  "text_ja": "標準的手法採用最終指定親会社は、第二項各号に掲げる要件を満たすことができず、かつ、第六項の適用を受けることができないときであって、保有エクスポージャーのリスク・ウェイトについて、次の各号に掲げる比率である蓋然性が高いことを疎明したときには、当該各号に定める比率を当該リスク・ウェイトとして用いることができる。一二百五十パーセント以下二百五十パーセント二二百五十パーセントを超え四百パーセント以下四百パーセント",
+  "text_en": "Where an Ultimate Designated Parent Company adopting the standardized approach cannot satisfy the requirements listed in the items of paragraph (2) and cannot apply paragraph (6), and has shown that the risk weight of the held exposure is highly likely to be the ratio listed in either of the following items, it may use the ratio specified in that item as the risk weight. (i) 250% or less: 250%. (ii) More than 250% and 400% or less: 400%.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "第二項各号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch6.art280-2.p2",
+  "text_ja": "前項の規定により最終指定親会社が証券化エクスポージャーの個別リスクの額を算出する場合には、第五章第一節及び第二節第一款の規定を準用する。この場合において、第二百二十六条の四第一項第二号中「次款の規定」とあるのは「次款(第七目を除く。)の規定」と読み替えるものとする。",
+  "text_en": "Where an Ultimate Designated Parent Company calculates the amount of specific risk of a securitization exposure pursuant to the provisions of the preceding paragraph, the provisions of Chapter 5, Section 1 and Section 2, Subsection 1 shall apply mutatis mutandis. In this case, the phrase \"the provisions of the following Subsection\" in Article 226-4, paragraph (1), item (ii) shall be deemed to be replaced with \"the provisions of the following Subsection (excluding Division 7).\"",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "第五章第一節",
+    "scope": "internal"
+   },
+   {
+    "i": 2,
+    "raw_text": "第二節第一款",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch5-3.art248-6.p1",
+  "text_ja": "第三章(第四十七条第四項第二号及び第三号を除く。)の規定は、中央清算機関に対するトレード・エクスポージャー及び直接清算参加者向けトレード・エクスポージャーの信用リスク・アセットの額の算出について準用する。この場合において、「標準的手法採用最終指定親会社」とあるのは「最終指定親会社」と読み替えるものとする。",
+  "text_en": "The provisions of Chapter 3 (excluding Article 47, paragraph (4), items (ii) and (iii)) shall apply mutatis mutandis to the calculation of the amount of credit risk-weighted assets for trade exposures to central counterparties and trade exposures to direct clearing participants. In this case, the phrase \"Ultimate Designated Parent Company adopting the standardized approach\" shall be deemed to be replaced with \"Ultimate Designated Parent Company\".",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "第四十七条第四項第二号",
+    "scope": "internal"
+   },
+   {
+    "i": 2,
+    "raw_text": "第三号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch4.art150.p6",
+  "text_ja": "購入債権に係る取引が第四項第一号に掲げる事由に該当する場合であって、内部格付手法採用最終指定親会社が同号に規定する譲渡人であるときは、当該内部格付手法採用最終指定親会社は、譲渡した債権のディスカウント部分を証券化取引における最劣後部分として取り扱うものとする。",
+  "text_en": "Where a transaction relating to purchased receivables falls under the event listed in paragraph (4), item (i), and the Ultimate Designated Parent Company adopting the internal ratings-based approach is the transferor referred to in that item, that Ultimate Designated Parent Company adopting the internal ratings-based approach shall treat the discounted portion of the transferred receivables as the most subordinated tranche in a securitization transaction.",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "同号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch3.art91.p1",
+  "text_ja": "簡便手法においては、標準的手法採用最終指定親会社は、エクスポージャーの額のうち信用リスク削減手法の適用されている部分について、取引相手に対するリスク・ウェイトに代えて、担保となる資産のリスク・ウェイトを適用する。ただし、次条各号に該当する場合を除き、リスク・ウェイトは二十パーセントを下回らないものとする。",
+  "text_en": "Under the simple approach, an Ultimate Designated Parent Company adopting the standardized approach shall apply, to the portion of the exposure amount to which credit risk mitigation techniques are applied, the risk weight of the assets serving as collateral in place of the risk weight of the counterparty; provided, however, that except where any item of the following Article applies, the risk weight shall not be less than 20%.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "次条各号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch3.art76.p3",
+  "text_ja": "第一項に定める「担保額調整又は時価評価の頻度によるボラティリティ調整率の調整」は、次の式を用いて行うものとする。{{F:p133i1}}Hは、当該取引に適用すべきボラティリティ調整率N_{R}は、前項第一号イ若しくはロの取引の担保額調整又は同号ハの取引の時価評価の間隔(営業日数)",
+  "text_en": "The \"adjustment of haircuts for the frequency of margin calls or marking to market\" specified in paragraph (1) shall be made using the following formula. {{F:p133i1}} H is the haircut to be applied to the transaction. N_{R} is the interval (number of business days) of margin calls for the transactions in item (i)(a) or (b) of the preceding paragraph or of marking to market for the transactions in (c) of that item.",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "前項第一号イ",
+    "scope": "internal"
+   },
+   {
+    "i": 2,
+    "raw_text": "同号ハ",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.fusoku.s19.art18.p3",
+  "text_ja": "旧告示に基づきオペレーショナル・リスク相当額の算出において先進的計測手法を用いていない最終指定親会社に係る新告示第二百八十八条第一号イの規定の適用については、当分の間、同号イの規定中「直近十年間」とあるのは「直近五年間」とすることができる。",
+  "text_en": "With respect to the application of Article 288, item (i), sub-item (a) of the New Public Notice to an Ultimate Designated Parent Company that has not used the advanced measurement approach in calculating the operational risk equivalent amount under the Former Public Notice, the words \"the most recent ten years\" in the provisions of sub-item (a) of that item may, for the time being, be read as \"the most recent five years\".",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "同号イ",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch4.art136.p1",
+  "text_ja": "居住用不動産向けエクスポージャーの信用リスク・アセットの額は、第百四十条から第百四十二条までに定めるPD、LGD及びEADを用いて、第一号に掲げる算式により、同号に掲げる算式に要する所要自己資本率(K)は、第二号に掲げる算式により算出する。一信用リスク・アセットの額＝K×12.5×EAD二{{F:p176i0}}",
+  "text_en": "The amount of credit risk-weighted assets for residential real estate exposures shall be calculated, using the PD, LGD and EAD provided in Articles 140 through 142, by the formula in item (i), and the required capital ratio (K) necessary for the formula in item (i) shall be calculated by the formula in item (ii). (i) Credit risk-weighted assets = K × 12.5 × EAD. (ii) {{F:p176i0}}",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "第百四十条から第百四十二条まで",
+    "scope": "internal"
+   },
+   {
+    "i": 2,
+    "raw_text": "同号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch7.art286.p2",
+  "text_ja": "最終指定親会社は、金融庁長官の承認を受けた場合に、第二百八十四条第一項第四号に定める方法(前条第一項第一号の規定により適用する場合を含む。以下同じ。)により算出したILMをオペレーショナル・リスク相当額の算出に用いることができる。",
+  "text_en": "An Ultimate Designated Parent Company may, where it has obtained the approval of the Commissioner of the Financial Services Agency, use for the calculation of the operational risk equivalent amount the ILM calculated by the method provided in Article 284, paragraph (1), item (iv) (including where it applies that method pursuant to item (i) of paragraph (1) of the preceding Article; the same applies hereinafter).",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "前条第一項第一号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch6.art267-2.p3",
+  "text_ja": "非証券化商品のネットJTD額の算出に当たって、保証付債券が第九十四条及び第九十五条に定める信用リスク削減手法に係る条件に適合する場合には、当該債券の保証割合に応じ、債務者に対するエクスポージャーを保証人に対するエクスポージャーとみなして、前二項の規定を適用する。",
+  "text_en": "In calculating the net JTD amount of non-securitization products, where a guaranteed bond satisfies the conditions concerning credit risk mitigation techniques provided in Articles 94 and 95, the exposure to the obligor shall be deemed to be an exposure to the guarantor, in proportion to the guaranteed portion of that bond, and the provisions of the preceding two paragraphs shall apply.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "第九十四条",
+    "scope": "internal"
+   },
+   {
+    "i": 1,
+    "raw_text": "第九十五条",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch7.art286.p1",
+  "text_ja": "最終指定親会社は、金融庁長官の承認を受けた場合に、第二百八十四条第一項第一号に定める方法(前条第一項第二号の規定により適用する場合を含む。以下同じ。)により算出したILMをオペレーショナル・リスク相当額の算出に用いることができる。",
+  "text_en": "An Ultimate Designated Parent Company may, where it has obtained the approval of the Commissioner of the Financial Services Agency, use for the calculation of the operational risk equivalent amount the ILM calculated by the method provided in Article 284, paragraph (1), item (i) (including where it applies that method pursuant to item (ii) of paragraph (1) of the preceding Article).",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "前条第一項第二号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch6.art269.p1",
+  "text_ja": "第二百六十八条の規定は、証券化商品(CTP)のうち証券化エクスポージャー等に該当する商品のグロスのJTDリスク・ポジションの算出について準用する。この場合において、同条中「証券化商品(非CTP)」とあるのは、「証券化商品(CTP)」と読み替えるものとする。",
+  "text_en": "The provisions of Article 268 shall apply mutatis mutandis to the calculation of the gross JTD risk positions of products falling under securitization exposures, etc. among securitization products (CTP). In this case, the term \"securitization products (non-CTP)\" in that Article shall be deemed to be replaced with \"securitization products (CTP).\"",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "同条",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.fusoku.s19.art13.p1",
+  "text_ja": "最終指定親会社は、適用日前においても、新告示第十一条の十四の規定の例により、バンキング勘定とトレーディング勘定の境界に係る届出書を提出することができる。この場合において、当該届出書は、適用日において同条の規定により提出されたものとみなす。",
+  "text_en": "An Ultimate Designated Parent Company may, even before the Application Date, in accordance with Article 11-14 of the New Public Notice, submit the notification concerning the boundary between the banking book and the trading book. In this case, that notification is deemed to have been submitted on the Application Date pursuant to that Article.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "同条",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.fusoku.s19.art18.p2",
+  "text_ja": "金融庁長官は、前項の規定により申請があった場合には、新告示第二百八十六条第一項又は第二項の規定の例により、承認を行うことができる。この場合において、当該承認は、適用日においてこれらの規定により行われたものとみなす。",
+  "text_en": "Where an application has been made pursuant to the preceding paragraph, the Commissioner of the Financial Services Agency may grant approval in accordance with Article 286, paragraph (1) or (2) of the New Public Notice. In this case, that approval is deemed to have been granted on the Application Date pursuant to those provisions.",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "第二項",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch3.art30.p6",
+  "text_ja": "前項の規定により四十パーセント又は七十五パーセントのリスク・ウェイトが適用されるエクスポージャーのうち第二項各号のいずれかに該当するもののリスク・ウェイトは、前項の規定により適用されるリスク・ウェイトの区分に応じ、次の表の左欄に定めるものとすることができる。{{T:p62t1}}",
+  "text_en": "The risk weight of exposures to which a risk weight of 40% or 75% applies under the preceding paragraph and which fall under either item of paragraph (2) may be as set out in the left column of the following table, according to the risk weight applied under the preceding paragraph. {{T:p62t1}}",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "第二項各号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch4.art125.p1",
+  "text_ja": "内部格付手法採用最終指定親会社は、第百二十九条第四項及び第六項の規定によりスロッティング・クライテリアを利用する場合には、プロジェクト・ファイナンス、オブジェクト・ファイナンス、コモディティ・ファイナンス及び事業用不動産向け貸付けの区分ごとに利用するものとする。",
+  "text_en": "In using the slotting criteria under Article 129, paragraphs (4) and (6), an Ultimate Designated Parent Company adopting the internal ratings-based approach shall use them separately for each category of project finance, object finance, commodity finance and commercial real estate lending.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "第百二十九条第四項",
+    "scope": "internal"
+   },
+   {
+    "i": 1,
+    "raw_text": "第六項",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.fusoku.s00.art7.p1",
+  "text_ja": "標準的手法採用最終指定親会社になろうとする金融商品取引業者の親会社は、適用日前においても、第三十四条第二項の規定の例により、同条第一項の規定を利用する旨の届出をすることができる。",
+  "text_en": "A parent company of a financial instruments business operator that intends to become an Ultimate Designated Parent Company adopting the standardized approach may, even before the Application Date, give notification of its use of the provisions of Article 34, paragraph (1), in accordance with Article 34, paragraph (2).",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "同条第一項",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch4.art121.p1",
+  "text_ja": "金融庁長官は、前条第一項第三号に掲げる場合であって、内部格付手法を用いて信用リスク・アセットの額を算出することが不適当と判断したときは、第百十六条の承認を取り消すことができる。",
+  "text_en": "The Commissioner of the Financial Services Agency may revoke the approval under Article 116 where, in the case listed in item (iii) of paragraph (1) of the preceding Article, the Commissioner judges it inappropriate to calculate the amount of credit risk-weighted assets using the internal ratings-based approach.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "前条第一項第三号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch6.art260-4.p2",
+  "text_ja": "前項の規定により算出したマーケット・リスク相当額を同項各号に掲げるシナリオごとに合算して得た額を、当該シナリオのリスク感応度方式に基づくマーケット・リスク相当額とする。",
+  "text_en": "The amount obtained by aggregating the market risk equivalent amounts calculated under the preceding paragraph for each scenario set out in the items of that paragraph shall be the market risk equivalent amount based on the sensitivities-based method for that scenario.",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "同項各号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch3.art38.p3",
+  "text_ja": "延滞エクスポージャーについて第一項各号に掲げる事由が解消されたと認められる場合には、標準的手法採用最終指定親会社は、そのエクスポージャーを延滞エクスポージャーとして取り扱わないものとする。",
+  "text_en": "Where the events listed in the items of paragraph (1) are recognized as having been resolved for a defaulted exposure, the Ultimate Designated Parent Company adopting the standardized approach shall not treat that exposure as a defaulted exposure.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "第一項各号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch6.art249.p3",
+  "text_ja": "前項の規定による届出には、次に掲げる事項を記載した書類を添付するものとする。一前項各号に掲げる要件を満たす旨の説明二その他参考とすべき事項",
+  "text_en": "Documents stating the following matters shall be attached to the notification under the preceding paragraph. (i) An explanation that the requirements listed in the items of the preceding paragraph are satisfied. (ii) Other matters for reference.",
+  "missing": [
+   {
+    "i": 1,
+    "raw_text": "前項各号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.fusoku.s20.art1.p1",
+  "text_ja": "この告示は、令和五年三月三十一日から適用する。ただし、附則第十条から第十四条までを削る改正規定及び次条第二項の規定は、令和六年三月三十一日から適用する。",
+  "text_en": "This Public Notice applies from March 31, 2023; provided, however, that the amending provision deleting Articles 10 through 14 of the Supplementary Provisions and paragraph (2) of the following Article apply from March 31, 2024.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "第十条から第十四条まで",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch4.art133.p16",
+  "text_ja": "内部格付手法採用最終指定親会社は、前章第六節第四款に規定する簡便手法を用いて信用リスク削減効果を勘案しないものとする。",
+  "text_en": "An Ultimate Designated Parent Company adopting the internal ratings-based approach shall not take credit risk mitigation effects into account using the simple approach provided in Section 6, Subsection 4 of the preceding Chapter.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "第六節第四款",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch3.art84.p2",
+  "text_ja": "取引の当事者によって担保の徴求が行われた場合には、決済までの期間によらず、当該担保を前項各号に掲げる算式において勘案することができる。",
+  "text_en": "Where collateral has been called by a party to the transaction, that collateral may be taken into account in the formulas listed in the items of the preceding paragraph, regardless of the period until settlement.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "前項各号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch6.art253.p2",
+  "text_ja": "内部モデル方式を用いるトレーディング・デスクは、前項第二号及び第三号に掲げるテストに合格したものとする。",
+  "text_en": "A trading desk that uses the internal model approach shall have passed the tests listed in items (ii) and (iii) of the preceding paragraph.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "前項第二号",
+    "scope": "internal"
+   },
+   {
+    "i": 1,
+    "raw_text": "第三号",
+    "scope": "internal"
+   }
+  ]
+ },
+ {
+  "feed": "fsa-basel-cap-jp",
+  "node_id": "fsa-basel-cap-jp.ch3.art34.p4",
+  "text_ja": "第一項各号に掲げる要件のいずれかを満たさない個人向けエクスポージャーのリスク・ウェイトは、百パーセントとする。",
+  "text_en": "The risk weight of retail exposures that fail to satisfy either of the requirements listed in the items of paragraph (1) shall be 100%.",
+  "missing": [
+   {
+    "i": 0,
+    "raw_text": "第一項各号",
+    "scope": "internal"
+   }
+  ]
+ }
+]
