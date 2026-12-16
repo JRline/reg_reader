@@ -2,16 +2,16 @@
   "feed_id": "jp-fiea-enforcement-order",
   "title_ja": "金融商品取引法施行令",
   "title_en": "Order for Enforcement of the Financial Instruments and Exchange Act",
-  "issuing_authority": "Cabinet of Japan",
+  "issuing_authority": "e-Gov law data (Digital Agency)",
   "jurisdiction": "JP",
   "source_url": "https://laws.e-gov.go.jp/law/340CO0000000321",
   "source_pdf": null,
-  "effective_date": null,
-  "version_label": "excerpt — Article 15-16-2 only",
+  "effective_date": "2026-08-12",
+  "version_label": "昭和四十年政令第三百二十一号 — e-Gov revision 340CO0000000321_20260812_508CO0000000238",
   "language_pair": [
-    "ja",
-    "en"
+    "ja"
   ],
-  "scope_note": "Cabinet Order No. 321 of 1965. This is NOT the full order — only the specific provision cited from fsa-basel-cap-jp Article 6 has been digitized.",
+  "category": "statute",
+  "scope_note": "Full current text from e-Gov (main provisions and the original supplementary provisions; amending acts' supplementary provisions and appended tables/forms are not included). Japanese only — reference text for citations from the other feeds.",
   "related_feeds": []
 }

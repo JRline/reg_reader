@@ -1,0 +1,17 @@
+{
+  "feed_id": "jp-shinkin-bank-act",
+  "title_ja": "信用金庫法",
+  "title_en": "Shinkin Bank Act",
+  "issuing_authority": "e-Gov law data (Digital Agency)",
+  "jurisdiction": "JP",
+  "source_url": "https://laws.e-gov.go.jp/law/326AC1000000238",
+  "source_pdf": null,
+  "effective_date": "2026-08-12",
+  "version_label": "昭和二十六年法律第二百三十八号 — e-Gov revision 326AC1000000238_20260812_508AC0000000064",
+  "language_pair": [
+    "ja"
+  ],
+  "category": "statute",
+  "scope_note": "Full current text from e-Gov (main provisions and the original supplementary provisions; amending acts' supplementary provisions and appended tables/forms are not included). Japanese only — reference text for citations from the other feeds.",
+  "related_feeds": []
+}

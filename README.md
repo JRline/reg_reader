@@ -40,9 +40,11 @@ just translate it.
 - **Clickable cross-references** — citations like "前項" (the preceding paragraph) or
   "第五条第二項" (Article 5, paragraph 2) jump straight to the target — across chapters,
   sections and the supplementary provisions, and into other laws that are in the reader.
-- **Real external law content, not just links** — citations to the Banking Act, the
-  Financial Instruments and Exchange Act and a few other instruments are backed by actual
-  excerpts, not placeholder summaries.
+- **The cited laws and notices in full** — the reader also holds the complete Japanese text
+  of the 20 statutes and cabinet/ministerial orders it cites (from e-Gov) and of 15 FSA
+  capital, leverage and TLAC notices (from the FSA's consolidated PDFs, with their formulas
+  shown as images). A citation such as 銀行法第十条第二項第八号 opens that law at that
+  paragraph and highlights item 八. These documents are Japanese only.
 - **Unofficial-translation notice and source line** — a dismissible banner (shown on first
   open, then remembered; it scrolls away with the page, it isn't sticky) and a source line
   at the bottom of every page.
@@ -93,13 +95,22 @@ with the following:
   and notices open a summary written from the official text, with a verbatim excerpt and a
   link to the source (e-Gov or the FSA); 3,158 are links in the English view too
 
-**Supporting feeds** — real, sourced excerpts of the laws and notices it cites most:
+**Reference documents** — 35 further feeds, the full text of everything this notification cites
+that is published in machine-readable or text form (Japanese only; the English view shows the
+Japanese with a note):
 
-- the Banking Act
-- the Financial Instruments and Exchange Act and its enforcement order
-- the Consolidated Financial Statement Regulation
-- the Payment Services Act
-- the TLAC notification
+- 20 statutes and orders, imported from the e-Gov law API by `pipeline/import_egov.py`
+  (Banking Act, FIEA and its enforcement order and cabinet office order, Insurance Business Act,
+  Shinkin Bank Act, Deposit Insurance Act, the financial-statements regulations, …)
+- 15 FSA notices, imported from the FSA's consolidated PDFs by `pipeline/import_fsa_notice.py`
+  (the capital-adequacy notices for banks, bank holding companies, shinkin, credit co-ops,
+  labour banks, Norinchukin, Shoko Chukin, agricultural and fishery co-ops; the leverage
+  notices; the TLAC notice for ultimate designated parent companies)
+
+224 of the notification's 247 citations of other instruments jump into these texts, to the
+paragraph and item. The other 23 keep their written summary where one exists: the bank and
+bank-holding-company TLAC notices (scanned PDFs), articles the shinkin notice prints as 【略】,
+gazette-only notices and unidentified notices cited in the 附則.
 
 **What's deliberately not resolved.** The remaining cross-references are flagged, not
 guessed:

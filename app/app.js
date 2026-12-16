@@ -88,7 +88,7 @@ function kanjiToInt(s) {
   }
   return KANJI_DIGITS[s] ?? 0;
 }
-const UNIT_EN = { "条": "Article", "章": "Chapter", "節": "Section", "款": "Subsection", "目": "Division" };
+const UNIT_EN = { "条": "Article", "編": "Part", "章": "Chapter", "節": "Section", "款": "Subsection", "目": "Division" };
 function formatNumberEn(jpNumber, unit) {
   if (!jpNumber) return "";
   // 別表第一 -> Appended Table 1
@@ -107,6 +107,7 @@ function formatNumberEn(jpNumber, unit) {
 function displayNumber(node) {
   if (!node.number) return "";
   if (state.lang !== "en") return node.number;
+  if (node.type === "part") return formatNumberEn(node.number, "編");
   if (node.type === "chapter") return formatNumberEn(node.number, "章");
   if (node.type === "article") return formatNumberEn(node.number, "条");
   if (node.type === "section") return formatNumberEn(node.number, "節");
@@ -142,13 +143,14 @@ function loadFeedIndex() {
 async function loadFeedData(feedId) {
   if (STATIC_SITE) {
     const bundle = await loadScriptData(`feed:${feedId}`, `data/${feedId}.js`);
-    return [bundle.manifest, bundle.feed, bundle.formulas || null, bundle.notation || null, bundle.tables || null];
+    return [bundle.manifest, bundle.feed, bundle.formulas || null, bundle.notation || null, bundle.tables || null, bundle.images || null];
   }
   const base = `../feeds/${feedId}`;
   const optional = (path) => loadJSON(path).catch(() => null); // most feeds have no formulas
   return Promise.all([
     loadJSON(`${base}/manifest.json`), loadJSON(`${base}/feed.json`),
     optional(`${base}/formulas.json`), optional(`${base}/notation.json`), optional(`${base}/tables.json`),
+    optional(`${base}/images.json`).then((im) => im && { ...im, base: `${base}/` }),
   ]);
 }
 
@@ -180,12 +182,20 @@ function findAncestorOfType(nodeId, type) {
 async function loadFeedList() {
   const list = await loadFeedIndex();
   els.feedPicker.innerHTML = "";
+  // Grouped by kind (the index lists the main notification first, then statutes, then notices).
+  const groups = {};
   for (const f of list.feeds) {
     const opt = document.createElement("option");
     opt.value = f.feed_id;
     opt.dataset.titleJa = f.title_ja || "";
     opt.dataset.titleEn = f.title_en || "";
-    els.feedPicker.appendChild(opt);
+    const cat = f.category || "notification";
+    if (!groups[cat]) {
+      groups[cat] = document.createElement("optgroup");
+      groups[cat].dataset.category = cat;
+      els.feedPicker.appendChild(groups[cat]);
+    }
+    groups[cat].appendChild(opt);
   }
   labelFeedOptions();
   return list.feeds[0]?.feed_id;
@@ -198,7 +208,15 @@ function feedLabel(feedId) {
   return feedId;
 }
 
+const FEED_CATEGORY_LABEL = {
+  notification: { ja: "この告示", en: "This notification" },
+  statute: { ja: "法令（e-Gov・日本語のみ）", en: "Statutes and regulations (e-Gov, Japanese only)" },
+  notice: { ja: "金融庁告示（日本語のみ）", en: "FSA notices (Japanese only)" },
+};
 function labelFeedOptions() {
+  for (const g of els.feedPicker.querySelectorAll("optgroup")) {
+    g.label = FEED_CATEGORY_LABEL[g.dataset.category]?.[state.lang] || g.dataset.category;
+  }
   for (const opt of els.feedPicker.options) {
     const title = state.lang === "en" ? (opt.dataset.titleEn || opt.dataset.titleJa) : (opt.dataset.titleJa || opt.dataset.titleEn);
     opt.textContent = title || opt.value;
@@ -206,7 +224,8 @@ function labelFeedOptions() {
 }
 
 async function loadFeed(feedId) {
-  const [manifest, feed, formulas, notation, tables] = await loadFeedData(feedId);
+  const [manifest, feed, formulas, notation, tables, images] = await loadFeedData(feedId);
+  state.images = images;
   state.formulas = formulas;
   state.tables = tables;
   state.notation = notation;
@@ -226,7 +245,7 @@ async function loadFeed(feedId) {
 function updateDocumentTitle() {
   const m = state.manifest;
   if (!m) return;
-  document.title = state.lang === "en" ? (m.title_en || m.title_ja) : (m.title_ja || m.title_en);
+  document.title = state.lang === "en" ? (m.title_en || m.short_title_ja || m.title_ja) : (m.short_title_ja || m.title_ja || m.title_en);
 }
 
 function findFirstOfType(node, type) {
@@ -242,7 +261,7 @@ function findFirstOfType(node, type) {
 
 // Grouping levels above articles (第二章 / 第一節 / 第一款 / 第一目). Chapter 2 has none
 // below the chapter; Chapter 3 uses all three.
-const STRUCTURAL_TYPES = ["chapter", "section", "subsection", "division"];
+const STRUCTURAL_TYPES = ["part", "chapter", "section", "subsection", "division"];
 
 // A collapsible tree: chapters/節/款/目 open and close (closed by default, except the path
 // to the article being read, which opens itself); articles navigate. What the user opened
@@ -314,7 +333,7 @@ function renderTOCNode(node) {
   label.addEventListener("click", flip);
   li.appendChild(row);
 
-  const childTypes = [...STRUCTURAL_TYPES.slice(1), "article"];
+  const childTypes = [...STRUCTURAL_TYPES, "article"];
   const childList = document.createElement("ul");
   for (const c of node.children || []) {
     if (childTypes.includes(c.type)) childList.appendChild(renderTOCNode(c));
@@ -416,7 +435,7 @@ function renderArticleView(articleId, scrollToId) {
   crumb.className = "breadcrumb";
   const groups = (entry.ancestors || []).map((id) => state.byId.get(id)?.node).filter((n) => n && STRUCTURAL_TYPES.includes(n.type));
   appendRich(crumb, [
-    state.lang === "ja" ? (state.manifest?.title_ja || state.manifest?.title_en) : (state.manifest?.title_en || state.manifest?.title_ja),
+    state.lang === "ja" ? (state.manifest?.short_title_ja || state.manifest?.title_ja || state.manifest?.title_en) : (state.manifest?.title_en || state.manifest?.title_ja),
     ...groups.map((g) => [displayNumber(g), displayHeading(g)].filter(Boolean).join(" ")),
   ].filter(Boolean).join(" / "));
   els.reader.appendChild(crumb);
@@ -426,6 +445,9 @@ function renderArticleView(articleId, scrollToId) {
   appendRich(h, [displayNumber(article), displayHeading(article)].filter(Boolean).join(" "));
   els.reader.appendChild(h);
 
+  if (state.lang === "en" && state.manifest?.language_pair?.length === 1 && state.manifest.language_pair[0] === "ja") {
+    els.reader.appendChild(el("div", "ja-only-note", "This document is available in Japanese only — it is shown as reference text for citations from the other regulations."));
+  }
   const summary = state.lang === "ja" ? article.summary_ja : article.summary_en;
   if (summary) {
     const s = document.createElement("div");
@@ -885,8 +907,10 @@ function detectItemMarker(text, irohaIndex, lastLevel1 = 0) {
 // single item into several boxes with the aside — and stray punctuation — stranded between.
 function renderClauses(node) {
   const frag = document.createDocumentFragment();
-  const clauseKey = state.lang === "ja" ? "clauses_ja" : "clauses_en";
-  const fullText = state.lang === "ja" ? node.text_ja : node.text_en;
+  // A Japanese-only reference text (no translation) shows its Japanese in the English view too.
+  const jaOnly = state.lang === "en" && !node.text_en && !!node.text_ja;
+  const clauseKey = state.lang === "ja" || jaOnly ? "clauses_ja" : "clauses_en";
+  const fullText = state.lang === "ja" || jaOnly ? node.text_ja : node.text_en;
   const clauses = (node[clauseKey] && node[clauseKey].length)
     ? node[clauseKey]
     : [{ clause_type: "main", text: fullText }];
@@ -935,7 +959,7 @@ function renderClauses(node) {
     // Cue offsets index clause.text; the marker (and its trailing space) was cut off the
     // front of bodyText, so shift them by however much was removed.
     const cut = clause.text.length - bodyText.length;
-    span.appendChild(renderTextWithRefs(bodyText, node.refs || [], shiftCues(clause.cues, cut, bodyText.length), usedRefs));
+    span.appendChild(renderTextWithRefs(bodyText, node.refs || [], shiftCues(clause.cues, cut, bodyText.length), usedRefs, jaOnly ? "ja" : null));
     (itemBlock || frag).appendChild(span);
   }
   return frag;
@@ -994,6 +1018,20 @@ function renderTableToken(id) {
 
 function renderFormulaToken(id) {
   const f = (state.formulas?.formulas || []).find((x) => x.anchor === id);
+  const img = !f && state.images?.images?.[id];
+  if (img) {
+    // Reference texts (import_fsa_notice.py): the formula as printed, cropped from the PDF.
+    const im = document.createElement("img");
+    im.className = img.inline ? "formula-img inline" : "formula-img";
+    im.src = (state.images.base || "") + img.src;
+    im.alt = state.lang === "ja" ? "数式（原文の画像）" : "Formula (image from the source PDF)";
+    im.loading = "lazy";
+    if (img.width) im.style.width = `${(img.width * 1.25).toFixed(0)}px`;
+    if (img.inline) return im;
+    const box = el("span", "formula-img-box");
+    box.appendChild(im);
+    return box;
+  }
   if (!f) {
     const ph = el("span", "token-missing", state.lang === "ja" ? "［数式：未転記］" : "[formula not yet transcribed]");
     ph.title = id;
@@ -1040,8 +1078,8 @@ function buildCueTree(cues) {
 // pair with their occurrences in sequence: when several refs share an anchor ("that paragraph"
 // three times, each pointing somewhere else) the first occurrence links the first ref, the next
 // occurrence — in this clause or a later one — the next ref, and so on.
-function renderTextWithRefs(text, refs, cues = [], used = new Set()) {
-  const refKey = state.lang === "ja" ? "raw_text" : "text_en";
+function renderTextWithRefs(text, refs, cues = [], used = new Set(), textLang = null) {
+  const refKey = state.lang === "ja" || textLang === "ja" ? "raw_text" : "text_en";
   // longest anchors first (so a short one never claims part of a longer one); equal lengths
   // keep document order (Array.sort is stable)
   const applicable = refs
@@ -1119,6 +1157,7 @@ async function onRefClick(e, ref) {
       await loadFeed(ref.target_feed);
       const article = findAncestorOfType(targetId, "article");
       if (article) {
+        state.pendingItems = ref.target_items || null;
         renderArticleView(article.id, targetId);
       }
       return;
@@ -1318,28 +1357,43 @@ function buildFeedIndex(feedId, manifest, feed, tables) {
       articleId = node.id;
       const ja = [node.number, node.heading].filter(Boolean).join(" ");
       const en = [formatNumberEn(node.number, "条"), node.heading_en].filter(Boolean).join(" ");
-      items.push({ feedId, kind: "heading", articleId, nodeId: node.id, ja, en, nja: searchNorm(ja), nen: searchNorm(en) });
+      items.push({ feedId, kind: "heading", articleId, nodeId: node.id, nja: searchNorm(ja), nen: searchNorm(en) });
     } else if (articleId && (node.text_ja || node.text_en)) {
       const t = tableText[node.id] || { ja: "", en: "" };
-      const ja = searchClean(node.text_ja) + t.ja;
-      const en = searchClean(node.text_en) + t.en;
-      items.push({ feedId, kind: "text", articleId, nodeId: node.id, ja, en, nja: searchNorm(ja), nen: searchNorm(en) });
+      // only the normalised text is kept; the original is re-read from the node for excerpts
+      items.push({ feedId, kind: "text", articleId, nodeId: node.id,
+        nja: searchNorm(searchClean(node.text_ja) + t.ja), nen: node.text_en ? searchNorm(searchClean(node.text_en) + t.en) : "" });
     }
     for (const c of node.children || []) walk(c, [...ancestors, node], articleId);
   };
   walk(feed.root, [], null);
-  return { feedId, manifest, items, byId };
+  return { feedId, manifest, items, byId, tableText };
+}
+
+// The original (un-normalised) text of an index item, for excerpts.
+function itemText(fi, item, lang) {
+  const n = fi.byId.get(item.nodeId)?.node;
+  if (!n) return "";
+  if (item.kind === "heading") {
+    return lang === "ja" ? [n.number, n.heading].filter(Boolean).join(" ") : [formatNumberEn(n.number, "条"), n.heading_en].filter(Boolean).join(" ");
+  }
+  const t = fi.tableText[n.id] || { ja: "", en: "" };
+  return lang === "ja" ? searchClean(n.text_ja) + t.ja : searchClean(n.text_en) + t.en;
 }
 
 function ensureSearchIndex() {
   if (searchState.feeds) return Promise.resolve(searchState.feeds);
   if (!searchState.loading) {
     searchState.loading = (async () => {
-      const m = new Map();
-      for (const opt of els.feedPicker.options) {
-        const [manifest, feed, , , tables] = await loadFeedData(opt.value);
-        m.set(opt.value, buildFeedIndex(opt.value, manifest, feed, tables));
-      }
+      const ids = [...els.feedPicker.options].map((o) => o.value);
+      let done = 0;
+      const built = await Promise.all(ids.map(async (id) => {
+        const [manifest, feed, , , tables] = await loadFeedData(id);
+        const fi = buildFeedIndex(id, manifest, feed, tables);
+        searchState.progress?.(++done, ids.length);
+        return fi;
+      }));
+      const m = new Map(built.map((fi) => [fi.feedId, fi]));  // keeps the picker's order
       searchState.feeds = m;
       return m;
     })().catch((e) => { searchState.loading = null; throw e; });
@@ -1349,7 +1403,7 @@ function ensureSearchIndex() {
 
 function feedTitle(fi) {
   const m = fi.manifest || {};
-  return (state.lang === "en" ? (m.title_en || m.title_ja) : (m.title_ja || m.title_en)) || fi.feedId;
+  return (state.lang === "en" ? (m.title_en || m.short_title_ja || m.title_ja) : (m.short_title_ja || m.title_ja || m.title_en)) || fi.feedId;
 }
 
 // Groups of hits per article, per feed, in the feed list's order; within a feed, articles
@@ -1422,7 +1476,9 @@ async function renderSearchResults(query, opts = {}) {
   if (!searchState.feeds) {
     els.reader.innerHTML = "";
     els.reader.appendChild(el("h2", "node-heading", UI_STRINGS.searchTitle[state.lang]));
-    els.reader.appendChild(el("p", "search-hint", UI_STRINGS.searchLoading[state.lang]));
+    const note = el("p", "search-hint", UI_STRINGS.searchLoading[state.lang]);
+    els.reader.appendChild(note);
+    searchState.progress = (k, n) => { note.textContent = `${UI_STRINGS.searchLoading[state.lang]} ${k} / ${n}`; };
     await ensureSearchIndex();
     if (run !== searchState.run || state.view !== "search") return;  // superseded meanwhile
   }
@@ -1458,7 +1514,16 @@ async function renderSearchResults(query, opts = {}) {
     return b;
   };
   chips.appendChild(chip("all", UI_STRINGS.searchAll[state.lang], total));
-  for (const f of perFeed) chips.appendChild(chip(f.fi.feedId, feedTitle(f.fi), f.count));
+  // the regulations with most hits first; beyond 8, behind a "+N" chip
+  const ranked = [...perFeed].sort((a, b) => b.count - a.count);
+  const showAll = searchState.showAllChips || ranked.length <= 9;
+  for (const f of showAll ? ranked : ranked.slice(0, 8)) chips.appendChild(chip(f.fi.feedId, feedTitle(f.fi), f.count));
+  if (!showAll) {
+    const more = el("button", "search-scope search-scope-more", `+${ranked.length - 8}`);
+    more.type = "button";
+    more.addEventListener("click", () => { searchState.showAllChips = true; renderSearchResults(searchState.query, { keepScroll: true, restoring: true }); });
+    chips.appendChild(more);
+  }
   els.reader.appendChild(chips);
   els.reader.appendChild(el("p", "search-keys", UI_STRINGS.searchKeysHint[state.lang]));
 
@@ -1500,7 +1565,7 @@ function renderSearchGroup(g, terms) {
     row.href = "#";
     const p = fi.byId.get(hit.item.nodeId)?.node;
     if (p?.type === "paragraph" && p.number) row.appendChild(el("span", "search-para", state.lang === "ja" ? `第${p.number}項` : `para. ${displayNumber(p)}`));
-    row.appendChild(snippetNode(hit.item[hit.lang], terms));
+    row.appendChild(snippetNode(itemText(fi, hit.item, hit.lang), terms));
     if (hit.lang !== state.lang) row.appendChild(el("span", "search-lang", hit.lang === "ja" ? "日本語" : "English"));
     row.addEventListener("click", (e) => { e.preventDefault(); openSearchResult(fi.feedId, g.articleId, hit.item.nodeId); });
     card.appendChild(row);

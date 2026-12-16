@@ -1,0 +1,26 @@
+{
+ "_comment": "Formula images cropped from the PDF (not transcribed).",
+ "images": {
+  "p3i0": {
+   "src": "images/p3i0.png",
+   "inline": false,
+   "node_id": "jp-tlac-notification.art2.p1",
+   "width": 203.2,
+   "height": 20.3
+  },
+  "p4i0": {
+   "src": "images/p4i0.png",
+   "inline": false,
+   "node_id": "jp-tlac-notification.art2.p1",
+   "width": 203.2,
+   "height": 20.2
+  },
+  "p10i0": {
+   "src": "images/p10i0.png",
+   "inline": false,
+   "node_id": "jp-tlac-notification.art5.p2",
+   "width": 138.6,
+   "height": 19.8
+  }
+ }
+}

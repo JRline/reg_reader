@@ -19,5 +19,6 @@
       "relation": "reference_translation",
       "note": "Use for terminology grounding — this notification transposes the Basel Framework into Japanese domestic rules. Not yet built as a feed; treat as a manual reference (bis.org/basel_framework) until/unless digitized."
     }
-  ]
+  ],
+  "category": "notification"
 }

@@ -2,13 +2,16 @@
   "feed_id": "jp-banking-act",
   "title_ja": "銀行法",
   "title_en": "Banking Act",
-  "issuing_authority": "National Diet of Japan",
+  "issuing_authority": "e-Gov law data (Digital Agency)",
   "jurisdiction": "JP",
   "source_url": "https://laws.e-gov.go.jp/law/356AC0000000059",
   "source_pdf": null,
-  "effective_date": null,
-  "version_label": "excerpt — Article 52-23, paragraph (1) only",
-  "language_pair": ["ja", "en"],
-  "scope_note": "This is NOT the full Banking Act — only the specific provision cited from fsa-basel-cap-jp Article 3 has been digitized, pulled directly from e-Gov (laws.e-gov.go.jp) on the current in-force text. Items (xi)-(xiv) and (xvi) of the list are outside the cited range and are elided rather than translated in full.",
+  "effective_date": "2026-08-12",
+  "version_label": "昭和五十六年法律第五十九号 — e-Gov revision 356AC0000000059_20260812_508AC0000000064",
+  "language_pair": [
+    "ja"
+  ],
+  "category": "statute",
+  "scope_note": "Full current text from e-Gov (main provisions and the original supplementary provisions; amending acts' supplementary provisions and appended tables/forms are not included). Japanese only — reference text for citations from the other feeds.",
   "related_feeds": []
 }

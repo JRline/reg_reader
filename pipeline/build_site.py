@@ -148,15 +148,21 @@ def build_index_html():
     return html
 
 
+MAIN_FEED = "fsa-basel-cap-jp"
+
+
 def write_pwa(out):
     """Copy the manifest and icons, and write sw.js with a precache list and a content hash."""
     for f in (APP / "pwa").iterdir():
         if f.name != "sw.template.js":
             shutil.copy2(f, out / f.name)
-    files = sorted(p.relative_to(out).as_posix() for p in out.rglob("*") if p.is_file() and p.name != "sw.js")
+    every = sorted(p.relative_to(out).as_posix() for p in out.rglob("*") if p.is_file() and p.name != "sw.js")
     h = hashlib.sha256()
-    for name in files:
+    for name in every:
         h.update(name.encode()); h.update((out / name).read_bytes())
+    # Pre-cache the app shell and the main feed only — the reference texts (tens of MB) are cached
+    # the first time they are opened (sw.js caches every successful fetch).
+    files = [n for n in every if not n.startswith("data/") or n in ("data/index.js", f"data/{MAIN_FEED}.js")]
     sw = (APP / "pwa" / "sw.template.js").read_text(encoding="utf-8")
     sw = sw.replace("__VERSION__", h.hexdigest()[:12]).replace("__FILES__", json.dumps(["./"] + files))
     (out / "sw.js").write_text(sw, encoding="utf-8")
@@ -189,11 +195,20 @@ def main():
         tables = load_tables(src, feed)
         if tables:
             bundle["tables"] = tables
+        # formula images cropped from a reference PDF (import_fsa_notice.py)
+        if (src / "images.json").exists():
+            images = json.loads((src / "images.json").read_text(encoding="utf-8"))
+            missing = [i for i, v in images["images"].items() if not (src / v["src"]).exists()]
+            if missing:
+                sys.exit(f"build_site: {feed_id}: images.json lists missing files: {missing[:5]}")
+            shutil.copytree(src / "images", out / "data" / "img" / feed_id)
+            bundle["images"] = {"base": f"data/img/{feed_id}/", "images": {i: {**v, "src": v["src"].split("/", 1)[1]} for i, v in images["images"].items()}}
         (out / "data" / f"{feed_id}.js").write_text(js_assign(f"feed:{feed_id}", bundle), encoding="utf-8")
         site_index["feeds"].append({
             "feed_id": feed_id,
-            "title_ja": manifest.get("title_ja"),
+            "title_ja": manifest.get("short_title_ja") or manifest.get("title_ja"),
             "title_en": manifest.get("title_en"),
+            "category": manifest.get("category", "notification"),
         })
     (out / "data" / "index.js").write_text(js_assign("index", site_index), encoding="utf-8")
 

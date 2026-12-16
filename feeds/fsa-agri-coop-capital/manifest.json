@@ -1,0 +1,18 @@
+{
+  "feed_id": "fsa-agri-coop-capital",
+  "title_ja": "農業協同組合等がその経営の健全性を判断するための基準",
+  "title_en": "Agricultural Cooperative Capital Adequacy Notice",
+  "issuing_authority": "Financial Services Agency",
+  "jurisdiction": "JP",
+  "source_url": "https://www.fsa.go.jp/policy/basel_ii/noukyou1_3.pdf",
+  "source_pdf": "https://www.fsa.go.jp/policy/basel_ii/noukyou1_3.pdf",
+  "effective_date": null,
+  "version_label": "FSA consolidated text (全体版) as published at the source URL",
+  "language_pair": [
+    "ja"
+  ],
+  "category": "notice",
+  "scope_note": "Full main provisions extracted from the FSA's consolidated PDF (supplementary provisions not included). Japanese only; tables as extracted from the PDF and formulas as images, neither hand-checked.",
+  "related_feeds": [],
+  "short_title_ja": "農協等自己資本比率告示"
+}

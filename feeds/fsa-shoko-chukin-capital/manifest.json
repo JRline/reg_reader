@@ -1,0 +1,18 @@
+{
+  "feed_id": "fsa-shoko-chukin-capital",
+  "title_ja": "株式会社商工組合中央金庫法第二十三条第一項の規定に基づき、株式会社商工組合中央金庫がその経営の健全性を判断するための基準",
+  "title_en": "Shoko Chukin Bank Capital Adequacy Notice",
+  "issuing_authority": "Financial Services Agency",
+  "jurisdiction": "JP",
+  "source_url": "https://www.fsa.go.jp/policy/basel_ii/shoukochukin1_4.pdf",
+  "source_pdf": "https://www.fsa.go.jp/policy/basel_ii/shoukochukin1_4.pdf",
+  "effective_date": null,
+  "version_label": "FSA consolidated text (全体版) as published at the source URL",
+  "language_pair": [
+    "ja"
+  ],
+  "category": "notice",
+  "scope_note": "Full main provisions extracted from the FSA's consolidated PDF (supplementary provisions not included). Japanese only; tables as extracted from the PDF and formulas as images, neither hand-checked.",
+  "related_feeds": [],
+  "short_title_ja": "商工中金自己資本比率告示"
+}

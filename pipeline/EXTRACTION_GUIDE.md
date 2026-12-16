@@ -214,7 +214,7 @@ nothing):
 ```bash
 python3 pipeline/reresolve_refs.py     fsa-basel-cap-jp fsa-basel-cap-jp.ch2   # internal citations
 python3 pipeline/resolve_item_refs.py  fsa-basel-cap-jp                         # item-level citations (第三号, 前号, 第一条第七号ロ)
-python3 pipeline/link_external_refs.py fsa-basel-cap-jp fsa-basel-cap-jp.ch2   # cross-feed citations
+python3 pipeline/link_external_refs.py fsa-basel-cap-jp                         # cross-feed citations (whole feed, every run)
 python3 pipeline/apply_xref_fills.py                                            # English anchors + external summaries kept in pipeline/xref/
 python3 pipeline/refine_clauses.py     fsa-basel-cap-jp fsa-basel-cap-jp.ch2   # clause splitting
 python3 pipeline/annotate_cues.py      fsa-basel-cap-jp fsa-basel-cap-jp.ch2   # in-clause cues (after refine)
@@ -306,3 +306,20 @@ invented.
   live citation. It shows as `internal_unavailable`.
 - A citation to an instrument with no feed is `external_unavailable`.
   `pipeline/EXTERNAL_INFO_REQUESTS.md` lists what to fetch.
+
+## Reference documents (full texts of cited laws and notices)
+
+These are imported as-is, Japanese only, with no translation, clause analysis or cues:
+
+```bash
+# a statute or order from the e-Gov law API (law id from laws.e-gov.go.jp); --keep-en keeps
+# English text already in an existing feed of that id
+python3 pipeline/import_egov.py 356AC0000000059 jp-banking-act "Banking Act" --keep-en
+# an FSA notice from its consolidated PDF: body from the first 第一条 to the first 附則,
+# tables as raw rows, formula images cropped to feeds/<id>/images/ (images.json)
+python3 pipeline/import_fsa_notice.py bank.pdf fsa-bank-capital "<title_ja>" "Bank Capital Adequacy Notice" <source_url>
+```
+
+Then add the feed to `feeds/index.json` (with `category`: `statute` or `notice`; a long official title
+gets a `short_title_ja` in the manifest), map the names the notification uses for it in
+`LAW_NAME_TO_FEED` (`link_external_refs.py`), and rerun the post-passes.

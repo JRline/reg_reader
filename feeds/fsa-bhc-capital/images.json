@@ -1,0 +1,4583 @@
+{
+ "_comment": "Formula images cropped from the PDF (not transcribed).",
+ "images": {
+  "p135i0": {
+   "src": "images/p135i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p2",
+   "width": 94.6,
+   "height": 13.0
+  },
+  "p135i1": {
+   "src": "images/p135i1.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p2",
+   "width": 350.4,
+   "height": 20.2
+  },
+  "p135i2": {
+   "src": "images/p135i2.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p2",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p135i3": {
+   "src": "images/p135i3.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p2",
+   "width": 184.3,
+   "height": 13.0
+  },
+  "p135i4": {
+   "src": "images/p135i4.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p2",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p136i0": {
+   "src": "images/p136i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p3",
+   "width": 162.3,
+   "height": 37.0
+  },
+  "p136i1": {
+   "src": "images/p136i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p3",
+   "width": 1.5,
+   "height": 0.9
+  },
+  "p136i2": {
+   "src": "images/p136i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p3",
+   "width": 80.2,
+   "height": 37.9
+  },
+  "p136i3": {
+   "src": "images/p136i3.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p3",
+   "width": 87.8,
+   "height": 37.0
+  },
+  "p136i4": {
+   "src": "images/p136i4.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p3",
+   "width": 1.5,
+   "height": 0.4
+  },
+  "p137i0": {
+   "src": "images/p137i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p6",
+   "width": 168.5,
+   "height": 12.5
+  },
+  "p137i1": {
+   "src": "images/p137i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p6",
+   "width": 1.9,
+   "height": 0.9
+  },
+  "p137i2": {
+   "src": "images/p137i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p6",
+   "width": 374.4,
+   "height": 26.9
+  },
+  "p137i3": {
+   "src": "images/p137i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p6",
+   "width": 1.4,
+   "height": 0.4
+  },
+  "p137i4": {
+   "src": "images/p137i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p6",
+   "width": 347.6,
+   "height": 13.4
+  },
+  "p137i5": {
+   "src": "images/p137i5.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p6",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p137i6": {
+   "src": "images/p137i6.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p6",
+   "width": 64.8,
+   "height": 12.9
+  },
+  "p138i0": {
+   "src": "images/p138i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 125.3,
+   "height": 30.2
+  },
+  "p138i1": {
+   "src": "images/p138i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p138i2": {
+   "src": "images/p138i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 48.0,
+   "height": 18.7
+  },
+  "p138i3": {
+   "src": "images/p138i3.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 48.0,
+   "height": 18.2
+  },
+  "p138i4": {
+   "src": "images/p138i4.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p139i0": {
+   "src": "images/p139i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 238.1,
+   "height": 23.5
+  },
+  "p139i1": {
+   "src": "images/p139i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 2.8,
+   "height": 0.5
+  },
+  "p139i2": {
+   "src": "images/p139i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 196.8,
+   "height": 25.9
+  },
+  "p139i3": {
+   "src": "images/p139i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 3.3,
+   "height": 0.4
+  },
+  "p139i4": {
+   "src": "images/p139i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 24.0,
+   "height": 19.2
+  },
+  "p139i5": {
+   "src": "images/p139i5.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 24.0,
+   "height": 18.7
+  },
+  "p139i6": {
+   "src": "images/p139i6.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 24.0,
+   "height": 18.3
+  },
+  "p139i7": {
+   "src": "images/p139i7.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p139i8": {
+   "src": "images/p139i8.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 113.3,
+   "height": 20.2
+  },
+  "p139i9": {
+   "src": "images/p139i9.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p139i10": {
+   "src": "images/p139i10.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 280.8,
+   "height": 25.5
+  },
+  "p139i11": {
+   "src": "images/p139i11.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 3.8,
+   "height": 0.4
+  },
+  "p140i0": {
+   "src": "images/p140i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 72.9,
+   "height": 37.0
+  },
+  "p140i1": {
+   "src": "images/p140i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 1.5,
+   "height": 1.0
+  },
+  "p141i0": {
+   "src": "images/p141i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 61.4,
+   "height": 37.0
+  },
+  "p141i1": {
+   "src": "images/p141i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 1.4,
+   "height": 0.4
+  },
+  "p141i2": {
+   "src": "images/p141i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 129.6,
+   "height": 30.2
+  },
+  "p141i3": {
+   "src": "images/p141i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p141i4": {
+   "src": "images/p141i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 49.5,
+   "height": 19.6
+  },
+  "p141i5": {
+   "src": "images/p141i5.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 28.3,
+   "height": 7.0
+  },
+  "p142i0": {
+   "src": "images/p142i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 240.5,
+   "height": 38.4
+  },
+  "p142i1": {
+   "src": "images/p142i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 1.5,
+   "height": 2.4
+  },
+  "p142i2": {
+   "src": "images/p142i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 216.9,
+   "height": 41.2
+  },
+  "p142i3": {
+   "src": "images/p142i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p143i0": {
+   "src": "images/p143i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 38.9,
+   "height": 16.8
+  },
+  "p143i1": {
+   "src": "images/p143i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 15.0,
+   "height": 5.9
+  },
+  "p145i0": {
+   "src": "images/p145i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 244.8,
+   "height": 38.4
+  },
+  "p145i1": {
+   "src": "images/p145i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 1.4,
+   "height": 2.4
+  },
+  "p145i2": {
+   "src": "images/p145i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 220.8,
+   "height": 41.8
+  },
+  "p145i3": {
+   "src": "images/p145i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p145i4": {
+   "src": "images/p145i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 37.9,
+   "height": 17.3
+  },
+  "p146i0": {
+   "src": "images/p146i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 37.9,
+   "height": 17.3
+  },
+  "p147i0": {
+   "src": "images/p147i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 141.6,
+   "height": 30.2
+  },
+  "p147i1": {
+   "src": "images/p147i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p147i2": {
+   "src": "images/p147i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 219.4,
+   "height": 38.4
+  },
+  "p147i3": {
+   "src": "images/p147i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 1.4,
+   "height": 2.9
+  },
+  "p147i4": {
+   "src": "images/p147i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 206.0,
+   "height": 41.2
+  },
+  "p147i5": {
+   "src": "images/p147i5.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p147i6": {
+   "src": "images/p147i6.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 56.7,
+   "height": 20.2
+  },
+  "p147i7": {
+   "src": "images/p147i7.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 70.1,
+   "height": 16.8
+  },
+  "p147i8": {
+   "src": "images/p147i8.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p147i9": {
+   "src": "images/p147i9.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 30.7,
+   "height": 19.2
+  },
+  "p147i10": {
+   "src": "images/p147i10.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 70.1,
+   "height": 17.3
+  },
+  "p147i11": {
+   "src": "images/p147i11.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p149i0": {
+   "src": "images/p149i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 240.9,
+   "height": 24.9
+  },
+  "p149i1": {
+   "src": "images/p149i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 2.8,
+   "height": 0.5
+  },
+  "p149i2": {
+   "src": "images/p149i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 216.5,
+   "height": 25.0
+  },
+  "p149i3": {
+   "src": "images/p149i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p149i4": {
+   "src": "images/p149i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 238.0,
+   "height": 14.4
+  },
+  "p149i5": {
+   "src": "images/p149i5.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p149i6": {
+   "src": "images/p149i6.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 188.2,
+   "height": 15.3
+  },
+  "p149i7": {
+   "src": "images/p149i7.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p150i0": {
+   "src": "images/p150i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 131.5,
+   "height": 29.3
+  },
+  "p150i1": {
+   "src": "images/p150i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p150i2": {
+   "src": "images/p150i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art57-2.p9",
+   "width": 64.4,
+   "height": 17.8
+  },
+  "p178i0": {
+   "src": "images/p178i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art78.p2",
+   "width": 67.2,
+   "height": 37.9
+  },
+  "p178i1": {
+   "src": "images/p178i1.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art78.p3",
+   "width": 110.9,
+   "height": 37.0
+  },
+  "p178i2": {
+   "src": "images/p178i2.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art78.p3",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p183i0": {
+   "src": "images/p183i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art85.p1",
+   "width": 46.1,
+   "height": 25.9
+  },
+  "p184i0": {
+   "src": "images/p184i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art85.p1",
+   "width": 51.9,
+   "height": 27.9
+  },
+  "p184i1": {
+   "src": "images/p184i1.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art85.p1",
+   "width": 49.4,
+   "height": 26.9
+  },
+  "p184i2": {
+   "src": "images/p184i2.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art85.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p185i0": {
+   "src": "images/p185i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art86.p1",
+   "width": 64.8,
+   "height": 27.3
+  },
+  "p185i1": {
+   "src": "images/p185i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art86.p1",
+   "width": 3.9,
+   "height": 0.5
+  },
+  "p185i2": {
+   "src": "images/p185i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art86.p1",
+   "width": 119.0,
+   "height": 31.2
+  },
+  "p185i3": {
+   "src": "images/p185i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art86.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p215i0": {
+   "src": "images/p215i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art134.p3",
+   "width": 243.9,
+   "height": 27.4
+  },
+  "p215i1": {
+   "src": "images/p215i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art134.p3",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p216i0": {
+   "src": "images/p216i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art134.p3",
+   "width": 78.2,
+   "height": 20.6
+  },
+  "p216i1": {
+   "src": "images/p216i1.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art134.p3",
+   "width": 55.7,
+   "height": 12.5
+  },
+  "p216i2": {
+   "src": "images/p216i2.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art134.p3",
+   "width": 1.4,
+   "height": 0.4
+  },
+  "p219i0": {
+   "src": "images/p219i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art134.p6",
+   "width": 279.9,
+   "height": 31.7
+  },
+  "p219i1": {
+   "src": "images/p219i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art134.p6",
+   "width": 2.0,
+   "height": 0.4
+  },
+  "p219i2": {
+   "src": "images/p219i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art134.p6",
+   "width": 81.6,
+   "height": 13.0
+  },
+  "p219i3": {
+   "src": "images/p219i3.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art134.p6",
+   "width": 95.5,
+   "height": 13.9
+  },
+  "p219i4": {
+   "src": "images/p219i4.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art134.p6",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p219i5": {
+   "src": "images/p219i5.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art134.p6",
+   "width": 27.3,
+   "height": 13.9
+  },
+  "p219i6": {
+   "src": "images/p219i6.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art134.p6",
+   "width": 55.2,
+   "height": 13.0
+  },
+  "p219i7": {
+   "src": "images/p219i7.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art134.p6",
+   "width": 81.6,
+   "height": 13.0
+  },
+  "p219i8": {
+   "src": "images/p219i8.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art134.p6",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p220i0": {
+   "src": "images/p220i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art134.p8",
+   "width": 296.2,
+   "height": 27.3
+  },
+  "p220i1": {
+   "src": "images/p220i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art134.p8",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p223i0": {
+   "src": "images/p223i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art136.p1",
+   "width": 216.0,
+   "height": 29.2
+  },
+  "p223i1": {
+   "src": "images/p223i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art136.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p225i0": {
+   "src": "images/p225i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art136.p7",
+   "width": 247.2,
+   "height": 32.1
+  },
+  "p225i1": {
+   "src": "images/p225i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art136.p7",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p228i0": {
+   "src": "images/p228i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art142.p3",
+   "width": 295.2,
+   "height": 26.4
+  },
+  "p228i1": {
+   "src": "images/p228i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art142.p3",
+   "width": 4.3,
+   "height": 0.4
+  },
+  "p293i0": {
+   "src": "images/p293i0.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art230.p1",
+   "width": 38.4,
+   "height": 7.4
+  },
+  "p293i1": {
+   "src": "images/p293i1.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art230.p1",
+   "width": 268.3,
+   "height": 25.4
+  },
+  "p293i2": {
+   "src": "images/p293i2.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art230.p1",
+   "width": 2.9,
+   "height": 0.5
+  },
+  "p293i3": {
+   "src": "images/p293i3.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art230.p1",
+   "width": 49.4,
+   "height": 16.3
+  },
+  "p293i4": {
+   "src": "images/p293i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art230.p1",
+   "width": 48.9,
+   "height": 16.3
+  },
+  "p293i5": {
+   "src": "images/p293i5.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art230.p1",
+   "width": 1.4,
+   "height": 0.4
+  },
+  "p293i6": {
+   "src": "images/p293i6.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art231.p1",
+   "width": 49.5,
+   "height": 16.3
+  },
+  "p293i7": {
+   "src": "images/p293i7.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art231.p1",
+   "width": 106.6,
+   "height": 29.3
+  },
+  "p293i8": {
+   "src": "images/p293i8.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art231.p1",
+   "width": 1.5,
+   "height": 0.4
+  },
+  "p299i0": {
+   "src": "images/p299i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art235.p1",
+   "width": 266.9,
+   "height": 14.9
+  },
+  "p299i1": {
+   "src": "images/p299i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art235.p1",
+   "width": 2.9,
+   "height": 0.4
+  },
+  "p300i0": {
+   "src": "images/p300i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art235.p4",
+   "width": 73.5,
+   "height": 30.3
+  },
+  "p300i1": {
+   "src": "images/p300i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art235.p4",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p301i0": {
+   "src": "images/p301i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art235.p5",
+   "width": 102.3,
+   "height": 27.9
+  },
+  "p301i1": {
+   "src": "images/p301i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art235.p5",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p301i2": {
+   "src": "images/p301i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art235.p7",
+   "width": 202.1,
+   "height": 27.4
+  },
+  "p301i3": {
+   "src": "images/p301i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art235.p7",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p301i4": {
+   "src": "images/p301i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art235.p8",
+   "width": 71.5,
+   "height": 27.3
+  },
+  "p301i5": {
+   "src": "images/p301i5.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art235.p8",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p302i0": {
+   "src": "images/p302i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art235.p8",
+   "width": 120.0,
+   "height": 12.5
+  },
+  "p303i0": {
+   "src": "images/p303i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art236.p1",
+   "width": 107.5,
+   "height": 13.4
+  },
+  "p303i1": {
+   "src": "images/p303i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art236.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p310i0": {
+   "src": "images/p310i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art240.p1",
+   "width": 43.2,
+   "height": 13.4
+  },
+  "p310i1": {
+   "src": "images/p310i1.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art240.p1",
+   "width": 245.8,
+   "height": 25.4
+  },
+  "p310i2": {
+   "src": "images/p310i2.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art240.p1",
+   "width": 2.9,
+   "height": 0.5
+  },
+  "p311i0": {
+   "src": "images/p311i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art240.p1",
+   "width": 43.7,
+   "height": 13.4
+  },
+  "p311i1": {
+   "src": "images/p311i1.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art240.p4",
+   "width": 43.7,
+   "height": 13.5
+  },
+  "p311i2": {
+   "src": "images/p311i2.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art240.p4",
+   "width": 1.9,
+   "height": 0.4
+  },
+  "p311i3": {
+   "src": "images/p311i3.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art241.p1",
+   "width": 43.2,
+   "height": 13.4
+  },
+  "p311i4": {
+   "src": "images/p311i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art241.p1",
+   "width": 105.2,
+   "height": 29.3
+  },
+  "p311i5": {
+   "src": "images/p311i5.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art241.p1",
+   "width": 1.4,
+   "height": 0.4
+  },
+  "p311i6": {
+   "src": "images/p311i6.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art241.p1",
+   "width": 85.9,
+   "height": 13.0
+  },
+  "p311i7": {
+   "src": "images/p311i7.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art241.p1",
+   "width": 54.2,
+   "height": 12.0
+  },
+  "p311i8": {
+   "src": "images/p311i8.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art241.p1",
+   "width": 2.9,
+   "height": 0.5
+  },
+  "p311i9": {
+   "src": "images/p311i9.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art241.p1",
+   "width": 87.3,
+   "height": 12.5
+  },
+  "p312i0": {
+   "src": "images/p312i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art242.p1",
+   "width": 133.4,
+   "height": 12.5
+  },
+  "p312i1": {
+   "src": "images/p312i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art242.p1",
+   "width": 1.4,
+   "height": 0.4
+  },
+  "p312i2": {
+   "src": "images/p312i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art242.p2",
+   "width": 207.3,
+   "height": 25.9
+  },
+  "p312i3": {
+   "src": "images/p312i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art242.p2",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p312i4": {
+   "src": "images/p312i4.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art242.p2",
+   "width": 23.4,
+   "height": 6.9
+  },
+  "p312i5": {
+   "src": "images/p312i5.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art242.p2",
+   "width": 23.0,
+   "height": 6.9
+  },
+  "p315i0": {
+   "src": "images/p315i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art245-2.p1",
+   "width": 290.0,
+   "height": 14.9
+  },
+  "p315i1": {
+   "src": "images/p315i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art245-2.p1",
+   "width": 2.9,
+   "height": 0.4
+  },
+  "p336i0": {
+   "src": "images/p336i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-3-3.p1",
+   "width": 177.2,
+   "height": 13.9
+  },
+  "p336i1": {
+   "src": "images/p336i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-3-3.p1",
+   "width": 3.4,
+   "height": 0.5
+  },
+  "p336i2": {
+   "src": "images/p336i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-3-3.p1",
+   "width": 241.5,
+   "height": 49.0
+  },
+  "p336i3": {
+   "src": "images/p336i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-3-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p336i4": {
+   "src": "images/p336i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-3-3.p1",
+   "width": 354.3,
+   "height": 41.7
+  },
+  "p336i5": {
+   "src": "images/p336i5.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-3-3.p1",
+   "width": 1.9,
+   "height": 1.0
+  },
+  "p337i0": {
+   "src": "images/p337i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-3-3.p2",
+   "width": 190.6,
+   "height": 31.6
+  },
+  "p337i1": {
+   "src": "images/p337i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-3-3.p2",
+   "width": 2.9,
+   "height": 0.5
+  },
+  "p337i2": {
+   "src": "images/p337i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-3-3.p2",
+   "width": 136.4,
+   "height": 27.4
+  },
+  "p337i3": {
+   "src": "images/p337i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-3-3.p2",
+   "width": 2.8,
+   "height": 0.5
+  },
+  "p338i0": {
+   "src": "images/p338i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-3-3.p4",
+   "width": 183.4,
+   "height": 29.3
+  },
+  "p338i1": {
+   "src": "images/p338i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-3-3.p4",
+   "width": 3.8,
+   "height": 0.4
+  },
+  "p338i2": {
+   "src": "images/p338i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-3-3.p4",
+   "width": 23.0,
+   "height": 12.0
+  },
+  "p339i0": {
+   "src": "images/p339i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-3-3.p4",
+   "width": 22.5,
+   "height": 14.9
+  },
+  "p339i1": {
+   "src": "images/p339i1.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-3-3.p4",
+   "width": 20.6,
+   "height": 14.8
+  },
+  "p339i2": {
+   "src": "images/p339i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-3-3.p4",
+   "width": 27.8,
+   "height": 14.8
+  },
+  "p339i3": {
+   "src": "images/p339i3.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-3-3.p4",
+   "width": 140.7,
+   "height": 30.7
+  },
+  "p339i4": {
+   "src": "images/p339i4.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-3-3.p4",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p339i5": {
+   "src": "images/p339i5.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-3-3.p5",
+   "width": 154.1,
+   "height": 28.8
+  },
+  "p339i6": {
+   "src": "images/p339i6.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-3-3.p5",
+   "width": 1.9,
+   "height": 0.4
+  },
+  "p339i7": {
+   "src": "images/p339i7.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-3-3.p5",
+   "width": 24.9,
+   "height": 14.9
+  },
+  "p339i8": {
+   "src": "images/p339i8.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-3-3.p5",
+   "width": 23.0,
+   "height": 14.8
+  },
+  "p339i9": {
+   "src": "images/p339i9.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-3-3.p5",
+   "width": 30.2,
+   "height": 14.9
+  },
+  "p339i10": {
+   "src": "images/p339i10.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-3-3.p5",
+   "width": 145.0,
+   "height": 30.7
+  },
+  "p339i11": {
+   "src": "images/p339i11.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-3-3.p5",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p340i0": {
+   "src": "images/p340i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-3-3.p7",
+   "width": 225.6,
+   "height": 29.2
+  },
+  "p340i1": {
+   "src": "images/p340i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-3-3.p7",
+   "width": 3.8,
+   "height": 0.5
+  },
+  "p342i0": {
+   "src": "images/p342i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-4-8.p2",
+   "width": 23.0,
+   "height": 14.9
+  },
+  "p342i1": {
+   "src": "images/p342i1.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-4-8.p2",
+   "width": 24.0,
+   "height": 16.3
+  },
+  "p342i2": {
+   "src": "images/p342i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-4-8.p3",
+   "width": 87.9,
+   "height": 14.9
+  },
+  "p342i3": {
+   "src": "images/p342i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-4-8.p3",
+   "width": 1.9,
+   "height": 0.4
+  },
+  "p343i0": {
+   "src": "images/p343i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-4-8.p3",
+   "width": 90.3,
+   "height": 16.3
+  },
+  "p343i1": {
+   "src": "images/p343i1.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-4-8.p3",
+   "width": 33.1,
+   "height": 14.9
+  },
+  "p343i2": {
+   "src": "images/p343i2.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-4-8.p3",
+   "width": 1.9,
+   "height": 0.4
+  },
+  "p343i3": {
+   "src": "images/p343i3.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-4-8.p3",
+   "width": 23.0,
+   "height": 14.9
+  },
+  "p343i4": {
+   "src": "images/p343i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-4-8.p3",
+   "width": 34.1,
+   "height": 16.3
+  },
+  "p343i5": {
+   "src": "images/p343i5.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-4-8.p3",
+   "width": 24.0,
+   "height": 16.3
+  },
+  "p343i6": {
+   "src": "images/p343i6.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-4-8.p4",
+   "width": 111.4,
+   "height": 16.3
+  },
+  "p343i7": {
+   "src": "images/p343i7.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-4-8.p4",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p343i8": {
+   "src": "images/p343i8.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-4-8.p5",
+   "width": 327.4,
+   "height": 48.5
+  },
+  "p343i9": {
+   "src": "images/p343i9.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-4-8.p5",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p343i10": {
+   "src": "images/p343i10.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-4-8.p5",
+   "width": 15.4,
+   "height": 10.1
+  },
+  "p343i11": {
+   "src": "images/p343i11.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-4-8.p6",
+   "width": 162.8,
+   "height": 37.0
+  },
+  "p343i12": {
+   "src": "images/p343i12.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-4-8.p6",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p343i13": {
+   "src": "images/p343i13.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-4-8.p6",
+   "width": 16.4,
+   "height": 10.1
+  },
+  "p344i0": {
+   "src": "images/p344i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-4-8.p6",
+   "width": 165.6,
+   "height": 34.6
+  },
+  "p344i1": {
+   "src": "images/p344i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-4-8.p6",
+   "width": 3.3,
+   "height": 0.5
+  },
+  "p344i2": {
+   "src": "images/p344i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-4-8.p6",
+   "width": 163.7,
+   "height": 34.6
+  },
+  "p344i3": {
+   "src": "images/p344i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-4-8.p6",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p352i0": {
+   "src": "images/p352i0.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-4-22.p4",
+   "width": 131.6,
+   "height": 11.6
+  },
+  "p352i1": {
+   "src": "images/p352i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-4-22.p4",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p352i2": {
+   "src": "images/p352i2.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-4-22.p5",
+   "width": 29.3,
+   "height": 10.0
+  },
+  "p352i3": {
+   "src": "images/p352i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-4-22.p5",
+   "width": 28.8,
+   "height": 10.1
+  },
+  "p352i4": {
+   "src": "images/p352i4.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-4-22.p5",
+   "width": 35.6,
+   "height": 11.5
+  },
+  "p352i5": {
+   "src": "images/p352i5.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-4-22.p6",
+   "width": 131.6,
+   "height": 11.5
+  },
+  "p352i6": {
+   "src": "images/p352i6.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-4-22.p6",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p352i7": {
+   "src": "images/p352i7.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-4-22.p7",
+   "width": 29.3,
+   "height": 10.1
+  },
+  "p352i8": {
+   "src": "images/p352i8.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-4-22.p7",
+   "width": 28.8,
+   "height": 9.6
+  },
+  "p353i0": {
+   "src": "images/p353i0.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-4-22.p7",
+   "width": 35.6,
+   "height": 11.1
+  },
+  "p371i0": {
+   "src": "images/p371i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-8.p1",
+   "width": 290.9,
+   "height": 34.1
+  },
+  "p371i1": {
+   "src": "images/p371i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-8.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p371i2": {
+   "src": "images/p371i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-8.p1",
+   "width": 133.9,
+   "height": 28.8
+  },
+  "p371i3": {
+   "src": "images/p371i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-8.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p371i4": {
+   "src": "images/p371i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-8.p1",
+   "width": 34.6,
+   "height": 16.8
+  },
+  "p371i5": {
+   "src": "images/p371i5.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-8.p1",
+   "width": 30.3,
+   "height": 12.0
+  },
+  "p371i6": {
+   "src": "images/p371i6.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-8.p1",
+   "width": 34.6,
+   "height": 16.3
+  },
+  "p371i7": {
+   "src": "images/p371i7.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-8.p1",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p371i8": {
+   "src": "images/p371i8.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-8.p1",
+   "width": 25.5,
+   "height": 12.0
+  },
+  "p372i0": {
+   "src": "images/p372i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art248-8.p1",
+   "width": 167.0,
+   "height": 12.9
+  },
+  "p372i1": {
+   "src": "images/p372i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art248-8.p1",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p404i0": {
+   "src": "images/p404i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art253-7.p3",
+   "width": 101.8,
+   "height": 28.8
+  },
+  "p404i1": {
+   "src": "images/p404i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art253-7.p3",
+   "width": 3.4,
+   "height": 0.5
+  },
+  "p404i2": {
+   "src": "images/p404i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art253-7.p3",
+   "width": 79.2,
+   "height": 13.0
+  },
+  "p404i3": {
+   "src": "images/p404i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art253-7.p3",
+   "width": 26.9,
+   "height": 11.5
+  },
+  "p404i4": {
+   "src": "images/p404i4.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art253-7.p3",
+   "width": 3.3,
+   "height": 0.5
+  },
+  "p404i5": {
+   "src": "images/p404i5.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art253-7.p3",
+   "width": 30.7,
+   "height": 11.0
+  },
+  "p406i0": {
+   "src": "images/p406i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art254-2.p1",
+   "width": 244.4,
+   "height": 48.5
+  },
+  "p406i1": {
+   "src": "images/p406i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art254-2.p1",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p409i0": {
+   "src": "images/p409i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art254-3.p1",
+   "width": 134.0,
+   "height": 29.7
+  },
+  "p409i1": {
+   "src": "images/p409i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art254-3.p1",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p410i0": {
+   "src": "images/p410i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art254-4.p1",
+   "width": 227.6,
+   "height": 20.6
+  },
+  "p410i1": {
+   "src": "images/p410i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art254-4.p1",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p410i2": {
+   "src": "images/p410i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art254-4.p1",
+   "width": 117.2,
+   "height": 27.4
+  },
+  "p410i3": {
+   "src": "images/p410i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art254-4.p1",
+   "width": 1.0,
+   "height": 0.5
+  },
+  "p411i0": {
+   "src": "images/p411i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art254-4.p1",
+   "width": 128.2,
+   "height": 27.8
+  },
+  "p411i1": {
+   "src": "images/p411i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art254-4.p1",
+   "width": 0.9,
+   "height": 0.5
+  },
+  "p411i2": {
+   "src": "images/p411i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art254-5.p2",
+   "width": 388.4,
+   "height": 50.4
+  },
+  "p411i3": {
+   "src": "images/p411i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art254-5.p2",
+   "width": 2.4,
+   "height": 0.4
+  },
+  "p416i0": {
+   "src": "images/p416i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art257.p1",
+   "width": 41.8,
+   "height": 12.0
+  },
+  "p416i1": {
+   "src": "images/p416i1.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art257.p1",
+   "width": 240.4,
+   "height": 20.1
+  },
+  "p416i2": {
+   "src": "images/p416i2.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art257.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p416i3": {
+   "src": "images/p416i3.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art257.p1",
+   "width": 118.6,
+   "height": 14.8
+  },
+  "p416i4": {
+   "src": "images/p416i4.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art257.p1",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p416i5": {
+   "src": "images/p416i5.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art257.p1",
+   "width": 233.8,
+   "height": 15.4
+  },
+  "p416i6": {
+   "src": "images/p416i6.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art257.p1",
+   "width": 2.9,
+   "height": 0.4
+  },
+  "p416i7": {
+   "src": "images/p416i7.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art257.p1",
+   "width": 219.4,
+   "height": 15.8
+  },
+  "p416i8": {
+   "src": "images/p416i8.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art257.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p416i9": {
+   "src": "images/p416i9.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art257.p1",
+   "width": 93.2,
+   "height": 27.9
+  },
+  "p416i10": {
+   "src": "images/p416i10.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art257.p1",
+   "width": 1.0,
+   "height": 0.5
+  },
+  "p419i0": {
+   "src": "images/p419i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art260-2.p4",
+   "width": 213.6,
+   "height": 37.5
+  },
+  "p419i1": {
+   "src": "images/p419i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art260-2.p4",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p419i2": {
+   "src": "images/p419i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art260-2.p5",
+   "width": 127.7,
+   "height": 37.0
+  },
+  "p419i3": {
+   "src": "images/p419i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art260-2.p5",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p419i4": {
+   "src": "images/p419i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art260-2.p5",
+   "width": 62.4,
+   "height": 29.3
+  },
+  "p419i5": {
+   "src": "images/p419i5.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art260-2.p5",
+   "width": 62.0,
+   "height": 29.2
+  },
+  "p419i6": {
+   "src": "images/p419i6.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art260-2.p5",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p420i0": {
+   "src": "images/p420i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art260-2.p6",
+   "width": 164.7,
+   "height": 35.0
+  },
+  "p420i1": {
+   "src": "images/p420i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art260-2.p6",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p420i2": {
+   "src": "images/p420i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art260-2.p6",
+   "width": 162.8,
+   "height": 35.0
+  },
+  "p420i3": {
+   "src": "images/p420i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art260-2.p6",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p420i4": {
+   "src": "images/p420i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art260-3.p2",
+   "width": 293.7,
+   "height": 28.8
+  },
+  "p420i5": {
+   "src": "images/p420i5.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art260-3.p2",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p420i6": {
+   "src": "images/p420i6.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art260-3.p2",
+   "width": 293.7,
+   "height": 29.3
+  },
+  "p420i7": {
+   "src": "images/p420i7.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art260-3.p2",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p420i8": {
+   "src": "images/p420i8.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art260-3.p2",
+   "width": 27.8,
+   "height": 14.4
+  },
+  "p420i9": {
+   "src": "images/p420i9.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art260-3.p2",
+   "width": 27.8,
+   "height": 12.5
+  },
+  "p420i10": {
+   "src": "images/p420i10.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art260-3.p2",
+   "width": 80.1,
+   "height": 18.2
+  },
+  "p420i11": {
+   "src": "images/p420i11.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art260-3.p2",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p420i12": {
+   "src": "images/p420i12.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art260-3.p2",
+   "width": 80.1,
+   "height": 17.8
+  },
+  "p420i13": {
+   "src": "images/p420i13.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art260-3.p2",
+   "width": 65.3,
+   "height": 17.3
+  },
+  "p420i14": {
+   "src": "images/p420i14.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art260-3.p2",
+   "width": 2.4,
+   "height": 0.4
+  },
+  "p421i0": {
+   "src": "images/p421i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art260-3.p5",
+   "width": 87.4,
+   "height": 14.4
+  },
+  "p421i1": {
+   "src": "images/p421i1.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art260-3.p5",
+   "width": 303.4,
+   "height": 65.8
+  },
+  "p421i2": {
+   "src": "images/p421i2.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art260-3.p5",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p421i3": {
+   "src": "images/p421i3.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art260-3.p6",
+   "width": 211.7,
+   "height": 37.4
+  },
+  "p421i4": {
+   "src": "images/p421i4.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art260-3.p6",
+   "width": 1.5,
+   "height": 0.4
+  },
+  "p421i5": {
+   "src": "images/p421i5.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art260-3.p6",
+   "width": 16.8,
+   "height": 10.0
+  },
+  "p421i6": {
+   "src": "images/p421i6.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art260-3.p6",
+   "width": 184.4,
+   "height": 59.1
+  },
+  "p421i7": {
+   "src": "images/p421i7.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art260-3.p6",
+   "width": 2.4,
+   "height": 0.4
+  },
+  "p429i0": {
+   "src": "images/p429i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 175.6,
+   "height": 25.5
+  },
+  "p429i1": {
+   "src": "images/p429i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 4.8,
+   "height": 0.4
+  },
+  "p429i2": {
+   "src": "images/p429i2.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 20.7,
+   "height": 11.5
+  },
+  "p429i3": {
+   "src": "images/p429i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.9,
+   "height": 0.5
+  },
+  "p429i4": {
+   "src": "images/p429i4.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p429i5": {
+   "src": "images/p429i5.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 5.3,
+   "height": 0.5
+  },
+  "p429i6": {
+   "src": "images/p429i6.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p429i7": {
+   "src": "images/p429i7.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 1.4
+  },
+  "p429i8": {
+   "src": "images/p429i8.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i9": {
+   "src": "images/p429i9.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p429i10": {
+   "src": "images/p429i10.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i11": {
+   "src": "images/p429i11.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i12": {
+   "src": "images/p429i12.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 3.4,
+   "height": 0.5
+  },
+  "p429i13": {
+   "src": "images/p429i13.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.4
+  },
+  "p429i14": {
+   "src": "images/p429i14.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.4
+  },
+  "p429i15": {
+   "src": "images/p429i15.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i16": {
+   "src": "images/p429i16.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 1.5
+  },
+  "p429i17": {
+   "src": "images/p429i17.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p429i18": {
+   "src": "images/p429i18.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 0.9
+  },
+  "p429i19": {
+   "src": "images/p429i19.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 15.9,
+   "height": 9.6
+  },
+  "p429i20": {
+   "src": "images/p429i20.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 45.2,
+   "height": 13.0
+  },
+  "p429i21": {
+   "src": "images/p429i21.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 180.0,
+   "height": 24.9
+  },
+  "p429i22": {
+   "src": "images/p429i22.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 4.4,
+   "height": 0.5
+  },
+  "p429i23": {
+   "src": "images/p429i23.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 24.0,
+   "height": 11.6
+  },
+  "p429i24": {
+   "src": "images/p429i24.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.8,
+   "height": 0.5
+  },
+  "p429i25": {
+   "src": "images/p429i25.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p429i26": {
+   "src": "images/p429i26.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 5.7,
+   "height": 0.5
+  },
+  "p429i27": {
+   "src": "images/p429i27.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 4.3,
+   "height": 0.5
+  },
+  "p429i28": {
+   "src": "images/p429i28.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.9,
+   "height": 0.4
+  },
+  "p429i29": {
+   "src": "images/p429i29.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.4,
+   "height": 1.0
+  },
+  "p429i30": {
+   "src": "images/p429i30.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p429i31": {
+   "src": "images/p429i31.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.0,
+   "height": 0.5
+  },
+  "p429i32": {
+   "src": "images/p429i32.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p429i33": {
+   "src": "images/p429i33.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i34": {
+   "src": "images/p429i34.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.4,
+   "height": 0.4
+  },
+  "p429i35": {
+   "src": "images/p429i35.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 3.3,
+   "height": 0.4
+  },
+  "p429i36": {
+   "src": "images/p429i36.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p429i37": {
+   "src": "images/p429i37.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i38": {
+   "src": "images/p429i38.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i39": {
+   "src": "images/p429i39.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p429i40": {
+   "src": "images/p429i40.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 1.4
+  },
+  "p429i41": {
+   "src": "images/p429i41.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.9,
+   "height": 1.0
+  },
+  "p429i42": {
+   "src": "images/p429i42.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p429i43": {
+   "src": "images/p429i43.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 18.3,
+   "height": 10.6
+  },
+  "p429i44": {
+   "src": "images/p429i44.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 45.2,
+   "height": 13.0
+  },
+  "p429i45": {
+   "src": "images/p429i45.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 131.0,
+   "height": 25.5
+  },
+  "p429i46": {
+   "src": "images/p429i46.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 4.3,
+   "height": 0.4
+  },
+  "p429i47": {
+   "src": "images/p429i47.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 12.0,
+   "height": 9.6
+  },
+  "p429i48": {
+   "src": "images/p429i48.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.9,
+   "height": 0.5
+  },
+  "p429i49": {
+   "src": "images/p429i49.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 1.9
+  },
+  "p429i50": {
+   "src": "images/p429i50.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p429i51": {
+   "src": "images/p429i51.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p429i52": {
+   "src": "images/p429i52.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p429i53": {
+   "src": "images/p429i53.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p429i54": {
+   "src": "images/p429i54.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p429i55": {
+   "src": "images/p429i55.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p429i56": {
+   "src": "images/p429i56.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p429i57": {
+   "src": "images/p429i57.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p429i58": {
+   "src": "images/p429i58.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 3.4,
+   "height": 0.4
+  },
+  "p429i59": {
+   "src": "images/p429i59.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 3.8,
+   "height": 0.5
+  },
+  "p429i60": {
+   "src": "images/p429i60.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i61": {
+   "src": "images/p429i61.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i62": {
+   "src": "images/p429i62.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i63": {
+   "src": "images/p429i63.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i64": {
+   "src": "images/p429i64.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i65": {
+   "src": "images/p429i65.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i66": {
+   "src": "images/p429i66.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.4
+  },
+  "p429i67": {
+   "src": "images/p429i67.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.8,
+   "height": 0.4
+  },
+  "p429i68": {
+   "src": "images/p429i68.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p429i69": {
+   "src": "images/p429i69.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p429i70": {
+   "src": "images/p429i70.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 21.2,
+   "height": 12.0
+  },
+  "p429i71": {
+   "src": "images/p429i71.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 38.9,
+   "height": 13.0
+  },
+  "p429i72": {
+   "src": "images/p429i72.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 164.2,
+   "height": 25.0
+  },
+  "p429i73": {
+   "src": "images/p429i73.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 4.3,
+   "height": 0.5
+  },
+  "p429i74": {
+   "src": "images/p429i74.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 12.0,
+   "height": 9.6
+  },
+  "p429i75": {
+   "src": "images/p429i75.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.9,
+   "height": 0.5
+  },
+  "p429i76": {
+   "src": "images/p429i76.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 1.9
+  },
+  "p429i77": {
+   "src": "images/p429i77.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p429i78": {
+   "src": "images/p429i78.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p429i79": {
+   "src": "images/p429i79.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p429i80": {
+   "src": "images/p429i80.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p429i81": {
+   "src": "images/p429i81.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p429i82": {
+   "src": "images/p429i82.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p429i83": {
+   "src": "images/p429i83.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 3.4,
+   "height": 0.5
+  },
+  "p429i84": {
+   "src": "images/p429i84.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 3.8,
+   "height": 0.9
+  },
+  "p429i85": {
+   "src": "images/p429i85.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i86": {
+   "src": "images/p429i86.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i87": {
+   "src": "images/p429i87.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i88": {
+   "src": "images/p429i88.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i89": {
+   "src": "images/p429i89.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i90": {
+   "src": "images/p429i90.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i91": {
+   "src": "images/p429i91.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.4
+  },
+  "p429i92": {
+   "src": "images/p429i92.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.8,
+   "height": 0.4
+  },
+  "p429i93": {
+   "src": "images/p429i93.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p429i94": {
+   "src": "images/p429i94.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p429i95": {
+   "src": "images/p429i95.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 25.5,
+   "height": 12.0
+  },
+  "p429i96": {
+   "src": "images/p429i96.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.4,
+   "height": 0.4
+  },
+  "p429i97": {
+   "src": "images/p429i97.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.5,
+   "height": 2.0
+  },
+  "p429i98": {
+   "src": "images/p429i98.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.4
+  },
+  "p429i99": {
+   "src": "images/p429i99.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.4,
+   "height": 0.4
+  },
+  "p429i100": {
+   "src": "images/p429i100.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i101": {
+   "src": "images/p429i101.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p429i102": {
+   "src": "images/p429i102.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i103": {
+   "src": "images/p429i103.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i104": {
+   "src": "images/p429i104.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.8,
+   "height": 0.5
+  },
+  "p429i105": {
+   "src": "images/p429i105.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 3.3,
+   "height": 0.5
+  },
+  "p429i106": {
+   "src": "images/p429i106.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.4
+  },
+  "p429i107": {
+   "src": "images/p429i107.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.4
+  },
+  "p429i108": {
+   "src": "images/p429i108.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i109": {
+   "src": "images/p429i109.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i110": {
+   "src": "images/p429i110.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i111": {
+   "src": "images/p429i111.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i112": {
+   "src": "images/p429i112.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p429i113": {
+   "src": "images/p429i113.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.9,
+   "height": 0.5
+  },
+  "p429i114": {
+   "src": "images/p429i114.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p429i115": {
+   "src": "images/p429i115.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p430i0": {
+   "src": "images/p430i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 43.7,
+   "height": 12.9
+  },
+  "p430i1": {
+   "src": "images/p430i1.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 137.8,
+   "height": 25.5
+  },
+  "p430i2": {
+   "src": "images/p430i2.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 4.8,
+   "height": 0.5
+  },
+  "p430i3": {
+   "src": "images/p430i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 12.0,
+   "height": 10.1
+  },
+  "p430i4": {
+   "src": "images/p430i4.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.9,
+   "height": 0.5
+  },
+  "p430i5": {
+   "src": "images/p430i5.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 1.9
+  },
+  "p430i6": {
+   "src": "images/p430i6.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p430i7": {
+   "src": "images/p430i7.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p430i8": {
+   "src": "images/p430i8.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p430i9": {
+   "src": "images/p430i9.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p430i10": {
+   "src": "images/p430i10.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.4
+  },
+  "p430i11": {
+   "src": "images/p430i11.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.5,
+   "height": 0.4
+  },
+  "p430i12": {
+   "src": "images/p430i12.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 3.4,
+   "height": 0.5
+  },
+  "p430i13": {
+   "src": "images/p430i13.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 3.8,
+   "height": 0.5
+  },
+  "p430i14": {
+   "src": "images/p430i14.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i15": {
+   "src": "images/p430i15.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i16": {
+   "src": "images/p430i16.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i17": {
+   "src": "images/p430i17.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i18": {
+   "src": "images/p430i18.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.4
+  },
+  "p430i19": {
+   "src": "images/p430i19.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.4
+  },
+  "p430i20": {
+   "src": "images/p430i20.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i21": {
+   "src": "images/p430i21.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i22": {
+   "src": "images/p430i22.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i23": {
+   "src": "images/p430i23.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.8,
+   "height": 0.5
+  },
+  "p430i24": {
+   "src": "images/p430i24.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p430i25": {
+   "src": "images/p430i25.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p430i26": {
+   "src": "images/p430i26.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 24.5,
+   "height": 12.0
+  },
+  "p430i27": {
+   "src": "images/p430i27.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p430i28": {
+   "src": "images/p430i28.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 1.9
+  },
+  "p430i29": {
+   "src": "images/p430i29.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i30": {
+   "src": "images/p430i30.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.9,
+   "height": 0.5
+  },
+  "p430i31": {
+   "src": "images/p430i31.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i32": {
+   "src": "images/p430i32.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p430i33": {
+   "src": "images/p430i33.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i34": {
+   "src": "images/p430i34.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p430i35": {
+   "src": "images/p430i35.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 3.4,
+   "height": 0.4
+  },
+  "p430i36": {
+   "src": "images/p430i36.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 3.9,
+   "height": 0.5
+  },
+  "p430i37": {
+   "src": "images/p430i37.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p430i38": {
+   "src": "images/p430i38.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p430i39": {
+   "src": "images/p430i39.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p430i40": {
+   "src": "images/p430i40.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p430i41": {
+   "src": "images/p430i41.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p430i42": {
+   "src": "images/p430i42.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p430i43": {
+   "src": "images/p430i43.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.5,
+   "height": 0.4
+  },
+  "p430i44": {
+   "src": "images/p430i44.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 3.4,
+   "height": 0.4
+  },
+  "p430i45": {
+   "src": "images/p430i45.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p430i46": {
+   "src": "images/p430i46.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p430i47": {
+   "src": "images/p430i47.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 42.8,
+   "height": 12.5
+  },
+  "p430i48": {
+   "src": "images/p430i48.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p430i49": {
+   "src": "images/p430i49.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.5,
+   "height": 1.9
+  },
+  "p430i50": {
+   "src": "images/p430i50.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i51": {
+   "src": "images/p430i51.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p430i52": {
+   "src": "images/p430i52.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i53": {
+   "src": "images/p430i53.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p430i54": {
+   "src": "images/p430i54.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i55": {
+   "src": "images/p430i55.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i56": {
+   "src": "images/p430i56.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.8,
+   "height": 0.5
+  },
+  "p430i57": {
+   "src": "images/p430i57.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 3.3,
+   "height": 0.4
+  },
+  "p430i58": {
+   "src": "images/p430i58.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i59": {
+   "src": "images/p430i59.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i60": {
+   "src": "images/p430i60.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i61": {
+   "src": "images/p430i61.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i62": {
+   "src": "images/p430i62.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i63": {
+   "src": "images/p430i63.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i64": {
+   "src": "images/p430i64.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i65": {
+   "src": "images/p430i65.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.9,
+   "height": 0.5
+  },
+  "p430i66": {
+   "src": "images/p430i66.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 0.4
+  },
+  "p430i67": {
+   "src": "images/p430i67.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 0.4
+  },
+  "p430i68": {
+   "src": "images/p430i68.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 129.1,
+   "height": 25.5
+  },
+  "p430i69": {
+   "src": "images/p430i69.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 4.3,
+   "height": 0.4
+  },
+  "p430i70": {
+   "src": "images/p430i70.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 12.0,
+   "height": 10.0
+  },
+  "p430i71": {
+   "src": "images/p430i71.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.9,
+   "height": 0.5
+  },
+  "p430i72": {
+   "src": "images/p430i72.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 1.9
+  },
+  "p430i73": {
+   "src": "images/p430i73.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p430i74": {
+   "src": "images/p430i74.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p430i75": {
+   "src": "images/p430i75.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p430i76": {
+   "src": "images/p430i76.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p430i77": {
+   "src": "images/p430i77.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p430i78": {
+   "src": "images/p430i78.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p430i79": {
+   "src": "images/p430i79.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 3.4,
+   "height": 0.4
+  },
+  "p430i80": {
+   "src": "images/p430i80.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 3.8,
+   "height": 0.5
+  },
+  "p430i81": {
+   "src": "images/p430i81.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i82": {
+   "src": "images/p430i82.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i83": {
+   "src": "images/p430i83.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i84": {
+   "src": "images/p430i84.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i85": {
+   "src": "images/p430i85.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i86": {
+   "src": "images/p430i86.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i87": {
+   "src": "images/p430i87.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.4,
+   "height": 0.4
+  },
+  "p430i88": {
+   "src": "images/p430i88.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.8,
+   "height": 0.4
+  },
+  "p430i89": {
+   "src": "images/p430i89.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p430i90": {
+   "src": "images/p430i90.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p430i91": {
+   "src": "images/p430i91.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 20.7,
+   "height": 12.0
+  },
+  "p430i92": {
+   "src": "images/p430i92.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art261-3.p1",
+   "width": 38.0,
+   "height": 13.0
+  },
+  "p430i93": {
+   "src": "images/p430i93.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 209.8,
+   "height": 26.8
+  },
+  "p430i94": {
+   "src": "images/p430i94.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p430i95": {
+   "src": "images/p430i95.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 12.0,
+   "height": 9.6
+  },
+  "p430i96": {
+   "src": "images/p430i96.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 4.8,
+   "height": 0.9
+  },
+  "p430i97": {
+   "src": "images/p430i97.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 4.4,
+   "height": 0.5
+  },
+  "p430i98": {
+   "src": "images/p430i98.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p430i99": {
+   "src": "images/p430i99.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p430i100": {
+   "src": "images/p430i100.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i101": {
+   "src": "images/p430i101.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p430i102": {
+   "src": "images/p430i102.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p430i103": {
+   "src": "images/p430i103.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p430i104": {
+   "src": "images/p430i104.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i105": {
+   "src": "images/p430i105.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.4,
+   "height": 0.4
+  },
+  "p430i106": {
+   "src": "images/p430i106.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.5,
+   "height": 0.4
+  },
+  "p430i107": {
+   "src": "images/p430i107.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.4,
+   "height": 0.4
+  },
+  "p430i108": {
+   "src": "images/p430i108.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i109": {
+   "src": "images/p430i109.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p430i110": {
+   "src": "images/p430i110.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i111": {
+   "src": "images/p430i111.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p430i112": {
+   "src": "images/p430i112.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p430i113": {
+   "src": "images/p430i113.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p430i114": {
+   "src": "images/p430i114.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p430i115": {
+   "src": "images/p430i115.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p430i116": {
+   "src": "images/p430i116.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 3.8,
+   "height": 0.5
+  },
+  "p430i117": {
+   "src": "images/p430i117.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.5,
+   "height": 1.4
+  },
+  "p430i118": {
+   "src": "images/p430i118.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p430i119": {
+   "src": "images/p430i119.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p430i120": {
+   "src": "images/p430i120.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.4,
+   "height": 0.9
+  },
+  "p430i121": {
+   "src": "images/p430i121.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 2.4,
+   "height": 0.9
+  },
+  "p430i122": {
+   "src": "images/p430i122.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.4,
+   "height": 1.5
+  },
+  "p430i123": {
+   "src": "images/p430i123.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p430i124": {
+   "src": "images/p430i124.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.9,
+   "height": 1.4
+  },
+  "p430i125": {
+   "src": "images/p430i125.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 3.4,
+   "height": 0.5
+  },
+  "p430i126": {
+   "src": "images/p430i126.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 2.9,
+   "height": 0.5
+  },
+  "p430i127": {
+   "src": "images/p430i127.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 38.9,
+   "height": 12.0
+  },
+  "p430i128": {
+   "src": "images/p430i128.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 17.2,
+   "height": 12.0
+  },
+  "p431i0": {
+   "src": "images/p431i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 28.8,
+   "height": 12.9
+  },
+  "p431i1": {
+   "src": "images/p431i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.4,
+   "height": 1.0
+  },
+  "p431i2": {
+   "src": "images/p431i2.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p431i3": {
+   "src": "images/p431i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.4,
+   "height": 1.4
+  },
+  "p431i4": {
+   "src": "images/p431i4.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p431i5": {
+   "src": "images/p431i5.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 1.5,
+   "height": 1.5
+  },
+  "p431i6": {
+   "src": "images/p431i6.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 2.9,
+   "height": 0.4
+  },
+  "p431i7": {
+   "src": "images/p431i7.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art261-4.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p439i0": {
+   "src": "images/p439i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-3.p4",
+   "width": 143.1,
+   "height": 17.3
+  },
+  "p439i1": {
+   "src": "images/p439i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art263-3.p4",
+   "width": 4.8,
+   "height": 0.5
+  },
+  "p439i2": {
+   "src": "images/p439i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-3.p5",
+   "width": 35.0,
+   "height": 17.3
+  },
+  "p439i3": {
+   "src": "images/p439i3.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-3.p5",
+   "width": 35.5,
+   "height": 17.3
+  },
+  "p439i4": {
+   "src": "images/p439i4.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art263-3.p5",
+   "width": 5.3,
+   "height": 0.5
+  },
+  "p439i5": {
+   "src": "images/p439i5.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-3.p5",
+   "width": 34.1,
+   "height": 17.3
+  },
+  "p440i0": {
+   "src": "images/p440i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-3.p5",
+   "width": 35.5,
+   "height": 17.3
+  },
+  "p440i1": {
+   "src": "images/p440i1.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-3.p5",
+   "width": 36.0,
+   "height": 17.3
+  },
+  "p440i2": {
+   "src": "images/p440i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-3.p5",
+   "width": 34.1,
+   "height": 17.3
+  },
+  "p440i3": {
+   "src": "images/p440i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art263-3.p5",
+   "width": 4.8,
+   "height": 0.5
+  },
+  "p440i4": {
+   "src": "images/p440i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-3.p6",
+   "width": 35.5,
+   "height": 17.3
+  },
+  "p440i5": {
+   "src": "images/p440i5.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-3.p6",
+   "width": 36.0,
+   "height": 17.3
+  },
+  "p440i6": {
+   "src": "images/p440i6.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-3.p6",
+   "width": 33.6,
+   "height": 17.3
+  },
+  "p440i7": {
+   "src": "images/p440i7.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art263-3.p6",
+   "width": 5.3,
+   "height": 0.5
+  },
+  "p440i8": {
+   "src": "images/p440i8.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-3.p6",
+   "width": 35.5,
+   "height": 17.3
+  },
+  "p440i9": {
+   "src": "images/p440i9.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-3.p6",
+   "width": 36.0,
+   "height": 17.3
+  },
+  "p440i10": {
+   "src": "images/p440i10.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-3.p6",
+   "width": 34.1,
+   "height": 17.3
+  },
+  "p440i11": {
+   "src": "images/p440i11.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art263-3.p6",
+   "width": 4.8,
+   "height": 0.4
+  },
+  "p440i12": {
+   "src": "images/p440i12.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-3.p7",
+   "width": 122.4,
+   "height": 29.2
+  },
+  "p440i13": {
+   "src": "images/p440i13.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art263-3.p7",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p440i14": {
+   "src": "images/p440i14.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-3.p8",
+   "width": 111.4,
+   "height": 17.8
+  },
+  "p440i15": {
+   "src": "images/p440i15.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art263-3.p8",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p440i16": {
+   "src": "images/p440i16.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-3.p9",
+   "width": 39.8,
+   "height": 17.2
+  },
+  "p440i17": {
+   "src": "images/p440i17.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-3.p9",
+   "width": 38.9,
+   "height": 17.2
+  },
+  "p441i0": {
+   "src": "images/p441i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-3.p9",
+   "width": 39.8,
+   "height": 17.7
+  },
+  "p441i1": {
+   "src": "images/p441i1.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-3.p9",
+   "width": 38.9,
+   "height": 17.3
+  },
+  "p443i0": {
+   "src": "images/p443i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-4.p3",
+   "width": 143.1,
+   "height": 17.3
+  },
+  "p443i1": {
+   "src": "images/p443i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art263-4.p3",
+   "width": 4.8,
+   "height": 0.5
+  },
+  "p444i0": {
+   "src": "images/p444i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-4.p4",
+   "width": 35.0,
+   "height": 17.3
+  },
+  "p444i1": {
+   "src": "images/p444i1.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-4.p4",
+   "width": 36.0,
+   "height": 17.3
+  },
+  "p444i2": {
+   "src": "images/p444i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-4.p4",
+   "width": 33.6,
+   "height": 17.3
+  },
+  "p444i3": {
+   "src": "images/p444i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art263-4.p4",
+   "width": 5.3,
+   "height": 0.5
+  },
+  "p444i4": {
+   "src": "images/p444i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-4.p4",
+   "width": 35.5,
+   "height": 17.3
+  },
+  "p444i5": {
+   "src": "images/p444i5.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-4.p4",
+   "width": 36.0,
+   "height": 17.3
+  },
+  "p444i6": {
+   "src": "images/p444i6.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-4.p4",
+   "width": 34.1,
+   "height": 17.3
+  },
+  "p444i7": {
+   "src": "images/p444i7.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art263-4.p4",
+   "width": 4.8,
+   "height": 0.5
+  },
+  "p444i8": {
+   "src": "images/p444i8.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-4.p5",
+   "width": 111.4,
+   "height": 17.7
+  },
+  "p444i9": {
+   "src": "images/p444i9.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art263-4.p5",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p444i10": {
+   "src": "images/p444i10.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art263-4.p6",
+   "width": 20.3,
+   "height": 9.0
+  },
+  "p444i11": {
+   "src": "images/p444i11.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art263-4.p6",
+   "width": 19.2,
+   "height": 9.0
+  },
+  "p444i12": {
+   "src": "images/p444i12.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-4.p6",
+   "width": 39.8,
+   "height": 17.7
+  },
+  "p444i13": {
+   "src": "images/p444i13.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-4.p6",
+   "width": 38.9,
+   "height": 17.3
+  },
+  "p447i0": {
+   "src": "images/p447i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-5.p3",
+   "width": 151.7,
+   "height": 17.7
+  },
+  "p447i1": {
+   "src": "images/p447i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art263-5.p3",
+   "width": 4.8,
+   "height": 0.5
+  },
+  "p447i2": {
+   "src": "images/p447i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-5.p4",
+   "width": 44.2,
+   "height": 17.3
+  },
+  "p447i3": {
+   "src": "images/p447i3.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-5.p4",
+   "width": 36.0,
+   "height": 17.3
+  },
+  "p447i4": {
+   "src": "images/p447i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-5.p4",
+   "width": 33.6,
+   "height": 17.3
+  },
+  "p447i5": {
+   "src": "images/p447i5.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art263-5.p4",
+   "width": 5.2,
+   "height": 0.5
+  },
+  "p447i6": {
+   "src": "images/p447i6.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-5.p4",
+   "width": 44.6,
+   "height": 17.3
+  },
+  "p447i7": {
+   "src": "images/p447i7.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-5.p4",
+   "width": 36.0,
+   "height": 17.3
+  },
+  "p447i8": {
+   "src": "images/p447i8.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-5.p4",
+   "width": 34.1,
+   "height": 17.3
+  },
+  "p447i9": {
+   "src": "images/p447i9.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art263-5.p5",
+   "width": 122.4,
+   "height": 29.3
+  },
+  "p447i10": {
+   "src": "images/p447i10.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art263-5.p5",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p450i0": {
+   "src": "images/p450i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art264.p5",
+   "width": 122.4,
+   "height": 29.3
+  },
+  "p450i1": {
+   "src": "images/p450i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art264.p5",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p453i0": {
+   "src": "images/p453i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art264-2.p5",
+   "width": 134.0,
+   "height": 17.2
+  },
+  "p453i1": {
+   "src": "images/p453i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art264-2.p5",
+   "width": 5.3,
+   "height": 0.5
+  },
+  "p453i2": {
+   "src": "images/p453i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art264-2.p6",
+   "width": 26.8,
+   "height": 17.2
+  },
+  "p453i3": {
+   "src": "images/p453i3.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art264-2.p6",
+   "width": 36.0,
+   "height": 17.2
+  },
+  "p453i4": {
+   "src": "images/p453i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art264-2.p6",
+   "width": 33.6,
+   "height": 17.2
+  },
+  "p453i5": {
+   "src": "images/p453i5.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art264-2.p6",
+   "width": 5.3,
+   "height": 0.5
+  },
+  "p453i6": {
+   "src": "images/p453i6.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art264-2.p6",
+   "width": 26.9,
+   "height": 17.8
+  },
+  "p453i8": {
+   "src": "images/p453i8.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art264-2.p6",
+   "width": 36.0,
+   "height": 17.3
+  },
+  "p454i0": {
+   "src": "images/p454i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art264-2.p6",
+   "width": 34.1,
+   "height": 17.3
+  },
+  "p456i0": {
+   "src": "images/p456i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art265.p3",
+   "width": 241.0,
+   "height": 19.7
+  },
+  "p456i1": {
+   "src": "images/p456i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art265.p3",
+   "width": 2.9,
+   "height": 0.5
+  },
+  "p456i2": {
+   "src": "images/p456i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art265.p3",
+   "width": 184.3,
+   "height": 20.2
+  },
+  "p456i3": {
+   "src": "images/p456i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art265.p3",
+   "width": 2.9,
+   "height": 0.5
+  },
+  "p456i4": {
+   "src": "images/p456i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art265.p4",
+   "width": 75.9,
+   "height": 17.3
+  },
+  "p456i5": {
+   "src": "images/p456i5.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art265.p4",
+   "width": 94.1,
+   "height": 17.3
+  },
+  "p456i6": {
+   "src": "images/p456i6.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art265.p4",
+   "width": 4.8,
+   "height": 0.5
+  },
+  "p456i7": {
+   "src": "images/p456i7.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art265.p4",
+   "width": 38.9,
+   "height": 17.3
+  },
+  "p456i8": {
+   "src": "images/p456i8.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art265.p4",
+   "width": 75.8,
+   "height": 17.3
+  },
+  "p456i9": {
+   "src": "images/p456i9.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art265.p4",
+   "width": 4.8,
+   "height": 0.4
+  },
+  "p456i10": {
+   "src": "images/p456i10.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art265.p4",
+   "width": 188.6,
+   "height": 27.4
+  },
+  "p456i11": {
+   "src": "images/p456i11.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art265.p4",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p457i0": {
+   "src": "images/p457i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art265.p4",
+   "width": 95.5,
+   "height": 17.3
+  },
+  "p457i1": {
+   "src": "images/p457i1.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art265.p4",
+   "width": 215.5,
+   "height": 30.7
+  },
+  "p457i2": {
+   "src": "images/p457i2.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art265.p4",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p457i3": {
+   "src": "images/p457i3.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art265.p4",
+   "width": 14.9,
+   "height": 14.9
+  },
+  "p457i4": {
+   "src": "images/p457i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art265.p4",
+   "width": 14.9,
+   "height": 14.9
+  },
+  "p457i5": {
+   "src": "images/p457i5.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art265.p4",
+   "width": 38.9,
+   "height": 17.3
+  },
+  "p457i6": {
+   "src": "images/p457i6.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art265.p5",
+   "width": 122.4,
+   "height": 29.3
+  },
+  "p457i7": {
+   "src": "images/p457i7.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art265.p5",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p460i0": {
+   "src": "images/p460i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art265-2.p3",
+   "width": 35.1,
+   "height": 17.3
+  },
+  "p460i1": {
+   "src": "images/p460i1.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art265-2.p3",
+   "width": 35.5,
+   "height": 17.3
+  },
+  "p460i2": {
+   "src": "images/p460i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art265-2.p3",
+   "width": 35.0,
+   "height": 17.3
+  },
+  "p460i3": {
+   "src": "images/p460i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art265-2.p3",
+   "width": 5.3,
+   "height": 0.5
+  },
+  "p460i4": {
+   "src": "images/p460i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art265-2.p3",
+   "width": 44.6,
+   "height": 17.3
+  },
+  "p460i5": {
+   "src": "images/p460i5.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art265-2.p3",
+   "width": 26.9,
+   "height": 17.3
+  },
+  "p460i6": {
+   "src": "images/p460i6.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art265-2.p4",
+   "width": 277.5,
+   "height": 34.6
+  },
+  "p460i7": {
+   "src": "images/p460i7.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art265-2.p4",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p463i0": {
+   "src": "images/p463i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art267.p1",
+   "width": 221.3,
+   "height": 20.1
+  },
+  "p463i1": {
+   "src": "images/p463i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art267.p1",
+   "width": 2.9,
+   "height": 0.5
+  },
+  "p463i2": {
+   "src": "images/p463i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art267.p1",
+   "width": 230.4,
+   "height": 20.2
+  },
+  "p463i3": {
+   "src": "images/p463i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art267.p1",
+   "width": 2.9,
+   "height": 0.5
+  },
+  "p466i0": {
+   "src": "images/p466i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art267-3.p3",
+   "width": 202.6,
+   "height": 28.3
+  },
+  "p466i1": {
+   "src": "images/p466i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art267-3.p3",
+   "width": 3.3,
+   "height": 0.5
+  },
+  "p467i0": {
+   "src": "images/p467i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art267-3.p3",
+   "width": 72.0,
+   "height": 13.9
+  },
+  "p467i1": {
+   "src": "images/p467i1.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art267-3.p3",
+   "width": 80.6,
+   "height": 12.0
+  },
+  "p467i2": {
+   "src": "images/p467i2.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art267-3.p3",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p467i3": {
+   "src": "images/p467i3.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art267-3.p4",
+   "width": 316.4,
+   "height": 39.8
+  },
+  "p467i4": {
+   "src": "images/p467i4.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art267-3.p4",
+   "width": 3.3,
+   "height": 0.5
+  },
+  "p473i0": {
+   "src": "images/p473i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art269-2.p3",
+   "width": 275.1,
+   "height": 34.5
+  },
+  "p473i1": {
+   "src": "images/p473i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art269-2.p3",
+   "width": 3.3,
+   "height": 0.5
+  },
+  "p473i2": {
+   "src": "images/p473i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art269-2.p3",
+   "width": 313.0,
+   "height": 41.7
+  },
+  "p473i3": {
+   "src": "images/p473i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art269-2.p3",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p473i4": {
+   "src": "images/p473i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art269-2.p3",
+   "width": 214.1,
+   "height": 28.3
+  },
+  "p473i5": {
+   "src": "images/p473i5.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art269-2.p3",
+   "width": 3.4,
+   "height": 0.4
+  },
+  "p476i0": {
+   "src": "images/p476i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art271.p2",
+   "width": 289.0,
+   "height": 13.4
+  },
+  "p476i1": {
+   "src": "images/p476i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art271.p2",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p497i0": {
+   "src": "images/p497i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art283.p2",
+   "width": 336.5,
+   "height": 36.0
+  },
+  "p497i1": {
+   "src": "images/p497i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art283.p2",
+   "width": 8.2,
+   "height": 0.5
+  },
+  "p497i2": {
+   "src": "images/p497i2.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art283.p2",
+   "width": 264.5,
+   "height": 46.5
+  },
+  "p497i3": {
+   "src": "images/p497i3.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art283.p2",
+   "width": 2.8,
+   "height": 0.5
+  },
+  "p497i4": {
+   "src": "images/p497i4.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art283.p2",
+   "width": 396.9,
+   "height": 19.2
+  },
+  "p497i5": {
+   "src": "images/p497i5.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art283.p2",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p498i0": {
+   "src": "images/p498i0.png",
+   "inline": false,
+   "node_id": "fsa-bhc-capital.art284.p1",
+   "width": 170.0,
+   "height": 30.2
+  },
+  "p498i1": {
+   "src": "images/p498i1.png",
+   "inline": true,
+   "node_id": "fsa-bhc-capital.art284.p1",
+   "width": 1.5,
+   "height": 0.5
+  }
+ }
+}

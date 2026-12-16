@@ -1,3 +1,9 @@
+> **Status (Dec 2026): largely superseded.** The environment can now reach e-Gov and fsa.go.jp, and the
+> full texts of the cited statutes and FSA notices are in the reader as feeds (see README, "Reference
+> documents"); 224 of 247 external citations link into them. Still open: the bank and bank-holding-company
+> TLAC notices (scanned PDFs, no OCR here), the shinkin notice's articles printed as 【略】, notices published
+> only in the gazette (e.g. 平成二十二年金融庁告示第百二十八号), and the unidentified notices cited in the 附則.
+
 # External information requests
 
 This environment can't reach `www.fsa.go.jp`, `elaws.e-gov.go.jp` or

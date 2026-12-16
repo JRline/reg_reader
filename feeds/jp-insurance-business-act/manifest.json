@@ -1,0 +1,17 @@
+{
+  "feed_id": "jp-insurance-business-act",
+  "title_ja": "保険業法",
+  "title_en": "Insurance Business Act",
+  "issuing_authority": "e-Gov law data (Digital Agency)",
+  "jurisdiction": "JP",
+  "source_url": "https://laws.e-gov.go.jp/law/407AC0000000105",
+  "source_pdf": null,
+  "effective_date": "2026-08-12",
+  "version_label": "平成七年法律第百五号 — e-Gov revision 407AC0000000105_20260812_508AC0000000064",
+  "language_pair": [
+    "ja"
+  ],
+  "category": "statute",
+  "scope_note": "Full current text from e-Gov (main provisions and the original supplementary provisions; amending acts' supplementary provisions and appended tables/forms are not included). Japanese only — reference text for citations from the other feeds.",
+  "related_feeds": []
+}

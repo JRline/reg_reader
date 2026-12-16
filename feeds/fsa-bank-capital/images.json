@@ -1,0 +1,26 @@
+{
+ "_comment": "Formula images cropped from the PDF (not transcribed).",
+ "images": {
+  "p199i0": {
+   "src": "images/p199i0.png",
+   "inline": true,
+   "node_id": "fsa-bank-capital.art79-2.p9",
+   "width": 15.0,
+   "height": 6.0
+  },
+  "p203i0": {
+   "src": "images/p203i0.png",
+   "inline": true,
+   "node_id": "fsa-bank-capital.art79-2.p9",
+   "width": 47.4,
+   "height": 7.2
+  },
+  "p351i0": {
+   "src": "images/p351i0.png",
+   "inline": true,
+   "node_id": "fsa-bank-capital.art252.p1",
+   "width": 38.4,
+   "height": 7.2
+  }
+ }
+}

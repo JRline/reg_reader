@@ -2,16 +2,16 @@
   "feed_id": "jp-payment-services-act",
   "title_ja": "資金決済に関する法律",
   "title_en": "Payment Services Act",
-  "issuing_authority": "National Diet of Japan",
+  "issuing_authority": "e-Gov law data (Digital Agency)",
   "jurisdiction": "JP",
   "source_url": "https://laws.e-gov.go.jp/law/421AC0000000059",
   "source_pdf": null,
-  "effective_date": null,
-  "version_label": "excerpt — Article 2, paragraph (24) only",
+  "effective_date": "2026-08-12",
+  "version_label": "平成二十一年法律第五十九号 — e-Gov revision 421AC0000000059_20260812_508AC0000000064",
   "language_pair": [
-    "ja",
-    "en"
+    "ja"
   ],
-  "scope_note": "Act No. 59 of 2009. This is NOT the full Act — only the specific provision cited from fsa-basel-cap-jp Chapter 2 has been digitized. Article 2 has ~28 defined-term paragraphs; only paragraph (24) is included.",
+  "category": "statute",
+  "scope_note": "Full current text from e-Gov (main provisions and the original supplementary provisions; amending acts' supplementary provisions and appended tables/forms are not included). Japanese only — reference text for citations from the other feeds.",
   "related_feeds": []
 }

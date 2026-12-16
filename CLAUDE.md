@@ -7,8 +7,8 @@ exist because skipping them caused real, silent bugs earlier in this project's h
 
 A generic, schema-driven reader for Japanese financial regulation, currently populated
 with the whole of the FSA's capital-adequacy notification for **Ultimate Designated Parent
-Companies (最終指定親会社)** — not the bank version; don't title it as such — plus seven feeds of the
-external laws it cites. The app (`app/`) has zero regulation-specific logic — it renders
+Companies (最終指定親会社)** — not the bank version; don't title it as such — plus 35 feeds holding the full
+Japanese text of the external laws and notices it cites. The app (`app/`) has zero regulation-specific logic — it renders
 whatever's in a feed's `feed.json`, so a new regulation is a content problem, not a code
 problem. See `README.md` for the user-facing overview.
 
@@ -179,12 +179,28 @@ Three layers, run in this order after content is ingested:
   centred and up to 1120px wide (1280px ≥2200px), with slightly larger base text from 1600px up.
 - Tables: 105 in `feeds/fsa-basel-cap-jp/tables.json`, which replace `{{T:<id>}}` tokens.
   The app renders colspan/rowspan.
-- 7 feeds total: `fsa-basel-cap-jp`, `jp-banking-act`, `jp-fiea`,
-  `jp-fiea-enforcement-order`, `jp-mof-consolidated-fs-regulation`,
-  `jp-payment-services-act`, `jp-tlac-notification`.
+- 36 feeds total: `fsa-basel-cap-jp` plus 35 **reference documents**, full Japanese text only (manifest
+  `language_pair: ["ja"]`, no translation/clauses analysis/cues — by design, the user asked for none):
+  - 20 statutes/orders (`category: "statute"`, `jp-*`) from the e-Gov API v2 via `import_egov.py <law_id>
+    <feed_id> "<English title>" [--keep-en]` — Part/Chapter/Section/Subsection/Division groups, ids
+    `<feed>.art14-2.p1`, items as `enumeration_item` clauses, original 附則 as `<feed>.suppl`. The five feeds
+    that existed before were re-imported with `--keep-en` (keeps their few English paragraphs).
+  - 15 FSA notices (`category: "notice"`, `fsa-*` and `jp-tlac-notification`) from the FSA's consolidated
+    PDFs via `import_fsa_notice.py` — body from the first 第一条 to the first 附則 (附則 not imported), tables as
+    raw rows (`rows_en` null), formulas as cropped PNGs (`feeds/<id>/images/` + `images.json`; the app
+    falls back to `<img class="formula-img">` when a `{{F:}}` token has no transcribed formula).
+    `short_title_ja` in the manifest is what the picker/search chips show (official titles are a sentence).
+  - The app groups the picker by `category`; in English it shows the Japanese text with a `.ja-only-note`.
+    Search loads all 36 feeds in parallel (with a k / n progress line) and keeps only normalised text in
+    the index (excerpts are re-read via `byId`). `build_site.py` precaches only the main feed in the
+    service worker (the site is ~80 MB).
 - Cross-references, all chapters: 3175. 2687 internal resolved, 160 internal unresolved (amending-附則 citations
   into notices not in the feed, and item citations that can't be tied to an item), 81 `internal_unavailable`.
-  External: 3 linked to digitized feeds, 224 carry a summary written from the official text (e-Gov / the FSA's
+  External: **224 of 247 link into the full-text feeds** (paragraph + `target_items`), via
+  `link_external_refs.py <feed_id>`, which re-links every external ref of the whole feed on each run
+  (`LAW_NAME_TO_FEED`; also repairs a missing/truncated `external_name` and item-only citations that carry
+  the previous one's 条/項). The 23 others are `external_unavailable`: bank/BHC TLAC notices (scanned PDFs),
+  shinkin-notice articles printed 【略】, gazette-only notices, （未特定の告示） in the 附則. Earlier, 224 also got a summary written from the official text (e-Gov / the FSA's
   PDFs; `external_item_summary_*` with confidence `verified_from_source`, plus `external_provision_*`,
   `external_excerpt_ja`, `external_source_url`, shown in the ref popover), 20 still without content (not found, or
   2015-numbered citations of this notice itself that were deliberately not applied). 3158 of 3175 refs have an

@@ -2,13 +2,16 @@
   "feed_id": "jp-fiea",
   "title_ja": "金融商品取引法",
   "title_en": "Financial Instruments and Exchange Act",
-  "issuing_authority": "National Diet of Japan",
+  "issuing_authority": "e-Gov law data (Digital Agency)",
   "jurisdiction": "JP",
   "source_url": "https://laws.e-gov.go.jp/law/323AC0000000025",
   "source_pdf": null,
-  "effective_date": null,
-  "version_label": "excerpt — Article 29-4, paragraphs (3)-(4) only",
-  "language_pair": ["ja", "en"],
-  "scope_note": "This is NOT the full FIEA — only the specific provision cited from fsa-basel-cap-jp Article 3 has been digitized, pulled directly from e-Gov (laws.e-gov.go.jp) on the current in-force text.",
+  "effective_date": "2026-11-30",
+  "version_label": "昭和二十三年法律第二十五号 — e-Gov revision 323AC0000000025_20261130_505AC0000000079",
+  "language_pair": [
+    "ja"
+  ],
+  "category": "statute",
+  "scope_note": "Full current text from e-Gov (main provisions and the original supplementary provisions; amending acts' supplementary provisions and appended tables/forms are not included). Japanese only — reference text for citations from the other feeds.",
   "related_feeds": []
 }

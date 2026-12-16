@@ -1,0 +1,19 @@
+{
+ "_comment": "Formula images cropped from the PDF (not transcribed).",
+ "images": {
+  "p130i0": {
+   "src": "images/p130i0.png",
+   "inline": true,
+   "node_id": "fsa-credit-coop-capital.art51.p9",
+   "width": 15.0,
+   "height": 6.0
+  },
+  "p134i0": {
+   "src": "images/p134i0.png",
+   "inline": true,
+   "node_id": "fsa-credit-coop-capital.art51.p9",
+   "width": 47.4,
+   "height": 7.2
+  }
+ }
+}

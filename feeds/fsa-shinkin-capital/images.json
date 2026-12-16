@@ -1,0 +1,1104 @@
+{
+ "_comment": "Formula images cropped from the PDF (not transcribed).",
+ "images": {
+  "p120i0": {
+   "src": "images/p120i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p2",
+   "width": 94.6,
+   "height": 13.0
+  },
+  "p120i1": {
+   "src": "images/p120i1.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p2",
+   "width": 350.4,
+   "height": 20.1
+  },
+  "p120i2": {
+   "src": "images/p120i2.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p2",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p121i0": {
+   "src": "images/p121i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p2",
+   "width": 184.3,
+   "height": 12.9
+  },
+  "p121i1": {
+   "src": "images/p121i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p2",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p121i2": {
+   "src": "images/p121i2.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p3",
+   "width": 162.3,
+   "height": 36.9
+  },
+  "p121i3": {
+   "src": "images/p121i3.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p3",
+   "width": 1.5,
+   "height": 0.9
+  },
+  "p121i4": {
+   "src": "images/p121i4.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p3",
+   "width": 80.2,
+   "height": 37.9
+  },
+  "p122i0": {
+   "src": "images/p122i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p3",
+   "width": 87.8,
+   "height": 36.9
+  },
+  "p122i1": {
+   "src": "images/p122i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p3",
+   "width": 1.5,
+   "height": 0.9
+  },
+  "p122i2": {
+   "src": "images/p122i2.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p6",
+   "width": 168.5,
+   "height": 12.9
+  },
+  "p122i3": {
+   "src": "images/p122i3.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p6",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p123i0": {
+   "src": "images/p123i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p6",
+   "width": 374.4,
+   "height": 26.8
+  },
+  "p123i1": {
+   "src": "images/p123i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p6",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p123i2": {
+   "src": "images/p123i2.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p6",
+   "width": 348.0,
+   "height": 13.4
+  },
+  "p123i3": {
+   "src": "images/p123i3.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p6",
+   "width": 64.3,
+   "height": 13.0
+  },
+  "p124i0": {
+   "src": "images/p124i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 125.3,
+   "height": 30.7
+  },
+  "p124i1": {
+   "src": "images/p124i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p124i2": {
+   "src": "images/p124i2.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 48.0,
+   "height": 18.7
+  },
+  "p124i3": {
+   "src": "images/p124i3.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 48.0,
+   "height": 18.2
+  },
+  "p124i4": {
+   "src": "images/p124i4.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 1.9,
+   "height": 0.4
+  },
+  "p124i5": {
+   "src": "images/p124i5.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 238.1,
+   "height": 24.0
+  },
+  "p124i6": {
+   "src": "images/p124i6.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 2.8,
+   "height": 0.5
+  },
+  "p124i7": {
+   "src": "images/p124i7.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 196.8,
+   "height": 26.0
+  },
+  "p124i8": {
+   "src": "images/p124i8.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 3.3,
+   "height": 0.5
+  },
+  "p124i9": {
+   "src": "images/p124i9.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 24.0,
+   "height": 19.2
+  },
+  "p124i10": {
+   "src": "images/p124i10.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 24.0,
+   "height": 18.7
+  },
+  "p124i11": {
+   "src": "images/p124i11.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 24.0,
+   "height": 18.7
+  },
+  "p124i12": {
+   "src": "images/p124i12.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 1.9,
+   "height": 0.4
+  },
+  "p125i0": {
+   "src": "images/p125i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 113.3,
+   "height": 20.1
+  },
+  "p125i1": {
+   "src": "images/p125i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p125i2": {
+   "src": "images/p125i2.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 280.8,
+   "height": 26.0
+  },
+  "p125i3": {
+   "src": "images/p125i3.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 3.8,
+   "height": 0.5
+  },
+  "p126i0": {
+   "src": "images/p126i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 146.9,
+   "height": 31.6
+  },
+  "p126i1": {
+   "src": "images/p126i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 1.9,
+   "height": 1.0
+  },
+  "p126i2": {
+   "src": "images/p126i2.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 72.9,
+   "height": 36.9
+  },
+  "p126i3": {
+   "src": "images/p126i3.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 1.5,
+   "height": 0.9
+  },
+  "p126i4": {
+   "src": "images/p126i4.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 61.4,
+   "height": 37.0
+  },
+  "p126i5": {
+   "src": "images/p126i5.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 1.4,
+   "height": 0.9
+  },
+  "p127i0": {
+   "src": "images/p127i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 129.6,
+   "height": 30.8
+  },
+  "p127i1": {
+   "src": "images/p127i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p127i2": {
+   "src": "images/p127i2.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 49.5,
+   "height": 20.2
+  },
+  "p127i3": {
+   "src": "images/p127i3.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 49.4,
+   "height": 19.7
+  },
+  "p127i4": {
+   "src": "images/p127i4.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 1.4,
+   "height": 0.4
+  },
+  "p128i0": {
+   "src": "images/p128i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 240.5,
+   "height": 41.3
+  },
+  "p128i1": {
+   "src": "images/p128i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 3.4,
+   "height": 0.4
+  },
+  "p128i2": {
+   "src": "images/p128i2.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 216.9,
+   "height": 41.3
+  },
+  "p128i3": {
+   "src": "images/p128i3.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p128i4": {
+   "src": "images/p128i4.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 38.9,
+   "height": 17.3
+  },
+  "p129i0": {
+   "src": "images/p129i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 38.9,
+   "height": 17.3
+  },
+  "p131i0": {
+   "src": "images/p131i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 244.8,
+   "height": 41.3
+  },
+  "p131i1": {
+   "src": "images/p131i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 3.3,
+   "height": 0.4
+  },
+  "p131i2": {
+   "src": "images/p131i2.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 220.8,
+   "height": 41.3
+  },
+  "p131i3": {
+   "src": "images/p131i3.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p131i4": {
+   "src": "images/p131i4.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 37.9,
+   "height": 17.3
+  },
+  "p132i0": {
+   "src": "images/p132i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 37.9,
+   "height": 17.8
+  },
+  "p133i0": {
+   "src": "images/p133i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 141.6,
+   "height": 30.2
+  },
+  "p133i1": {
+   "src": "images/p133i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p133i2": {
+   "src": "images/p133i2.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 219.4,
+   "height": 41.3
+  },
+  "p133i3": {
+   "src": "images/p133i3.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 3.3,
+   "height": 0.5
+  },
+  "p133i4": {
+   "src": "images/p133i4.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 206.0,
+   "height": 41.3
+  },
+  "p133i5": {
+   "src": "images/p133i5.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p133i6": {
+   "src": "images/p133i6.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 56.7,
+   "height": 20.2
+  },
+  "p133i7": {
+   "src": "images/p133i7.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 70.1,
+   "height": 16.8
+  },
+  "p133i8": {
+   "src": "images/p133i8.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 6.7,
+   "height": 0.5
+  },
+  "p133i9": {
+   "src": "images/p133i9.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 30.7,
+   "height": 19.2
+  },
+  "p133i10": {
+   "src": "images/p133i10.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 70.1,
+   "height": 16.8
+  },
+  "p133i11": {
+   "src": "images/p133i11.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 6.7,
+   "height": 0.5
+  },
+  "p135i0": {
+   "src": "images/p135i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 241.0,
+   "height": 25.0
+  },
+  "p135i1": {
+   "src": "images/p135i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p135i2": {
+   "src": "images/p135i2.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 216.5,
+   "height": 25.0
+  },
+  "p135i3": {
+   "src": "images/p135i3.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 2.4,
+   "height": 0.4
+  },
+  "p135i4": {
+   "src": "images/p135i4.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 238.1,
+   "height": 15.4
+  },
+  "p135i5": {
+   "src": "images/p135i5.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p135i6": {
+   "src": "images/p135i6.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 188.6,
+   "height": 15.8
+  },
+  "p135i7": {
+   "src": "images/p135i7.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p135i8": {
+   "src": "images/p135i8.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 46.0,
+   "height": 13.0
+  },
+  "p135i9": {
+   "src": "images/p135i9.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 52.8,
+   "height": 12.0
+  },
+  "p135i10": {
+   "src": "images/p135i10.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p135i11": {
+   "src": "images/p135i11.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 56.6,
+   "height": 13.5
+  },
+  "p135i12": {
+   "src": "images/p135i12.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 37.9,
+   "height": 12.9
+  },
+  "p135i13": {
+   "src": "images/p135i13.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 44.1,
+   "height": 12.4
+  },
+  "p135i14": {
+   "src": "images/p135i14.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p135i15": {
+   "src": "images/p135i15.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 47.5,
+   "height": 14.0
+  },
+  "p136i0": {
+   "src": "images/p136i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 131.6,
+   "height": 29.3
+  },
+  "p136i1": {
+   "src": "images/p136i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p136i2": {
+   "src": "images/p136i2.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art74.p9",
+   "width": 64.8,
+   "height": 17.8
+  },
+  "p163i0": {
+   "src": "images/p163i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art98.p2",
+   "width": 67.2,
+   "height": 38.0
+  },
+  "p164i0": {
+   "src": "images/p164i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art98.p3",
+   "width": 110.9,
+   "height": 36.9
+  },
+  "p164i1": {
+   "src": "images/p164i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art98.p3",
+   "width": 1.4,
+   "height": 0.9
+  },
+  "p169i0": {
+   "src": "images/p169i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art105.p1",
+   "width": 46.1,
+   "height": 26.0
+  },
+  "p170i0": {
+   "src": "images/p170i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art105.p1",
+   "width": 51.9,
+   "height": 26.8
+  },
+  "p170i1": {
+   "src": "images/p170i1.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art105.p1",
+   "width": 49.4,
+   "height": 26.9
+  },
+  "p170i2": {
+   "src": "images/p170i2.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art105.p1",
+   "width": 2.4,
+   "height": 0.4
+  },
+  "p171i0": {
+   "src": "images/p171i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art106.p1",
+   "width": 64.8,
+   "height": 27.4
+  },
+  "p171i1": {
+   "src": "images/p171i1.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art106.p1",
+   "width": 119.0,
+   "height": 30.7
+  },
+  "p171i2": {
+   "src": "images/p171i2.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art106.p1",
+   "width": 3.3,
+   "height": 0.4
+  },
+  "p201i0": {
+   "src": "images/p201i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art262.p1",
+   "width": 43.2,
+   "height": 13.4
+  },
+  "p201i1": {
+   "src": "images/p201i1.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art262.p1",
+   "width": 245.8,
+   "height": 25.4
+  },
+  "p201i2": {
+   "src": "images/p201i2.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art262.p1",
+   "width": 2.9,
+   "height": 0.5
+  },
+  "p201i3": {
+   "src": "images/p201i3.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art262.p1",
+   "width": 43.7,
+   "height": 13.4
+  },
+  "p202i0": {
+   "src": "images/p202i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art262.p4",
+   "width": 43.7,
+   "height": 13.4
+  },
+  "p202i1": {
+   "src": "images/p202i1.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art263.p1",
+   "width": 43.2,
+   "height": 13.5
+  },
+  "p202i2": {
+   "src": "images/p202i2.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art263.p1",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p202i3": {
+   "src": "images/p202i3.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art263.p1",
+   "width": 105.2,
+   "height": 29.7
+  },
+  "p202i4": {
+   "src": "images/p202i4.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art263.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p203i0": {
+   "src": "images/p203i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art264.p2",
+   "width": 213.6,
+   "height": 25.9
+  },
+  "p203i1": {
+   "src": "images/p203i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art264.p2",
+   "width": 1.5,
+   "height": 0.4
+  },
+  "p203i2": {
+   "src": "images/p203i2.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art264.p2",
+   "width": 23.0,
+   "height": 6.9
+  },
+  "p203i3": {
+   "src": "images/p203i3.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art264.p2",
+   "width": 48.5,
+   "height": 16.8
+  },
+  "p206i0": {
+   "src": "images/p206i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art267-2.p1",
+   "width": 290.0,
+   "height": 14.8
+  },
+  "p206i1": {
+   "src": "images/p206i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art267-2.p1",
+   "width": 2.9,
+   "height": 0.5
+  },
+  "p227i0": {
+   "src": "images/p227i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p1",
+   "width": 177.2,
+   "height": 14.4
+  },
+  "p227i1": {
+   "src": "images/p227i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p1",
+   "width": 3.4,
+   "height": 0.5
+  },
+  "p227i2": {
+   "src": "images/p227i2.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p1",
+   "width": 241.5,
+   "height": 48.5
+  },
+  "p227i3": {
+   "src": "images/p227i3.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p1",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p227i4": {
+   "src": "images/p227i4.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p1",
+   "width": 354.3,
+   "height": 42.2
+  },
+  "p227i5": {
+   "src": "images/p227i5.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p1",
+   "width": 1.4,
+   "height": 0.4
+  },
+  "p227i6": {
+   "src": "images/p227i6.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p1",
+   "width": 9.6,
+   "height": 12.4
+  },
+  "p227i7": {
+   "src": "images/p227i7.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p2",
+   "width": 190.6,
+   "height": 31.2
+  },
+  "p227i8": {
+   "src": "images/p227i8.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p2",
+   "width": 2.9,
+   "height": 0.4
+  },
+  "p228i0": {
+   "src": "images/p228i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p2",
+   "width": 136.4,
+   "height": 27.8
+  },
+  "p228i1": {
+   "src": "images/p228i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p2",
+   "width": 2.8,
+   "height": 0.5
+  },
+  "p229i0": {
+   "src": "images/p229i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p4",
+   "width": 183.4,
+   "height": 29.3
+  },
+  "p229i1": {
+   "src": "images/p229i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p4",
+   "width": 3.8,
+   "height": 0.5
+  },
+  "p229i2": {
+   "src": "images/p229i2.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p4",
+   "width": 22.5,
+   "height": 14.9
+  },
+  "p230i0": {
+   "src": "images/p230i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p4",
+   "width": 20.6,
+   "height": 14.9
+  },
+  "p230i1": {
+   "src": "images/p230i1.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p4",
+   "width": 27.8,
+   "height": 14.8
+  },
+  "p230i2": {
+   "src": "images/p230i2.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p4",
+   "width": 140.7,
+   "height": 30.7
+  },
+  "p230i3": {
+   "src": "images/p230i3.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p4",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p230i4": {
+   "src": "images/p230i4.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p5",
+   "width": 154.1,
+   "height": 28.8
+  },
+  "p230i5": {
+   "src": "images/p230i5.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p5",
+   "width": 1.9,
+   "height": 0.4
+  },
+  "p230i6": {
+   "src": "images/p230i6.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p5",
+   "width": 24.9,
+   "height": 14.9
+  },
+  "p230i7": {
+   "src": "images/p230i7.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p5",
+   "width": 23.0,
+   "height": 14.8
+  },
+  "p230i8": {
+   "src": "images/p230i8.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p5",
+   "width": 30.2,
+   "height": 14.9
+  },
+  "p230i9": {
+   "src": "images/p230i9.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p5",
+   "width": 144.9,
+   "height": 30.7
+  },
+  "p230i10": {
+   "src": "images/p230i10.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p5",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p230i11": {
+   "src": "images/p230i11.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p7",
+   "width": 225.6,
+   "height": 29.3
+  },
+  "p230i12": {
+   "src": "images/p230i12.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art270-3-3.p7",
+   "width": 3.8,
+   "height": 0.5
+  },
+  "p233i0": {
+   "src": "images/p233i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-9.p1",
+   "width": 290.9,
+   "height": 34.1
+  },
+  "p233i1": {
+   "src": "images/p233i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art270-9.p1",
+   "width": 2.4,
+   "height": 0.5
+  },
+  "p233i2": {
+   "src": "images/p233i2.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-9.p1",
+   "width": 133.9,
+   "height": 29.2
+  },
+  "p233i3": {
+   "src": "images/p233i3.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art270-9.p1",
+   "width": 2.0,
+   "height": 0.5
+  },
+  "p233i4": {
+   "src": "images/p233i4.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-9.p1",
+   "width": 34.6,
+   "height": 16.8
+  },
+  "p233i5": {
+   "src": "images/p233i5.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-9.p1",
+   "width": 34.6,
+   "height": 16.8
+  },
+  "p234i0": {
+   "src": "images/p234i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art270-9.p1",
+   "width": 167.0,
+   "height": 12.9
+  },
+  "p234i1": {
+   "src": "images/p234i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art270-9.p1",
+   "width": 1.5,
+   "height": 0.5
+  },
+  "p242i0": {
+   "src": "images/p242i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art293.p2",
+   "width": 289.5,
+   "height": 13.4
+  },
+  "p242i1": {
+   "src": "images/p242i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art293.p2",
+   "width": 1.9,
+   "height": 0.5
+  },
+  "p265i0": {
+   "src": "images/p265i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art305.p2",
+   "width": 336.5,
+   "height": 35.0
+  },
+  "p265i1": {
+   "src": "images/p265i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art305.p2",
+   "width": 8.2,
+   "height": 0.5
+  },
+  "p265i2": {
+   "src": "images/p265i2.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art305.p2",
+   "width": 264.5,
+   "height": 47.1
+  },
+  "p265i3": {
+   "src": "images/p265i3.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art305.p2",
+   "width": 2.8,
+   "height": 0.5
+  },
+  "p265i4": {
+   "src": "images/p265i4.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art305.p2",
+   "width": 396.9,
+   "height": 19.2
+  },
+  "p265i5": {
+   "src": "images/p265i5.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art305.p2",
+   "width": 1.4,
+   "height": 0.5
+  },
+  "p266i0": {
+   "src": "images/p266i0.png",
+   "inline": false,
+   "node_id": "fsa-shinkin-capital.art306.p1",
+   "width": 170.0,
+   "height": 30.8
+  },
+  "p266i1": {
+   "src": "images/p266i1.png",
+   "inline": true,
+   "node_id": "fsa-shinkin-capital.art306.p1",
+   "width": 1.5,
+   "height": 0.5
+  }
+ }
+}
